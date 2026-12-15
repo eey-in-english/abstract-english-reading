@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抽象を読む ― 難解長文30選</title>
+<style>
+:root{--ink:#1a1a1a;--muted:#5a5a5a;--rule:#d8d8d8;--accent:#8a3324;--bg:#fdfdfc;--panel:#f6f5f2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
+ font-size:17px;line-height:1.9;-webkit-text-size-adjust:100%}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 90px}
+.cover{padding:84px 0 30px;border-bottom:3px solid var(--ink)}
+.kicker{letter-spacing:.35em;font-size:12px;color:var(--accent);font-weight:700;margin:0 0 18px}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.3;margin:0 0 14px;font-weight:800}
+.subtitle{font-size:clamp(15px,2.6vw,18px);color:var(--muted);margin:0;line-height:1.8}
+section.intro{padding:38px 0 6px}
+h2.sec{font-size:24px;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+section.intro p{margin:0 0 1em}
+ol.how{margin:0 0 1em;padding-left:1.6em}
+ol.how li{margin-bottom:.35em}
+.toc{list-style:none;margin:0;padding:0;columns:2;column-gap:44px}
+.toc li{break-inside:avoid;border-bottom:1px solid var(--rule)}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 2px;color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--accent)}
+.toc .no{font-weight:800;color:var(--accent);min-width:2em;text-align:right}
+.toc .t{flex:1}
+.toc .w{color:var(--muted);font-size:13px;white-space:nowrap}
+article.piece{padding:64px 0 10px;border-top:1px solid var(--rule);margin-top:56px}
+.piece-head .no{font-size:13px;letter-spacing:.25em;color:var(--accent);font-weight:700;margin:0}
+.piece-head h2{font-size:clamp(26px,5vw,36px);margin:4px 0 2px;line-height:1.35}
+.piece-head .meta{color:var(--muted);font-size:14px;margin:0 0 22px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.tabs button{font:inherit;font-size:15px;padding:6px 20px;border:1px solid var(--ink);
+ background:transparent;color:var(--ink);border-radius:999px;cursor:pointer;line-height:1.6}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.panel{display:none}
+.panel.active{display:block}
+.panel .label{font-size:12px;letter-spacing:.3em;color:var(--muted);font-weight:700;margin:0 0 12px}
+.en p{font-family:Georgia,"Times New Roman",serif;font-size:19px;line-height:1.85;margin:0 0 1.1em}
+.jp p{margin:0 0 1.1em}
+ul.notes{list-style:none;margin:0;padding:0}
+ul.notes li{display:flex;gap:18px;padding:7px 2px;border-bottom:1px dotted var(--rule);line-height:1.7}
+ul.notes .term{font-family:Georgia,serif;font-weight:700;min-width:11em}
+.back{display:inline-block;margin-top:26px;font-size:14px;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--accent)}
+footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:var(--muted);font-size:13px}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 16px 70px}
+ .cover{padding:52px 0 24px}
+ .toc{columns:1}
+ ul.notes li{flex-direction:column;gap:0}
+ ul.notes .term{min-width:0}
+ .en p{font-size:18px}
+}
+@media print{
+ .tabs,.back{display:none!important}
+ .panel{display:block!important;margin-bottom:28px}
+ article.piece{break-before:page;border-top:none;margin-top:0;padding-top:10px}
+ body{font-size:12pt}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="cover">
+<p class="kicker">ABSTRACT READING</p>
+<h1>抽象を読む<br>― 難解長文30選</h1>
+<p class="subtitle">東大英語・第1問レベルの抽象長文トレーニング。全30本、各200語台。</p>
+</header>
+
+<section class="intro">
+<h2 class="sec">この教材の思想</h2>
+<p>ここに集めた英文は、難しい単語を並べて難しく見せた文章ではありません。複雑な思考を正確に表そうとすると、文章は必然的に難しくなります。本書は、その「思考の複雑さゆえの難しさ」を読む訓練です。</p>
+<p>抽象的な英文を読んでいるとき、頭に流れ込んでくるのは英単語の直接的な意味の羅列です。日本語に訳してはいても直訳的で、理解が難しい。けれども、そんな不完全で硬い日本語でも、意味を理解するための材料は揃っています。</p>
+<p>第一の軸は、その材料から文章全体の意味を自力で再構築する能力です。訳文を簡単な日本語に直してもらうことではありません。「なぜそう言えるのか」という因果・対比・論理関係を自分で組み立て、抽象概念を理解する力です。直訳はその訓練環境であり、理解の完成そのものを提供するものではありません。ただし、日本語として意味がつかめない直訳は教材として失敗です。</p>
+<p>第二の軸は補助的なもので、言語情報をイメージに変換して理解の負荷を下げる能力です。単語の辞書的な対応から離れ、原文が伝えようとしている状況や関係性を日本語に移す。意訳は単に読みやすくする作業ではなく、意味を具体的なイメージに変換する作業です。ただし、意訳で意味を与えてもらうだけでは自力で読む力は鍛えられません。第二の軸は、イメージとして捉える回路を育て、第一の軸の負荷を軽減するための並行訓練です。</p>
+<p>直訳と意訳は、同じ文章を別の言葉で書いた二種類の翻訳ではありません。それぞれが異なる能力を鍛えるためにあります。</p>
+</section>
+
+<section class="intro">
+<h2 class="sec">使い方</h2>
+<ol class="how">
+<li>まず本文だけを読む。注釈は、どうしても進めないときの補助として使う。</li>
+<li>直訳で、意味を自力で再構築できたか確認する。できていない場所は、主語・述語・修飾関係と論理のつながりを確かめる。</li>
+<li>意訳で、意味がどんなイメージとして捉えられるか確認し、負荷の下げ方を学ぶ。</li>
+<li>もう一度、本文に戻る。最初に引っかかった場所がどう読めるようになったか確かめる。</li>
+</ol>
+<p>各本200語台、1本15分が目安です。テーマは自然・身体・社会・芸術・歴史など幅広く散らしてあるので、興味のあるものから読んで構いません。</p>
+</section>
+
+<section class="intro" id="toc">
+<h2 class="sec">目次</h2>
+<ol class="toc">
+<li><a href="#piece-1"><span class="no">1</span><span class="t">Forest</span><span class="w">283語</span></a></li>
+<li><a href="#piece-2"><span class="no">2</span><span class="t">Pain</span><span class="w">266語</span></a></li>
+<li><a href="#piece-3"><span class="no">3</span><span class="t">Play: Rules and Freedom</span><span class="w">279語</span></a></li>
+<li><a href="#piece-4"><span class="no">4</span><span class="t">The Limits of Seeing</span><span class="w">298語</span></a></li>
+<li><a href="#piece-5"><span class="no">5</span><span class="t">Markets and Prices</span><span class="w">282語</span></a></li>
+<li><a href="#piece-6"><span class="no">6</span><span class="t">Silence</span><span class="w">267語</span></a></li>
+<li><a href="#piece-7"><span class="no">7</span><span class="t">Imitation and Originality</span><span class="w">266語</span></a></li>
+<li><a href="#piece-8"><span class="no">8</span><span class="t">Attention</span><span class="w">285語</span></a></li>
+<li><a href="#piece-9"><span class="no">9</span><span class="t">Climate Change: Future Generations and Fairness</span><span class="w">292語</span></a></li>
+<li><a href="#piece-10"><span class="no">10</span><span class="t">Identity</span><span class="w">266語</span></a></li>
+<li><a href="#piece-11"><span class="no">11</span><span class="t">City and Public Space</span><span class="w">262語</span></a></li>
+<li><a href="#piece-12"><span class="no">12</span><span class="t">Expertise and Blindness</span><span class="w">299語</span></a></li>
+<li><a href="#piece-13"><span class="no">13</span><span class="t">Curiosity</span><span class="w">273語</span></a></li>
+<li><a href="#piece-14"><span class="no">14</span><span class="t">Law, Justice, and Punishment</span><span class="w">260語</span></a></li>
+<li><a href="#piece-15"><span class="no">15</span><span class="t">Memory as Reconstruction</span><span class="w">289語</span></a></li>
+<li><a href="#piece-16"><span class="no">16</span><span class="t">Fluency and Understanding</span><span class="w">270語</span></a></li>
+<li><a href="#piece-17"><span class="no">17</span><span class="t">Forgiveness</span><span class="w">255語</span></a></li>
+<li><a href="#piece-18"><span class="no">18</span><span class="t">History: Traces and Testimony</span><span class="w">287語</span></a></li>
+<li><a href="#piece-19"><span class="no">19</span><span class="t">Time</span><span class="w">298語</span></a></li>
+<li><a href="#piece-20"><span class="no">20</span><span class="t">Work: Automation and Skill</span><span class="w">263語</span></a></li>
+<li><a href="#piece-21"><span class="no">21</span><span class="t">Tradition</span><span class="w">261語</span></a></li>
+<li><a href="#piece-22"><span class="no">22</span><span class="t">Doubt</span><span class="w">234語</span></a></li>
+<li><a href="#piece-23"><span class="no">23</span><span class="t">Education</span><span class="w">263語</span></a></li>
+<li><a href="#piece-24"><span class="no">24</span><span class="t">Grief</span><span class="w">274語</span></a></li>
+<li><a href="#piece-25"><span class="no">25</span><span class="t">Measurement</span><span class="w">265語</span></a></li>
+<li><a href="#piece-26"><span class="no">26</span><span class="t">Freedom</span><span class="w">299語</span></a></li>
+<li><a href="#piece-27"><span class="no">27</span><span class="t">Care</span><span class="w">257語</span></a></li>
+<li><a href="#piece-28"><span class="no">28</span><span class="t">Language and Thought</span><span class="w">299語</span></a></li>
+<li><a href="#piece-29"><span class="no">29</span><span class="t">Risk</span><span class="w">259語</span></a></li>
+<li><a href="#piece-30"><span class="no">30</span><span class="t">Trust</span><span class="w">295語</span></a></li>
+</ol>
+</section>
+
+
+<article class="piece" id="piece-1">
+<div class="piece-head">
+<p class="no">No. 1</p>
+<h2>Forest</h2>
+<p class="meta">283語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>A forest looks, at first glance, like a collection of trees competing for light. Each trunk rises toward the canopy, each root searches for water, and the weakest are shaded into silence. It is easy to read nature here as a war of individuals, and to borrow that reading as a lesson for human society.</p>
+<p>But the forest is also a system of transfers. Fallen leaves become soil; fungi connect roots; a dead tree shelters insects, birds, and seedlings. What appears as waste from the standpoint of one organism is a condition of life for another. Competition is real, but it operates inside dependencies that competition alone cannot explain.</p>
+<p>Evolutionary language often hides this doubleness. To call a trait an adaptation is to say that it was shaped by natural selection under particular conditions, not that it was intended, optimal, or morally instructive. A behavior may spread because it helps reproduction, because it is linked to another trait, or because the environment has not yet punished it. Survival is evidence, but evidence of what must be argued, not assumed.</p>
+<p>Humans are tempted to turn such descriptions into permissions. If nature is red in tooth and claw, cruelty can present itself as honesty; if nature is harmonious, cooperation can claim the authority of biology. Both moves select the part of nature that flatters a prior conviction and call the selection a discovery.</p>
+<p>The forest teaches, if it teaches at all, a more difficult lesson: individuals matter, and so do the relations that make individuality possible. To understand a living system, we must ask not only who wins, but what circulates, what decays, and what quietly keeps the whole from becoming a desert of victors.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">canopy</span><span class="gloss">林冠、樹冠</span></li>
+<li><span class="term">shaded into silence</span><span class="gloss">日陰に追いやられ、存在感を失っていく</span></li>
+<li><span class="term">transfer</span><span class="gloss">受け渡し、移動</span></li>
+<li><span class="term">fungi</span><span class="gloss">菌類</span></li>
+<li><span class="term">seedling</span><span class="gloss">苗木、実生</span></li>
+<li><span class="term">standpoint</span><span class="gloss">観点、立場</span></li>
+<li><span class="term">dependency</span><span class="gloss">依存関係</span></li>
+<li><span class="term">trait</span><span class="gloss">形質、特性</span></li>
+<li><span class="term">adaptation</span><span class="gloss">適応</span></li>
+<li><span class="term">natural selection</span><span class="gloss">自然選択</span></li>
+<li><span class="term">red in tooth and claw</span><span class="gloss">牙と爪を血で赤くした、弱肉強食の</span></li>
+<li><span class="term">flatter</span><span class="gloss">おもねる、都合よく肯定する</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>森は一見すると、光を求めて競う木々の集まりのように見える。各幹は林冠へ向かって伸び、各根は水を探し、最も弱いものは影にされて沈黙へ追いやられる。ここで自然を個人の戦争として読み、その読みを人間社会への教訓として借りることは容易である。</p>
+<p>しかし森は、物質や資源が受け渡される仕組みでもある。落ちた葉は土壌になり、菌類は根をつなぎ、死んだ木は昆虫、鳥、苗木をかくまう。一つの生物の観点から無駄として現れるものは、別のものにとって生命の条件である。競争は現実であるが、競争だけでは説明できない相互依存関係に支えられた仕組みの中で起きている。</p>
+<p>進化の言語はしばしばこの二重性を隠す。ある形質を進化上の適応と呼ぶことは、それが特定の条件のもとで自然選択によって形作られたと言うことであり、それが意図された、最適な、または道徳的に教訓的であると言うことではない。行動は、それが繁殖を助けるから、別の形質と結びついているから、または環境によってまだ不利な方向へ選択されていないから広がりうる。生存は証拠であるが、何の証拠かは、想定するのではなく論証しなければならない。</p>
+<p>人間はそのような記述を、自分たちの行動を正当化する根拠に変えたくなる。自然界が弱肉強食の世界であるなら、残酷さは自らを正直さとして提示しうる。自然が調和しているなら、協力は生物学の権威を主張しうる。両方の動きは、あらかじめ抱いていた自分たちの信念を都合よく肯定してくれる自然の一面だけを選び、その選択を発見と呼ぶ。</p>
+<p>森は、もし教えるなら、より困難な教訓を教える。個人は重要であり、一人ひとりの独自性を成り立たせている関係もまた重要である。生きている体系を理解するためには、私たちは誰が勝つかだけでなく、何が循環し、何が分解され、何が朽ちていくのか、何が全体を勝者の砂漠になることから静かに守っているかを問わなければならない。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>森は一見、光を求めて競う木の集まりに見える。幹は林冠へ伸び、根は水を探し、弱い木は影の中で沈黙していく。自然を個人同士の戦争として読み、その読み方を人間社会の教訓として借りるのはたやすい。</p>
+<p>しかし森は、物質や資源が受け渡される仕組みでもある。落ち葉は土になり、菌類は根をつなぎ、枯れ木は昆虫や鳥や苗木をかくまう。一つの生物にとって無駄に見えるものが、別の生物にとって生きる条件になる。競争は現実だが、競争だけでは説明できない相互依存関係に支えられた仕組みの中で起きている。</p>
+<p>進化を語る言葉は、この二重性を隠しがちだ。ある形質を適応と呼ぶのは、特定の条件のもとで自然選択によって形作られたという意味であり、意図されたとか、最適だとか、道徳的な教訓だという意味ではない。行動が広がるのは、繁殖を助けるからかもしれないし、別の形質と結びついているからかもしれないし、その環境では、まだ不利になるような自然選択が働いていないからかもしれない。生き残ったことは証拠だが、何の証拠なのかは、想定ではなく議論によって示されなければならない。</p>
+<p>人はそうした自然の記述を、自分たちの行動を正当化する免罪符に変えたがる。自然が弱肉強食なら残酷さは正直さの顔をし、自然が調和しているなら協力は生物学の権威を主張できる。どちらも、もともとの確信に都合のよい部分だけを自然から選び、その選択を発見と呼んでいる。</p>
+<p>森が何かを教えるとすれば、より難しい教訓だ。個人は大事であり、一人ひとりの独自性を成り立たせている関係も大事だということである。生きている仕組みを理解するには、誰が勝つかだけでなく、何が循環し、何が朽ちていくのか、何が全体を勝者だけの砂漠にしないよう静かに支えているかを問わなければならない。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-2">
+<div class="piece-head">
+<p class="no">No. 2</p>
+<h2>Pain</h2>
+<p class="meta">266語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Pain often acts as a warning, but it is not a simple meter. A small injury can hurt intensely, while a serious disease may advance in silence. The body does not report damage with the neutrality of an instrument; it interprets, amplifies, and sometimes remembers threats that are no longer present.</p>
+<p>This makes pain both indispensable and unreliable. Without it, we would not withdraw from fire, rest a fracture, or seek help for infection. With it, we may guard a healed limb as if it were still broken, organizing life around a danger that has passed. The alarm protects by being sensitive, and sensitivity produces false alarms.</p>
+<p>Medicine therefore faces a double task. It must treat pain as evidence without treating it as a complete explanation. To dismiss a patient&#x27;s report because scans are normal is to confuse visibility with reality. To accept every interpretation the patient gives is also a mistake, since fear, expectation, and past experience shape what is felt.</p>
+<p>The social response matters as much as the biological mechanism. People whose pain is doubted must perform suffering convincingly to receive care, while others are believed before they speak. Credibility becomes part of treatment, and its unequal distribution can turn a symptom into a struggle for recognition.</p>
+<p>To listen to pain well is neither to obey it blindly nor to silence it efficiently. It is to ask what the body is protecting, what it may have learned too well, and what kind of life the person is trying to return to. Healing begins when the signal is heard as information, not as a verdict.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">meter</span><span class="gloss">計器、測定器</span></li>
+<li><span class="term">advance</span><span class="gloss">進行する</span></li>
+<li><span class="term">neutrality</span><span class="gloss">中立性</span></li>
+<li><span class="term">amplify</span><span class="gloss">増幅する</span></li>
+<li><span class="term">indispensable</span><span class="gloss">不可欠な</span></li>
+<li><span class="term">fracture</span><span class="gloss">骨折</span></li>
+<li><span class="term">guard</span><span class="gloss">かばう、守る</span></li>
+<li><span class="term">false alarm</span><span class="gloss">誤報、空警報</span></li>
+<li><span class="term">dismiss</span><span class="gloss">退ける、軽視する</span></li>
+<li><span class="term">visibility</span><span class="gloss">見えること</span></li>
+<li><span class="term">credibility</span><span class="gloss">信じてもらえるかどうか</span></li>
+<li><span class="term">verdict</span><span class="gloss">判決、断定</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>痛みはしばしば警告として働くが、それは単純な計器ではない。小さな怪我は激しく痛みうるが、深刻な病気は沈黙の中で進行しうる。身体は損傷をそのまま中立的に伝えるのではない。脅威を解釈し、増幅し、ときにはすでに存在しない脅威にまで反応する。</p>
+<p>これは痛みを不可欠であり信頼できないものにする。それなしでは、私たちは火から退かず、骨折した部位を安静にせず、感染したときに助けを求めないだろう。それとともに、私たちは治った手足をまだ壊れているかのようにかばい、すでに過ぎ去った危険を中心に生活を組み立ててしまうことがある。警報は敏感であることによって守り、敏感さは誤報を生む。</p>
+<p>医学はしたがって二重の課題に直面する。それは痛みを完全な説明として扱うことなしに、証拠として扱わなければならない。スキャンが正常であるから患者の報告を退けることは、見えることを現実と混同することである。患者が与えるあらゆる解釈を受け入れることも誤りである。なぜなら恐れ、期待、過去の経験が感じられるものを形作るからである。</p>
+<p>社会的な応答は生物学的な仕組みと同じくらい重要である。痛みを疑われる人々は、ケアを受けるために、自分の苦しみを信じてもらえるように示さなければならないが、他者は話す前に信じられる。患者の訴えが信じてもらえるかどうかも、治療の一部となり、その不均等な分布は症状を承認への闘争へ変えうる。</p>
+<p>痛みによく耳を傾けることは、それに盲目的に従うことでも、それを効率的に沈黙させることでもない。それは身体が何を守っているか、身体が何を過剰に学習してしまった可能性があるのか、人がどのような生活へ戻ろうとしているかを問うことである。治癒は痛みという信号が、最終的な判断ではなく情報として受け止められるとき始まる。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>痛みはしばしば警告として働くが、単純な計器ではない。小さな怪我が激しく痛むこともあれば、深刻な病気が静かに進むこともある。身体は道具のような中立さで損傷を報告しない。脅威を解釈し、増幅し、ときにはすでに存在しない脅威にまで反応する。</p>
+<p>だから痛みは不可欠でありながら当てにならない。痛みがなければ、火から手を引かず、骨折した部分を休ませず、感染したときに助けを求めないだろう。痛みがあると、治った手足をまだ壊れているかのようにかばい、過ぎた危険を中心に生活を組み立ててしまうこともある。警報は敏感だからこそ守り、敏感さは誤報も生む。</p>
+<p>医学は二重の課題に直面する。痛みを証拠として扱いながら、完全な説明として扱ってはならない。画像が正常だからと患者の訴えを退けるのは、見えることと現実を混同することだ。患者の解釈をすべて受け入れるのも誤りである。恐れや期待や過去の経験が、感じ方を形作るからだ。</p>
+<p>社会の応答も、生物学的な仕組みと同じくらい重要だ。痛みを疑われる人は、世話を受けるために、自分の苦しみを信じてもらえるように示さなければならない。他方、話す前から信じられる人もいる。信じてもらえるかどうかが治療の一部になり、その不均等は症状を、認めてもらうための闘いに変えうる。</p>
+<p>痛みにうまく耳を傾けるとは、盲目的に従うことでも、効率よく黙らせることでもない。身体が何を守っているのか、何を学びすぎたのか、その人がどんな生活に戻ろうとしているのかを問うことだ。治癒は、信号が判決ではなく情報として聞かれるときに始まる。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-3">
+<div class="piece-head">
+<p class="no">No. 3</p>
+<h2>Play: Rules and Freedom</h2>
+<p class="meta">279語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Play is often defended as useful: it builds skills, relieves stress, and prepares children for adult life. These claims may be true, but they miss something essential. Play is not only a means to development. It is a way of entering a world whose rules are accepted precisely so that freedom can appear inside them.</p>
+<p>A game makes this visible. Players agree that a ball must not be touched with the hands, that a word counts only if it fits the grid, or that a pretend shop uses leaves as money. The constraints are artificial, yet the emotions are real. By limiting what may be done, rules create a space in which invention matters.</p>
+<p>This is why play cannot be reduced to relaxation. It involves risk, failure, negotiation, and sometimes humiliation. Children learn not only how to win but how to dispute a rule, resolve a quarrel, and continue after losing. The seriousness of play lies in the fact that its consequences are contained but not imaginary.</p>
+<p>Adults often lose this relation to rules. We treat them either as burdens to evade or as commands that excuse judgment. Play suggests a third attitude: rules can be chosen, tested, revised, and still binding while they last. Freedom is not the absence of form, but the capacity to inhabit form without being reduced to it.</p>
+<p>To protect play, then, is not merely to schedule leisure. It is to preserve places where outcomes are not fully managed, where uselessness is permitted, and where people can practice agency without every act becoming a measure of worth. A society that cannot play may still be efficient, but it will have forgotten how to begin.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">defend</span><span class="gloss">擁護する、正当化する</span></li>
+<li><span class="term">essential</span><span class="gloss">本質的な</span></li>
+<li><span class="term">means</span><span class="gloss">手段</span></li>
+<li><span class="term">pretend</span><span class="gloss">ふりをする、ごっこの</span></li>
+<li><span class="term">constraint</span><span class="gloss">制約</span></li>
+<li><span class="term">artificial</span><span class="gloss">人工的な</span></li>
+<li><span class="term">negotiation</span><span class="gloss">交渉</span></li>
+<li><span class="term">humiliation</span><span class="gloss">屈辱</span></li>
+<li><span class="term">dispute</span><span class="gloss">異議を唱える</span></li>
+<li><span class="term">contained</span><span class="gloss">枠の中に収められた</span></li>
+<li><span class="term">evade</span><span class="gloss">回避する</span></li>
+<li><span class="term">agency</span><span class="gloss">主体性、行為する力</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>遊びはしばしば有用なものとして擁護される。それは技能を築き、ストレスを和らげ、子供を大人の生活に備えさせる。これらの主張は真実かもしれないが、本質的な何かを見逃している。遊びは発達への手段だけではない。それは、自由がその規則の内側に現れるようにこそ、人々が受け入れる規則を持った世界へ入る方法である。</p>
+<p>ゲームはこれを見えるものにする。遊び手は、ボールは手で触れられてはならないこと、ある言葉が、マス目に収まる場合にだけ有効と認められること、またはごっこの店が葉を貨幣として使うことに同意する。制約は人工的であるが、感情は現実である。何がなされうるかを制限することによって、規則は創意が意味を持つ空間を作る。</p>
+<p>これが遊びがくつろぎに還元されえない理由である。それは危険、失敗、交渉、そして時には屈辱を含む。子供は勝ち方だけでなく、規則に異議を唱える方法、口論を解決する方法、負けた後に続ける方法を学ぶ。遊びの真剣さは、遊びの結果は一定の枠内に収まるものの、そこで生じる結果や感情は現実のものであるという事実にある。</p>
+<p>大人はしばしば規則とのこの関係を失う。私たちはそれらを回避すべき負担か、判断しなくて済ませる命令のどちらかとして扱う。遊びは第三の態度を示唆する。規則は自分たちで選び、試し、改めることができる。それでも、その規則が有効である間は従うべきものとなる。自由は形式の不在ではなく、それに還元されずに形式に住む能力である。</p>
+<p>遊びを守ることは、したがって、単に余暇の時間を確保することではない。それは結果が完全には管理されず、役に立たないことが許され、人々が一つひとつの行為が自分の価値を測る尺度になることなく、自ら考え行動する力を試せる場所を残すことである。遊べない社会は依然として効率的かもしれないが、始める方法を忘れているだろう。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>遊びは有用だとして擁護されがちだ。技能を育て、ストレスを和らげ、子供を大人の生活に備えさせる、と。そうした主張は正しいかもしれないが、本質的な何かを見逃している。遊びは発達の手段だけではない。自由がその中で現れるようにこそ受け入れられる規則を持つ世界へ、入っていく方法である。</p>
+<p>ゲームがこれを見える形にする。ボールには手で触れてはいけない、言葉はマス目に収まるときだけ有効になる、ごっこの店では葉がお金になる。遊び手はそう同意する。ルールによる制約は人為的なものだが、そこで生まれる感情は本物である。できることを制限することで、規則は創意が意味を持つ空間を作る。</p>
+<p>だから遊びはくつろぎに還元できない。危険も、失敗も、交渉も、時には屈辱も含む。子供は勝ち方だけでなく、規則に異議を唱えること、口論を解決すること、負けた後も続けることを学ぶ。遊びの真剣さは、結果が枠の中に収められていながら、そこで生じる結果や感情は現実のものであることにある。</p>
+<p>大人は規則とのこの関係を失いがちだ。規則を、回避すべき負担か、判断しなくて済ませてくれる命令かのどちらかとして扱う。遊びが示すのは第三の態度である。規則は選ぶことも、試すことも、改めることもでき、それでも続く間は拘束力を持つ。自由とは形式がないことではなく、形式に還元されずにその中に住む力である。</p>
+<p>だから遊びを守るとは、単に余暇の時間を確保することではない。結果が完全には管理されず、無用であることが許され、一つひとつの行為が自分の価値を測る尺度になることなく、自ら考え行動する力を試せる場所を残すことだ。遊べない社会は効率的ではありえても、始める方法を忘れてしまっているだろう。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-4">
+<div class="piece-head">
+<p class="no">No. 4</p>
+<h2>The Limits of Seeing</h2>
+<p class="meta">298語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>We assume seeing lets the world in, as if perception were a recording and disagreement meant inattention or dishonesty. Yet witnesses to the same event may see it differently.</p>
+<p>Perception is not first completed and then interpreted; the two shape each other. Expectation shapes not only how we interpret what we see, but what we see. In a duck-rabbit drawing, lines do not change, yet what is seen does: the same stimulus can be organized in more than one way, and expectation helps determine which prevails.</p>
+<p>If perception is thus shaped by expectation, how can any interpretation claim greater authority than another? All might seem equally defensible, since we lack direct access to the world as it is. Resisting this temptation leaves a problem: if bias conditions perception, by what standard is one interpretation more adequate than another?</p>
+<p>Yet constructed perception is not unconstrained perception. An interpretation remains answerable to evidence: it can fail to predict what happens next, sit uneasily with others&#x27; observations, or fail to accommodate facts a rival interpretation explains without strain. Objectivity comes neither from escaping one&#x27;s point of view nor from securing agreement, since communities share blind spots. An interpretation is more objective insofar as it rests on evidence that has withstood critical examination.</p>
+<p>Recognizing these limits is not abandoning conviction but changing its character. Conviction closed to correction feels strong because nothing counts against it, yet this strength comes at the cost of responsiveness to the world it claims to describe. Another kind of conviction can be held firmly, resting on evidence that has withstood scrutiny, while open to evidence that would require revision. We cannot step outside our own seeing, but need not be imprisoned within it, provided we treat interpretations as hypotheses answerable to evidence we have yet to encounter.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">perception</span><span class="gloss">知覚。見る・聞くなどを通して外界を認識する働き</span></li>
+<li><span class="term">witness</span><span class="gloss">目撃者</span></li>
+<li><span class="term">stimulus</span><span class="gloss">刺激（複数形 stimuli）</span></li>
+<li><span class="term">prevail</span><span class="gloss">優勢になる、勝る</span></li>
+<li><span class="term">defensible</span><span class="gloss">擁護できる、成り立つ</span></li>
+<li><span class="term">bias</span><span class="gloss">偏り、先入観</span></li>
+<li><span class="term">answerable to</span><span class="gloss">〜に対して正当性を示す必要がある、〜に照らして検証される</span></li>
+<li><span class="term">accommodate</span><span class="gloss">（事実などを）説明に取り込む、整合的に説明する</span></li>
+<li><span class="term">blind spot</span><span class="gloss">盲点</span></li>
+<li><span class="term">insofar as</span><span class="gloss">〜する限りにおいて</span></li>
+<li><span class="term">withstand</span><span class="gloss">耐える、持ちこたえる（withstood）</span></li>
+<li><span class="term">conviction</span><span class="gloss">確信</span></li>
+<li><span class="term">scrutiny</span><span class="gloss">精査、厳しい吟味</span></li>
+<li><span class="term">hypothesis</span><span class="gloss">仮説（複数形 hypotheses）</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>私たちは、見ることが世界を中に入れると想定する。あたかも知覚が記録であり、意見の不一致が不注意か不誠実を意味するかのように。しかし同じ出来事の目撃者たちは、それを異なって見るかもしれない。</p>
+<p>知覚は、まず完成し、それから解釈されるのではない。その二つは互いを形作る。期待は、私たちが見たものをどう解釈するかだけでなく、何を見るかをも形作る。アヒルとウサギの絵では、線は変化しないが、見られるものは変化する。同じ刺激は複数の仕方で組織されうるし、期待はどちらが優勢になるかを決める助けになる。</p>
+<p>知覚がこのように期待によって形作られるなら、どうしてある解釈が別の解釈より大きな権威を主張できるのか。すべては等しく擁護可能に思えるかもしれない。私たちは、あるがままの世界に直接アクセスする手段を持たないからである。この誘惑に抵抗することは問題を残す。偏りが知覚を条件づけるなら、どのような基準によって、ある解釈は別の解釈より適切なのか。</p>
+<p>しかし、構成された知覚は、制約されていない知覚ではない。解釈は証拠に照らして正当性を示すことを求められる。それは次に何が起こるかを予測することに失敗しうるし、他者の観察とうまく合わないこともあるし、競合する解釈なら無理なく説明できる事実を、自らの解釈では説明できないこともある。客観性は、自分の視点から逃れることからも、合意を確保することからも生じない。共同体は盲点を共有するからである。解釈は、批判的検討に耐えてきた証拠に基づく限りにおいて、より客観的である。</p>
+<p>これらの限界を認めることは、確信を捨てることではなく、その性格を変えることである。修正に対して閉じられた確信は、それに反するものが何も反証として認められないために、強固に感じられる。しかしこの強さは、それが記述すると主張する世界への応答性を犠牲にして得られる。別の種類の確信は、精査に耐えてきた証拠に基づきながら、修正を必要とする証拠に対して開かれたまま、固く保持されうる。私たちは自分自身の見ることの外に出ることはできないが、その中に閉じ込められる必要はない。解釈を、私たちがまだ出会っていない証拠に照らして正当性を示すことを求められる仮説として扱う限りにおいて。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>私たちは、目で見れば世界がそのまま入ってくるように考えがちだ。知覚は記録のようなもので、見え方が食い違うのは注意不足か不誠実さのせいだ、と。けれども、同じ出来事を見た人同士でも、見え方は違うことがある。</p>
+<p>知覚がまず完成してから解釈が始まるのではない。両者は互いに影響し合っている。期待は、見たものをどう意味づけるかだけでなく、何が見えるか自体を左右する。アヒルにもウサギにも見える絵では、線は変わらないのに見えるものは変わる。同じ刺激でも組み立て方は一つではなく、どちらに見えるかには期待が関わっている。</p>
+<p>では、知覚が期待に形作られているなら、ある解釈が別の解釈よりも強い正当性を持つと言える根拠は何か。世界そのものに直接触れられない以上、どの解釈も同じくらい成り立つように思えるかもしれない。この考えを退けても問題は残る。偏りが知覚を左右するなら、何を基準に一方をより適切だと言えるのか。</p>
+<p>しかし、知覚が構成されることは、知覚が何の制約も受けないことではない。解釈は証拠に照らして検証される。次に起こることを予測できなかったり、他人の観察と合わなかったり、別の解釈なら無理なく説明できる事実を説明できなかったりする。客観性は、自分の視点を離れることからも、みんなが同意することからも生まれない。集団は盲点を共有するからだ。解釈が客観的だと言えるのは、批判的な検討に耐えてきた証拠に基づいている範囲においてである。</p>
+<p>こうした限界を認めることは、確信を捨てることではない。確信のあり方を変えることだ。修正を受け付けない確信は、反証が何も通用しないために強く見える。しかしその強さは、自分が記述しようとする世界の実情に応じて考えを改める力を失うことで得られている。もう一つの確信は、厳しい吟味に耐えた証拠に基づき、修正を迫る証拠にも開かれながら、固く持ち続けることができる。私たちは自分の見え方の外には出られない。だが、解釈を、まだ出会っていない証拠によって検証される仮説として扱うなら、その中に閉じ込められずに済む。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-5">
+<div class="piece-head">
+<p class="no">No. 5</p>
+<h2>Markets and Prices</h2>
+<p class="meta">282語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>A price looks like a fact. It is printed on a label, quoted on a screen, and treated as the value of a thing. But a price is not a property in the way weight is. It is the outcome of a situation: who needs what, who can wait, who has alternatives, and who is forced to decide now.</p>
+<p>Markets are praised because they gather dispersed information. No central planner could know every shortage, desire, and local constraint, yet prices move as if the system knew. This is a real achievement. It is also easy to overread. A price reflects supply and effective demand, not need alone; willingness to pay is shaped by wealth, urgency, and power.</p>
+<p>When water is cheap in a rich district and expensive in a poor one, the market has not discovered that water matters less to the rich. It has recorded differences in infrastructure, bargaining position, and the cost of refusal. To treat the resulting number as a moral verdict is to confuse coordination with justice.</p>
+<p>None of this implies that prices should be ignored. Holding prices below the level at which supply meets demand can hide scarcity and create queues, favoritism, or black markets. The question is which goods should be allocated mainly by price, which require public guarantee, and where a price signal needs correction because its costs fall on people outside the transaction.</p>
+<p>A price, then, is information, but not innocence. It tells us something about a system of choices under constraints. To read it well is to ask what it measures, what it omits, and who had no meaningful choice but to accept it, or no means to enter the market at all.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">property</span><span class="gloss">属性、性質</span></li>
+<li><span class="term">outcome</span><span class="gloss">結果</span></li>
+<li><span class="term">dispersed information</span><span class="gloss">分散した情報</span></li>
+<li><span class="term">central planner</span><span class="gloss">中央計画者</span></li>
+<li><span class="term">constraint</span><span class="gloss">制約</span></li>
+<li><span class="term">overread</span><span class="gloss">読み取りすぎる</span></li>
+<li><span class="term">effective demand</span><span class="gloss">有効需要（購買力に裏打ちされた需要）</span></li>
+<li><span class="term">willingness to pay</span><span class="gloss">支払い意思</span></li>
+<li><span class="term">bargaining position</span><span class="gloss">交渉上の立場</span></li>
+<li><span class="term">coordination</span><span class="gloss">調整</span></li>
+<li><span class="term">scarcity</span><span class="gloss">希少性、不足</span></li>
+<li><span class="term">allocate</span><span class="gloss">配分する</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>価格は事実のように見える。それはラベルに印刷され、画面に表示され、物の価値として扱われる。しかし価格は重さのようには属性ではない。それは状況の結果である。誰が何を必要とし、誰には待つ余裕があり、誰には代替手段があり、誰が今すぐ決断せざるを得ないのか。</p>
+<p>市場は分散した情報を集めるため称賛される。中央計画者はあらゆる不足、欲望、地元の制約を知ることはできないだろうが、市場全体が知っているかのように、価格が変動する。これは市場の確かな成果である。それを読み取りすぎることも容易である。価格は供給と有効需要を反映し、必要だけを反映しない。支払い意思は富、緊急さ、力によって形作られる。</p>
+<p>水が豊かな地区で安く、貧しい地区で高いとき、市場は水が豊かな者にとってより重要でないことを発見したのではない。それはインフラ、交渉上の立場、取引を拒むことの代償の違いを記録したのである。結果として生じた数を道徳的判決として扱うことは、調整を正義と混同することである。</p>
+<p>このいずれも価格が無視されるべきだということを意味しない。価格を、供給量と需要量が一致する水準より低く抑えることは、不足を隠し、行列、えこひいき、または闇市場を生みうる。問いは、どの財が主に価格によって配分されるべきか、どれが公的保証を要求するか、そして価格シグナルが、取引の外にいる人々に費用を負わせているため、どこで修正を必要とするかである。</p>
+<p>価格は、したがって、情報ではあるが、何の偏りもない情報ではない。それは制約のもとでの選択の体系について何かを私たちに語る。それをよく読むことは、それが何を測り、何を省略し、誰には、その価格を受け入れる以外に実質的な選択肢がなかったのか、または市場にまったく入る手段を持たなかったかを問うことである。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>価格は事実のように見える。ラベルに印刷され、画面に表示され、物の価値として扱われる。しかし価格は重さのような性質ではない。状況の結果だ。誰が何を必要とし、誰が待てて、誰に代わりがあり、誰が今決めざるを得ないかで決まる。</p>
+<p>市場は分散した情報を集める点で称賛される。中央の計画者があらゆる不足や欲望や地域の制約を知ることはできないのに、市場全体が情報を把握しているかのように、価格が動く。これは市場が実際に果たしている重要な機能だ。だが読み取りすぎるのもたやすい。価格が反映するのは供給と、実際に支払う能力を伴った需要であり、必要だけではない。支払おうとする額は富や緊急さや力に左右される。</p>
+<p>豊かな地区で水が安く、貧しい地区で高いとき、市場は水が豊かな人にはさほど重要でないと発見したわけではない。インフラや交渉上の立場や、その条件を受け入れない場合に生じる不利益の違いを記録したのだ。その数字を道徳的な判決として扱うのは、調整と正義を混同することである。</p>
+<p>だからといって価格を無視すべきだということにはならない。価格を市場で需要量と供給量が釣り合う水準より低く設定すれば、不足が見えなくなり、行列やえこひいきや闇市場が生まれるかもしれない。問いは、どの財を主に価格で配分すべきか、どれに公的な保証が必要か、取引に参加していない人々にまで費用が及ぶ場合、価格の示す情報をどう修正すべきかだ。</p>
+<p>価格は情報を伝えるが、そこには社会の力関係や制約も反映されている。制約の中で人々がどう選んでいるかについて何かを教えてくれる。それをよく読むとは、何を測り、何を省き、誰がその価格を受け入れるしかなかったのか、あるいは市場に入る手段すらなかったかを問うことだ。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-6">
+<div class="piece-head">
+<p class="no">No. 6</p>
+<h2>Silence</h2>
+<p class="meta">267語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Silence is often treated as absence: the absence of speech, opinion, or response. But silence can be an action. It can protect, refuse, punish, or make room. Its meaning depends not only on what is not said, but on who is silent, before whom, and at what cost.</p>
+<p>In a conversation, a pause may allow a thought to form that haste would have prevented. In a meeting, silence after a proposal may signal consent, fear, or the calculation that speaking will change nothing. The same outward quiet can therefore conceal opposite inner states. To interpret silence responsibly, we must ask what speech would have risked.</p>
+<p>This is especially true where power is unequal. The silence of the powerful is rarely empty; it can decide which questions receive answers and which harms remain unnamed. The silence of the less powerful may be a strategy for survival, not evidence of agreement. Treating both as the same kind of neutrality mistakes form for function.</p>
+<p>Yet speech is not always the remedy. Compelled confession, forced apology, and the demand to explain oneself can become forms of domination. A person may need silence not to evade truth, but to keep a part of experience from being reduced to the terms available for public consumption.</p>
+<p>The ethical question, then, is not simply whether to speak or remain silent. It is who bears the burden of speech, who is protected by silence, and whether quiet is chosen or imposed. Silence can be a refuge, a weapon, or a wound. We misread it when we assume that nothing is happening because nothing is being said.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">absence</span><span class="gloss">欠如、ないこと</span></li>
+<li><span class="term">make room</span><span class="gloss">余地を生み出す、他者が入り込める余地を作る</span></li>
+<li><span class="term">signal</span><span class="gloss">示す、合図する</span></li>
+<li><span class="term">calculation</span><span class="gloss">打算、状況を踏まえた判断（ここでは「言っても変わらないという判断」）</span></li>
+<li><span class="term">conceal</span><span class="gloss">隠す</span></li>
+<li><span class="term">responsibly</span><span class="gloss">責任を持って、背景を踏まえて慎重に</span></li>
+<li><span class="term">unnamed</span><span class="gloss">名指しされない、問題として表に出されない</span></li>
+<li><span class="term">neutrality</span><span class="gloss">中立性</span></li>
+<li><span class="term">form / function</span><span class="gloss">形／機能</span></li>
+<li><span class="term">evade</span><span class="gloss">逃れる、避ける</span></li>
+<li><span class="term">public consumption</span><span class="gloss">世間の目にさらされ、消費の対象となること</span></li>
+<li><span class="term">burden</span><span class="gloss">負担、重荷</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>沈黙はしばしば欠如として扱われる。発言、意見、または応答の欠如として。しかし沈黙は行為でありうる。それは、何かを守り、拒み、罰し、あるいは他者のための余地を生み出すことができる。その意味は、何が言われていないかだけでなく、誰が沈黙しているか、誰の前で沈黙しているのか、そしてどれほどの代償を伴っているのかに依存する。</p>
+<p>会話において、間は、急いでいたら生まれなかったであろう考えが形成されることを許すかもしれない。会議において、提案の後の沈黙は、同意、恐れ、または発言が何も変えないだろうという計算を示すかもしれない。同じ外側の静けさは、したがって、反対の内側の状態を隠すことができる。沈黙を責任を持って解釈するためには、私たちは発言することで何を危険にさらすことになったのかを問わなければならない。</p>
+<p>これは、力が不平等なところで特に真実である。力を持つ人々の沈黙には、たいてい何らかの意味や働きがある。それは、どの問いに答えが与えられ、どのような被害が問題として取り上げられないままになるかを決定できる。より弱い立場にある人々の沈黙は、同意の証拠ではなく、生き残るための戦略かもしれない。両方を同じような中立的なものとして扱うことは、表面的な形と実際の働きを取り違えることである。</p>
+<p>しかし発言は常に救済策ではない。強制された告白、強制された謝罪、そして自分自身を説明せよという要求は、支配の形態になることができる。人は、真実から逃れるためではなく、自分の経験の一部が、世間にさらされ消費されるための言葉に押し込められるのを防ぐために、沈黙を必要とするかもしれない。</p>
+<p>倫理的な問いは、したがって、単に発言するか沈黙したままでいるかではない。それは、誰が発言の負担を負うか、誰が沈黙によって守られるか、そして、その沈黙が自ら選んだものなのか、他者から強いられたものなのかである。沈黙は避難所、武器、または傷でありうる。私たちは、何も言われていないから何も起こっていないと想定するとき、それを読み誤る。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>沈黙は、何かがないこととして扱われがちだ。発言がない、意見がない、応答がない、というように。しかし沈黙は行為になりうる。守ることも、拒むことも、罰することも、誰かが話したり考えたりできる余地を残すこともできる。その意味は、何が言われなかったかだけでは決まらない。誰が、誰の前で、どれほどの代償を払って黙っているかで決まる。</p>
+<p>会話の間は、急げば生まれなかった考えが形になる時間を与えるかもしれない。会議で提案の後に続く沈黙は、同意かもしれないし、恐れかもしれないし、どうせ話しても何も変わらない、という見切りかもしれない。外から見れば同じ静けさでも、内側は正反対でありうる。沈黙を慎重に読むには、もし話していたら何が危うくなったかを考えなければならない。</p>
+<p>力の差がある場では、なおさらそうである。力を持つ側が黙っているとき、そこにはたいてい何らかの意図や影響力がある。どの問いが答えを受け、どの被害や不正が、問題として取り上げられないままになるかを決めてしまう力を持つ。力の弱い側の沈黙は、同意の証拠ではなく、生き延びるための戦略かもしれない。両方を同じ中立とみなすのは、形と働きを取り違えることである。</p>
+<p>だが、話すことが常に解決になるわけではない。無理に告白させること、無理に謝らせること、自分を説明せよと迫ることは、支配の形になりうる。人は、真実から逃げるためではなく、自分の経験の一部が、世間に説明され、消費されるための言葉に無理やり当てはめられてしまうのを防ぐために、沈黙を必要とするかもしれない。</p>
+<p>だから倫理的な問いは、話すべきか黙るべきか、だけではない。話す負担を誰が負うのか、沈黙によって誰が守られるのか、その沈黙は自分で選んだものなのか、それとも誰かに強いられたものなのか、である。沈黙は避難所にも、武器にも、傷にもなる。何も言われていないから何も起きていない、と思ったとき、私たちは沈黙を読み誤る。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-7">
+<div class="piece-head">
+<p class="no">No. 7</p>
+<h2>Imitation and Originality</h2>
+<p class="meta">266語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Imitation is often treated as the opposite of originality, as if an artist must either copy the past or escape it. But no one learns to see, speak, or compose from nothing. A painter studies hands by copying hands; a writer absorbs rhythms before finding a sentence that sounds like her own. The question is not whether influence exists, but what kind of work it is made to do.</p>
+<p>There is imitation that substitutes for judgment. It borrows the surface of a successful style because the surface is recognizable, and recognition is mistaken for value. Such work may be skillful, even pleasurable, yet it asks little of its maker or audience. It reassures us that we already know what excellence looks like.</p>
+<p>There is also imitation as discipline. To reproduce a difficult form is to discover decisions hidden inside it: why this pause, this color, this restraint. The copy becomes a way of thinking with another mind, not surrendering to it. Failure to match the original can be instructive, revealing habits the imitator did not know she had.</p>
+<p>Originality, on this view, is not creation without ancestry. It is a transformation in which inherited materials are put under new pressure. A familiar story told from the position of a minor character, a traditional form forced to carry contemporary grief: novelty appears when relation changes, not when influence disappears.</p>
+<p>We should therefore ask of any work not, is it entirely new, but what has it done with what it received? Art advances when imitation becomes interpretation, and interpretation risks a form the past could not have predicted.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">imitation</span><span class="gloss">模倣</span></li>
+<li><span class="term">originality</span><span class="gloss">独創性</span></li>
+<li><span class="term">absorb</span><span class="gloss">吸収する</span></li>
+<li><span class="term">substitute for</span><span class="gloss">〜の代わりになる</span></li>
+<li><span class="term">recognizable</span><span class="gloss">見分けがつく、それと分かる</span></li>
+<li><span class="term">reassure</span><span class="gloss">安心させる</span></li>
+<li><span class="term">discipline</span><span class="gloss">訓練、規律</span></li>
+<li><span class="term">restraint</span><span class="gloss">抑制、控えめさ</span></li>
+<li><span class="term">surrender</span><span class="gloss">屈服する、委ねる</span></li>
+<li><span class="term">ancestry</span><span class="gloss">系譜、受け継いだ背景</span></li>
+<li><span class="term">transformation</span><span class="gloss">変形、転換</span></li>
+<li><span class="term">interpretation</span><span class="gloss">解釈</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>模倣はしばしば独創性の反対として扱われる。あたかも芸術家は過去を写すか、それから逃れるかしなければならないかのように。しかし誰も無から見ること、話すこと、創作することを学ばない。画家は手を写すことによって手を研究し、作家は自分のもののように聞こえる文を見つける前にリズムを吸収する。問題は影響が存在するかどうかではなく、その影響がどのような役割を果たすのかである。</p>
+<p>判断の代わりになる模倣がある。それは成功した様式の表面を借りる。表面は見分けがつくからであり、見覚えがあることが、価値があることと取り違えられる。そのような作品は巧みで、快いものでさえあるかもしれないが、作り手にも観客にもほとんど何も求めない。それは、何が優れた作品なのか、私たちはすでに分かっているのだと安心させる。</p>
+<p>訓練としての模倣もある。難しい形式を再現することは、その内部に隠れた決定を発見することである。なぜこの間、この色、この抑制か。模写は、他者の思考を手がかりに考える方法となり、その思考に屈服することではない。原作と同じように再現できないことも、学びにつながりうる。模倣者が自分が持っていると知らなかった習慣を明らかにして。</p>
+<p>この見方では、独創性とは過去からの影響を受けずに創造することではない。それは受け継がれた素材が新しい圧力の下に置かれる変形である。脇役の立場から語られた馴染みのある物語、現代の悲嘆を運ぶよう強制された伝統的形式：新しさは関係が変わるときに現れ、影響が消えるときではない。</p>
+<p>私たちはしたがってあらゆる作品に、それは完全に新しいかではなく、受け取ったもので何をしたかを問うべきである。芸術は模倣が解釈になるときに進歩し、解釈は、過去の人々には予測できなかったような形式に挑む。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>模倣は独創性の反対のように扱われがちだ。芸術家は過去を写すか、過去から逃れるかのどちらかだ、というように。しかし誰も無から見ること、話すこと、作ることを学びはしない。画家は手を写して手を学び、作家は自分のものらしく聞こえる文にたどり着く前にリズムを吸収する。問題は影響があるかどうかではなく、その影響にどんな仕事をさせるかである。</p>
+<p>判断の代わりになる模倣がある。成功した様式の表面を借りる。表面はそれと分かりやすいからで、それと分かることが価値と取り違えられる。そういう作品は巧みで、快くすらあるかもしれないが、作り手にも観客にもほとんど何も求めない。卓越性がどんな姿か私たちはもう知っている、と安心させてくれるだけだ。</p>
+<p>訓練としての模倣もある。難しい形式を再現することは、その内部に隠れた判断を発見することだ。なぜこの間なのか、この色なのか、この抑制なのか。写しは他者の思考を手がかりにする方法になり、それに屈服することではない。原作に届かない失敗も教えになる。模倣者自身が知らなかった自分の癖を明らかにするからだ。</p>
+<p>この見方では、独創性は系譜のない創造ではない。受け継いだ素材が新しい圧力の下に置かれる変形である。脇役の立場から語り直された馴染みのある物語、現代の悲嘆を担わされた伝統的形式。新しさは影響が消えるときではなく、関係が変わるときに現れる。</p>
+<p>だから作品に問うべきは、それが完全に新しいかどうかではなく、受け取ったもので何をしたかである。芸術が進むのは、模倣が解釈になるときであり、解釈が過去には予測できなかった形式をあえて試みるときである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-8">
+<div class="piece-head">
+<p class="no">No. 8</p>
+<h2>Attention</h2>
+<p class="meta">285語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Attention is often described as something we pay, as if it were a currency exchanged for information or entertainment. The metaphor is revealing, but incomplete. Attention is not only spent; it is also formed. What we repeatedly attend to shapes what we are able to notice, and therefore what kind of world becomes available to us.</p>
+<p>A person trained to look for faults will become more likely to notice them, not necessarily because the world has grown worse, but because perception has become selective in a particular direction. Similarly, someone who habitually attends to what can be repaired may overlook what should be refused. Attention is thus never neutral. It carries an implicit judgment about what deserves to exist in consciousness.</p>
+<p>This is why the competition for attention is not merely commercial. Platforms that reward outrage do not simply show us more anger; they train us to scan for occasions of anger. Over time, the habit can outlive the platform, entering conversation, politics, and private thought. The question is not only what we consume, but what our consumption is making of us.</p>
+<p>Yet attention cannot be governed by will alone. We do not choose, in each moment, what will seize us, and a life of constant self-monitoring would be another form of capture. The task is instead to arrange environments, relationships, and practices in which better attention becomes more likely.</p>
+<p>To attend well is therefore both a personal discipline and a social responsibility. What a society makes easy to notice, it makes easy to care about; what it renders invisible, it makes easy to neglect. Freedom of mind begins not with having more information, but with recovering some authority over where the mind repeatedly goes.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">currency</span><span class="gloss">通貨</span></li>
+<li><span class="term">revealing</span><span class="gloss">示唆に富む</span></li>
+<li><span class="term">fault</span><span class="gloss">欠点、問題点</span></li>
+<li><span class="term">selective</span><span class="gloss">選択的な</span></li>
+<li><span class="term">implicit</span><span class="gloss">暗黙の</span></li>
+<li><span class="term">consciousness</span><span class="gloss">意識</span></li>
+<li><span class="term">outrage</span><span class="gloss">憤慨、怒り</span></li>
+<li><span class="term">scan</span><span class="gloss">目を走らせて探す</span></li>
+<li><span class="term">outlive</span><span class="gloss">〜より長く続く、〜がなくなった後も残る</span></li>
+<li><span class="term">seize</span><span class="gloss">心を奪う、強く引きつける</span></li>
+<li><span class="term">capture</span><span class="gloss">拘束、支配、自由を奪われた状態</span></li>
+<li><span class="term">render</span><span class="gloss">〜にする</span></li>
+<li><span class="term">authority</span><span class="gloss">権限、主導権</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>注意はしばしば、私たちが支払うものとして記述される。あたかも情報や娯楽と交換される通貨であるかのように。この比喩は示唆に富むが、不完全である。注意は費やされるだけではない。それは形成もされる。私たちが繰り返し注意を向けるものは、私たちが気づくことができるものを形作り、したがって、どのような種類の世界が私たちに開かれるかを形作る。</p>
+<p>欠点を探すよう訓練された人は、それらに気づく可能性がより高くなるだろう。世界が悪くなったからとは必ずしも限らず、知覚が特定の方向に選択的になったからである。同様に、修復できるものに習慣的に注意を向ける人は、拒否すべきものを見落とすかもしれない。注意は、したがって、決して中立ではない。それは、何が意識の中に存在する価値があるのかについての暗黙の判断を含んでいる。</p>
+<p>これが、注意をめぐる競争が単に商業的ではない理由である。憤慨に報酬を与えるプラットフォームは、私たちにより多くの怒りを見せるだけではない。それらは私たちに、怒りを感じる機会を探すよう訓練する。時が経つにつれて、その習慣はプラットフォームがなくなった後も続き、会話、政治、個人的な思考に入り込むことがある。問題は、私たちが何を消費するかだけではなく、私たちの消費が私たちを何にしているかである。</p>
+<p>しかし注意は意志だけで統治できない。私たちは、その瞬間ごとに何に心を奪われるかを選べるわけではなく、絶えず自分を監視し続けるような人生も、別の形で囚われていることになるだろう。課題は代わりに、より望ましい注意の向け方が生まれやすくなる環境、関係、実践を整えることである。</p>
+<p>よく注意を向けることは、したがって、個人的な訓練であると同時に社会的責任である。社会は、気づきやすくしたものを気にかけやすくし、見えなくしたものを無視しやすくする。心の自由は、より多くの情報を持つことからではなく、心が繰り返し向かう先を、自分で決めるための何らかの主導権を取り戻すことから始まる。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>注意は、情報や娯楽を得るために支払う代価のように語られる。その比喩は示唆に富むが不十分だ。注意は使われるだけでなく、形作られる。繰り返し注意を向けるものが、何に気づけるかを形作り、どんな世界が開かれるかを形作る。</p>
+<p>欠点を探す訓練を受けた人は欠点に気づきやすくなる。世界が悪くなったからとは限らない。知覚が特定の方向に選択的になったからだ。同様に、直せるものに習慣的に注意を向ける人は、拒むべきものを見落とすかもしれない。注意は中立ではない。何が意識の中に存在するに値するかという暗黙の判断を含んでいる。</p>
+<p>だから注意の奪い合いは商業の問題だけではない。怒りをあおる内容や反応を優遇するプラットフォームは怒りを多く見せるだけではなく、怒りのきっかけを探すよう私たちを訓練する。その習慣は、プラットフォームの外にまで持ち越され、会話や政治や個人の思考に入り込む。問題は消費する中身だけでなく、消費が私たちをどんな人間にするかだ。</p>
+<p>しかし注意は、意志の力だけでコントロールできるものではない。何に心を奪われるかを、その瞬間ごとに選べるわけではなく、絶えず自己監視する人生は別の囚われ方になる。課題は、より望ましい注意の向け方が自然に生まれやすい環境と関係と実践を整えることだ。</p>
+<p>よく注意を向けるとは、個人的な訓練であると同時に社会的な責任でもある。社会が気づきやすくしたものは気にかけやすく、見えなくしたものは無視しやすい。心の自由はより多くの情報を持つことからではなく、心が繰り返し向かう先への主導権を少し取り戻すことから始まる。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-9">
+<div class="piece-head">
+<p class="no">No. 9</p>
+<h2>Climate Change: Future Generations and Fairness</h2>
+<p class="meta">292語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Climate change is often described as a problem for future generations, as if the future were a distant country whose inhabitants will deal with what we leave behind. But the future is not separate from the present. It is being built into coastlines, crops, insurance maps, and the bodies of children already alive. Delay does not postpone the problem; it chooses which version of it will arrive.</p>
+<p>The difficulty is not simply scientific uncertainty. We know enough to act, yet action requires distributing costs among people who did not cause the problem equally and will not suffer from it equally. A farmer facing drought, a city investing in flood defenses, and an industry built on cheap energy do not stand in the same relation to responsibility or risk.</p>
+<p>This is why climate politics so often turns into an argument about fairness conducted in the language of facts. To ask what is possible is also to ask who should change, who should pay, and whose way of life is treated as normal. Technical solutions matter, but they enter a world already divided by wealth and power.</p>
+<p>Nor is adaptation a neutral alternative to prevention. Societies can build walls, move crops, and cool buildings, but adaptation has limits, and those limits are reached first by people with the fewest resources. To rely on adaptation without cutting emissions is to manage impacts while allowing the underlying risk to grow.</p>
+<p>Responsibility to the future therefore begins with refusing a false distance. The people who will inherit our choices are not abstractions; many are already here, and others will live inside structures we are now deciding. To act is not to sacrifice the present for them, but to recognize that the present is already shared with them.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">inhabitant</span><span class="gloss">住民</span></li>
+<li><span class="term">coastline</span><span class="gloss">海岸線</span></li>
+<li><span class="term">insurance map</span><span class="gloss">保険の危険度地図</span></li>
+<li><span class="term">distribute</span><span class="gloss">分配する</span></li>
+<li><span class="term">drought</span><span class="gloss">干ばつ</span></li>
+<li><span class="term">flood defense</span><span class="gloss">洪水対策、防御施設</span></li>
+<li><span class="term">fairness</span><span class="gloss">公平性</span></li>
+<li><span class="term">adaptation</span><span class="gloss">適応（策）</span></li>
+<li><span class="term">prevention</span><span class="gloss">防止（ここでは気候変動の進行を抑えるための排出削減・緩和策）</span></li>
+<li><span class="term">emissions</span><span class="gloss">温室効果ガスの排出</span></li>
+<li><span class="term">underlying risk</span><span class="gloss">根底にあるリスク</span></li>
+<li><span class="term">abstraction</span><span class="gloss">抽象的な存在、抽象概念</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>気候変動はしばしば将来の世代のための問題として記述される。あたかも未来が、その住民が私たちが残すものに対処する遠い国であるかのように。しかし未来は現在から分離していない。未来は、海岸線や作物、保険の危険度地図、そしてすでに生きている子供たちの身体にまで刻み込まれつつある。対応を遅らせても問題の到来を先送りできるわけではない。遅らせることで、どのような形の問題が到来するかを選んでいるのだ。</p>
+<p>困難は単に科学的不確実性ではない。私たちは行動するのに十分知っているが、行動は、問題を引き起こした責任の大きさも、そこから受ける被害の大きさも異なる人々の間で負担を分配することを必要とする。干ばつに直面する農民、洪水対策に投資する都市、安いエネルギーの上に成り立つ産業は、責任やリスクとの関係が同じではない。</p>
+<p>だからこそ、気候変動をめぐる政治はしばしば、事実を語る言葉を使った公平性の議論になる。何が可能かを問うことは、誰が変わるべきか、誰が支払うべきか、そして誰の生活様式が正常として扱われるかをも問うことである。技術的解決は重要であるが、それらは富と権力によってすでに分けられた世界に入る。</p>
+<p>適応策も防止策への中立的な代替案ではない。社会は堤防を築き、作物を移し、建物を冷やすことができるが、適応には限界があり、その限界に最初に達するのは最も少ない資源を持つ人々である。排出を削減せずに適応策だけに頼ることは、根本的なリスクを増大させたまま、表面化した影響に対処することにほかならない。</p>
+<p>未来への責任はしたがって見せかけの距離を拒否することから始まる。私たちの選択を受け継ぐ人々は抽象的な存在ではない。多くはすでにここにおり、他者は私たちが今決定している構造の中で生きるだろう。行動することは彼らのために現在を犠牲にすることではなく、現在がすでに彼らと共有されていることを認識することである。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>気候変動は将来世代の問題として語られがちだ。未来が遠い国で、その住民が私たちの残したものに対処してくれるかのように。しかし未来は現在から切り離されていない。海岸線や作物や保険の危険度地図や、すでに生きている子供たちの身体にまで刻み込まれつつある。遅らせることは問題を先送りすることではない。どの形の問題がやって来るかを選ぶことだ。</p>
+<p>困難は単に科学的な不確実性ではない。行動するのに十分なことは分かっている。だが行動には、問題を引き起こした責任の大きさも、そこから受ける被害の大きさも異なる人々の間で、負担をどう分けるかという問題が伴う。干ばつに直面する農民、洪水対策に投資する都市、安いエネルギーに依存して築かれた産業は、責任やリスクとの関係が同じではない。</p>
+<p>だからこそ、気候変動をめぐる政治は、事実を語る言葉を使った公平性の議論になりがちだ。何が可能かを問うことは、誰が変わるべきか、誰が払うべきか、誰の暮らし方が正常とみなされるかを問うことでもある。技術的な解決策は重要だが、それが入っていく世界はすでに富と権力によって分かれている。</p>
+<p>適応策も、防止策に代わる中立的な選択肢ではない。社会は堤防を築き、作物を移し、建物を冷やすことができる。だが適応には限界があり、その限界に最初にぶつかるのは資源の最も少ない人々だ。排出を削減せずに適応策だけに頼ることは、根本的なリスクを増大させたまま、表面化した影響に対処することにほかならない。</p>
+<p>だから未来への責任は、見せかけの距離を拒むことから始まる。私たちの選択を受け継ぐ人々は抽象的な存在ではない。多くはすでにここにいるし、他の人々は私たちが今決めている構造の中で生きることになる。行動するとは彼らのために現在を犠牲にすることではなく、現在がすでに彼らと共有されていると認めることだ。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-10">
+<div class="piece-head">
+<p class="no">No. 10</p>
+<h2>Identity</h2>
+<p class="meta">266語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Identity is often spoken of as something discovered, as if beneath our roles and habits there were a true self waiting to be found. But the self we discover is partly made by the stories we tell about it. We select memories, name motives, and arrange accidents into a pattern that can be lived with.</p>
+<p>This does not make identity fictitious. A story can be constructed and still answer to facts: to what happened, to how others experienced us, and to what we repeatedly do when no audience is present. The question is not whether a narrative is made, but whether it can survive confrontation with evidence it would prefer to exclude.</p>
+<p>Roles complicate the picture. A person may be a teacher, a child, a friend, and a rival, not by wearing masks over a single essence, but by answering different relationships with different parts of a life. Inconsistency between roles is not always hypocrisy; sometimes it is the normal plurality of a self formed in more than one world.</p>
+<p>Yet plurality has limits. When every commitment can be disowned as merely a role, responsibility dissolves. We need enough continuity to be answerable for yesterday&#x27;s promises and enough openness to admit that yesterday&#x27;s self-understanding was mistaken. Identity is the tension between these demands.</p>
+<p>To know oneself, then, is not to find an unchanging core. It is to become able to revise one&#x27;s story without making revision an excuse. A mature identity can say: this is what I have been, this is what the evidence shows, and this is what I will now be responsible for becoming.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">fictitious</span><span class="gloss">虚構の、作り物の</span></li>
+<li><span class="term">answer to facts</span><span class="gloss">事実と矛盾せず、事実によって妥当性を確かめられる</span></li>
+<li><span class="term">confrontation with</span><span class="gloss">〜と向き合うこと、〜を突きつけられること</span></li>
+<li><span class="term">essence</span><span class="gloss">本質</span></li>
+<li><span class="term">hypocrisy</span><span class="gloss">偽善</span></li>
+<li><span class="term">plurality</span><span class="gloss">複数の側面を持つこと、複数性</span></li>
+<li><span class="term">commitment</span><span class="gloss">自分が引き受けた約束や責任</span></li>
+<li><span class="term">disown</span><span class="gloss">自分のものではないとする、否認する</span></li>
+<li><span class="term">dissolve</span><span class="gloss">溶けてなくなる、消散する</span></li>
+<li><span class="term">continuity</span><span class="gloss">時間を通じた一貫性、つながり</span></li>
+<li><span class="term">answerable for</span><span class="gloss">〜について責任を負い、説明できる</span></li>
+<li><span class="term">self-understanding</span><span class="gloss">自己理解</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>アイデンティティはしばしば、発見される何かとして語られる。あたかも私たちの役割と習慣の下に、見つけられるのを待っている真の自己があるかのように。しかし私たちが発見する自己は、部分的に、私たちがそれについて語る物語によって作られる。私たちは記憶を選び取り、動機に名前を与え、偶然の出来事を、自分が受け入れて生きていける一つの筋道に並べる。</p>
+<p>これはアイデンティティを虚構にはしない。物語は人によって組み立てられたものであっても、なお事実に照らして成り立つことができる。何が起こったかに、他者が私たちと関わる中で、私たちをどのように受け止めたかに、そして観客が存在しないときに私たちが繰り返し何をするかに照らしてである。問いは、語りが作られているかどうかではない。それが、その物語が排除したがる証拠を突きつけられても、成り立ち続けられるかどうかである。</p>
+<p>役割は状況を複雑にする。人は、単一の本質の上に仮面を着けることによってではなく、異なる関係に対して、自分の人生の異なる側面をもって応えることによって、教師、子ども、友人、そしてライバルでありうる。役割間の不一致は常には偽善ではない。ときにはそれは、複数の世界の中で形作られた自己が持つ、ごく自然な複数性である。</p>
+<p>しかし複数性には限界がある。自分が引き受けた約束や責任のすべてを、単なる役割だったとして否定できてしまうとき、責任は溶けてなくなる。私たちは、昨日交わした約束について、今の自分も責任を負えるだけの一貫性と、昨日の自己理解が誤っていたことを認めるための十分な開放性を必要とする。アイデンティティは、これらの要求の間の緊張である。</p>
+<p>自分自身を知ることは、したがって、変わらない核を見つけることではない。それは、自分の物語を書き換えることを、責任から逃れる言い訳にせずに、書き換えられるようになることである。成熟したアイデンティティは言うことができる。これは私がそうであったものであり、これは証拠が示すものであり、そして、これがこれから自分が責任を持って形作っていく自分である、と。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>アイデンティティは、発見されるもののように語られがちだ。役割や習慣の奥に、本当の自分が見つけられるのを待っているかのように。しかし、発見される自己は、私たちが自分について語る物語によって部分的に作られている。私たちは記憶を選び、動機に名前を与え、ばらばらに起きた出来事を、自分が納得して生きていける一つの物語につなぎ直す。</p>
+<p>だからといって、アイデンティティが作り物になるわけではない。物語は構成されたものでありながら、事実に照らして成り立つことができる。実際に何が起きたか、他者が私たちと関わる中で、私たちをどう受け止めてきたか、誰も見ていないときに繰り返し何をしているか、に照らしてである。問うべきなのは、語りが作られたものかどうかではない。自分に都合の悪い事実を突きつけられても、その物語が崩れずに成り立つかどうかである。</p>
+<p>役割は話を複雑にする。人は教師であり、子どもであり、友人であり、ライバルでもありうる。それは一つの本質の上に仮面をかぶっているからではない。相手や関係に応じて、自分の異なる側面が表れているからである。役割ごとの食い違いは、必ずしも偽善ではない。複数の世界で形作られた自己が、普通に持つ複数性であることもある。</p>
+<p>だが、複数性にも限界がある。引き受けた責任をすべて「あれは役割だった」と切り捨てられるなら、責任は消えてしまう。過去の自分がした約束を、今の自分も引き受け続ける一貫性と、昨日の自己理解は間違っていたと認めるだけの開かれ方が、どちらも必要である。アイデンティティとは、その二つの要求の間の緊張である。</p>
+<p>自分を知るとは、変わらない核を見つけることではない。自分を変えることを過去の責任から逃げる口実にせず、自分についての物語を更新できるようになることである。成熟したアイデンティティは、こう言える。これがこれまでの私であり、これが証拠の示すところであり、そしてそして、これからどんな自分になっていくかについても、自分で責任を引き受ける、と。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-11">
+<div class="piece-head">
+<p class="no">No. 11</p>
+<h2>City and Public Space</h2>
+<p class="meta">262語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>A city is often judged by its skyline, but it is lived at street level. A bench in shade, a crossing that gives old people time, a shopkeeper who recognizes regulars: these small arrangements decide whether strangers can share space without constant negotiation. Urban life depends less on grand design than on repeated, low-level trust.</p>
+<p>Public space is therefore never merely empty space. A plaza may invite lingering or may be designed to prevent it, with spikes on ledges, cameras overhead, and security guards moving on anyone who rests too long. Such design speaks before any law is enforced. It tells some bodies that they belong and others that their presence is a problem to be managed.</p>
+<p>Yet openness has costs. Streets that welcome everyone must also absorb conflict, noise, and incompatible uses. A park can be a playground, a shortcut, a place to sleep for someone without a home, and a place where neighbors fear disorder. To call for publicness without deciding how these claims are weighed is to hide politics inside a pleasant word.</p>
+<p>The alternative, a city sorted into private enclaves, solves conflict by reducing encounter. It is efficient for those inside and impoverishing for the common world outside. When every need is met by purchase or permission, citizens lose practice in adjusting to people they did not choose.</p>
+<p>A good city does not abolish friction; it gives friction forms that need not become humiliation. Its measure is not how smoothly it moves consumers, but whether people unlike one another can remain present without having to justify their existence.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">skyline</span><span class="gloss">建物の輪郭線、都市の景観</span></li>
+<li><span class="term">negotiation</span><span class="gloss">交渉、調整</span></li>
+<li><span class="term">low-level trust</span><span class="gloss">日常的な小さな信頼</span></li>
+<li><span class="term">lingering</span><span class="gloss">長居すること、とどまること</span></li>
+<li><span class="term">spikes</span><span class="gloss">突起（座らせないための）</span></li>
+<li><span class="term">move someone on</span><span class="gloss">その場から立ち退かせる</span></li>
+<li><span class="term">incompatible</span><span class="gloss">両立しない</span></li>
+<li><span class="term">publicness</span><span class="gloss">公共性</span></li>
+<li><span class="term">enclave</span><span class="gloss">囲い込まれた区域</span></li>
+<li><span class="term">encounter</span><span class="gloss">出会い、遭遇</span></li>
+<li><span class="term">friction</span><span class="gloss">摩擦</span></li>
+<li><span class="term">humiliation</span><span class="gloss">屈辱</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>都市はしばしばそのスカイラインによって判断されるが、都市は、街路の高さで実際に暮らすことを通じて経験される。日陰のベンチ、高齢者に時間を与える横断歩道、常連を覚えている店主：こうした小さな工夫や仕組みが、見知らぬ人々が絶え間ない交渉なしに空間を共有できるかどうかを決定する。都市生活は壮大な設計よりも、繰り返される低レベルの信頼に依存する。</p>
+<p>公共空間はしたがって決して単なる空の空間ではない。広場は長居を招くかもしれないし、それを防ぐよう設計されているかもしれない。腰掛けられないよう縁に突起を設け、頭上にカメラを設置し、長く休む人を警備員が立ち退かせるといった形で。そのような設計は、法が執行される前に語る。それはある人々には自分たちがその場所に属していると告げ、他の身体には彼らの存在が管理されるべき問題であると告げる。</p>
+<p>しかし開放性には代償がある。すべての人を歓迎する街路は、対立、騒音、両立しない使用も吸収しなければならない。公園は遊び場、近道、家を持たない者のための眠る場所、そして近隣住民が無秩序を恐れる場所でありうる。こうした要求をどのように比較し、優先順位をつけるかを決めずに公共性を求めることは、政治を心地よい言葉の中に隠すことである。</p>
+<p>もう一つの選択肢である、私的な区域ごとに分断された都市は、遭遇を減らすことによって対立を解決する。それは内部の者にとって効率的であり、その外側にある共有の世界を貧しくする。すべての必要が購入または許可によって満たされるとき、市民は自分で付き合う相手を選べない人々と折り合いをつける経験を失う。</p>
+<p>良い都市は摩擦を廃止しない。それは摩擦に、屈辱になる必要のない形を与える。その尺度は、それがどれほど滑らかに消費者を動かすかではなく、異なる人々が、自分たちの存在を正当化することなく、その場所に居続けられるかどうかである。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>都市は高層ビルの景観で評価されがちだが、実際に経験されるのは街路の高さである。日陰のベンチ、高齢者に渡る時間を与える横断歩道、常連の顔を覚えている店主。こうした小さな仕組みが、見知らぬ同士が絶えず交渉しなくても空間を共有できるかどうかを決める。都市生活を支えるのは壮大な設計よりも、繰り返される日常の小さな信頼である。</p>
+<p>だから公共空間は決してただの空き地ではない。広場は長居を誘うこともあれば、長居を防ぐよう設計されていることもある。縁に突起を付け、頭上にカメラを置き、長く休む者を警備員が立ち退かせる。そうした設計は、法が執行される前から語っている。ある人々には「あなたはここに属する」と告げ、別の人々には「あなたの存在は管理すべき問題だ」と告げる。</p>
+<p>しかし開放性には代償がある。誰もを迎える街路は、対立も騒音も、両立しない使い方も引き受けなければならない。公園は遊び場であり、近道であり、家を持たない人が眠る場所であり、近隣住民が無秩序を恐れる場所でもありうる。これらの主張をどう重みづけるかを決めずに公共性を求めることは、政治を心地よい言葉の中に隠すことだ。</p>
+<p>もう一つの選択肢である、私的な区域ごとに分断された都市は、出会いを減らすことで対立を解く。内側の人間には効率的だが、外側の共有の世界を貧しくする。あらゆる必要が購入か許可で満たされるようになると、市民は自分で付き合う相手を選べない人々と折り合いをつける経験を失う。</p>
+<p>良い都市は摩擦をなくしたりしない。摩擦に、屈辱にならずに済む形を与える。その尺度は消費者をどれほど滑らかに流すかではなく、互いに似ていない人々が、自分の存在を正当化しなくてもそこに居続けられるかどうかである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-12">
+<div class="piece-head">
+<p class="no">No. 12</p>
+<h2>Expertise and Blindness</h2>
+<p class="meta">299語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Expertise is often imagined as the possession of answers. The expert knows what the novice does not: a stock of facts. Yet in fields where conditions change, the most knowledgeable person may be the most vulnerable to surprise. What has been learned from the past can become a way of not seeing the present.</p>
+<p>This is not because knowledge is useless, but because it organizes attention. To recognize a pattern is also to decide, implicitly, what does not count as relevant. A doctor who has seen a thousand similar cases may diagnose the next more quickly, but speed has a price: an unusual feature may be treated as noise rather than a warning. Competence narrows the field of possibilities before conscious thought begins.</p>
+<p>The novice faces the opposite danger. Without patterns, everything seems equally significant, and judgment dissolves into anxiety or guesswork. Ignorance does not confer openness; it merely replaces one kind of blindness with another. The question, therefore, is not whether to rely on expertise, but how to prevent it from hardening into certainty.</p>
+<p>One answer is to treat expert judgment as a hypothesis about the present, not as a verdict upon it. Its value lies in its predictions and in the conditions that would count against them. An expert who can state when a familiar pattern would fail is better able to revise a judgment. An expert who cannot may be protecting an established view rather than examining the case at hand.</p>
+<p>True expertise, then, is not the absence of doubt. It is doubt made disciplined by knowledge: knowing which questions matter, which anomalies deserve attention, and when confidence has outrun evidence. The expert is not the person who has ceased to learn from experience, but the person whose experience has taught how easily learning can stop.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">expertise</span><span class="gloss">専門性、熟達</span></li>
+<li><span class="term">novice</span><span class="gloss">初心者</span></li>
+<li><span class="term">vulnerable</span><span class="gloss">影響を受けやすい、弱点を抱えている</span></li>
+<li><span class="term">implicitly</span><span class="gloss">暗黙のうちに</span></li>
+<li><span class="term">relevant</span><span class="gloss">関係のある</span></li>
+<li><span class="term">diagnose</span><span class="gloss">診断する</span></li>
+<li><span class="term">anomaly</span><span class="gloss">異常、通常のパターンから外れたもの</span></li>
+<li><span class="term">confer</span><span class="gloss">与える</span></li>
+<li><span class="term">verdict</span><span class="gloss">評決、断定</span></li>
+<li><span class="term">disciplined</span><span class="gloss">訓練された、規律ある</span></li>
+<li><span class="term">outrun</span><span class="gloss">追い越す、超える</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>専門性は、しばしば答えの所有として想像される。専門家は初心者が知らないことを知っている。事実の蓄えである。しかし条件が変化する分野では、最も知識のある人が最も驚きに対して弱いかもしれない。過去から学んだことが、現在を見ないための一つのあり方になりうる。</p>
+<p>これは知識が役に立たないからではなく、知識が注意を組織するからである。パターンを認識することはまた、暗黙のうちに、何が関係のないものと見なされるかを決めることである。似た症例を千件見てきた医師は、次の症例をより速く診断するかもしれないが、速さには代償がある。珍しい特徴が、警告ではなくノイズとして扱われるかもしれない。熟練は、意識的な思考が始まる前に、可能性の範囲を狭める。</p>
+<p>初心者は反対の危険に直面する。パターンがなければ、すべてが等しく重要に思え、判断は不安か当て推量へと溶ける。無知は開放性を与えない。それは単に一種類の盲目を別の種類に置き換える。したがって問題は、専門性に頼るかどうかではなく、それが確実性へと硬化することをどう防ぐかである。</p>
+<p>一つの答えは、専門家の判断を現在に対する断定ではなく、現在についての仮説として扱うことである。その価値は、その予測と、それらの予測に反する証拠となる条件にある。馴染みのあるパターンがいつ失敗するかを述べられる専門家は、判断をより適切に修正できる。できない専門家は、手元の症例を検討するよりも、確立された見方を守っているのかもしれない。</p>
+<p>真の専門性は、したがって、疑いの不在ではない。それは知識によって鍛えられ、規律づけられた疑いである。どの問いが重要か、どの異常が注意に値するか、いつ自信が証拠を追い越したかを知ることである。専門家は、経験から学ぶことをやめた人ではなく、その経験が、学ぶことがいかに容易に止まりうるかを教えた人である。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>専門性は答えを持っていることだと思われがちだ。専門家は初心者の知らない知識を蓄えている、と。しかし状況が変わる分野では、最も知識のある人が予想外の事態に最も弱いことがある。過去から学んだことが、今を見えなくする仕方になりうる。</p>
+<p>知識が役に立たないからではない。知識が注意の向け方を決めるからだ。パターンに気づくことは、何を関係ないものとして切り捨てるかを暗黙に決めることでもある。似た症例を千件見てきた医師は、次の症例を速く診断できるが、速さには代償がある。珍しい特徴が警告ではなくノイズとして処理されるかもしれない。能力は、意識して考える前に可能性の範囲を狭めている。</p>
+<p>初心者は逆の危険にさらされる。パターンがなければすべてが同じくらい重要に見え、判断は不安か当て推量になる。無知が開かれた目を与えるわけではない。盲目の種類が替わるだけだ。だから問題は専門性に頼るかどうかではなく、それが確信に固まるのをどう防ぐかである。</p>
+<p>一つの方法は、専門家の判断を現在への断定ではなく、現在についての仮説として扱うことだ。その価値は予測と、その予測に反する証拠となる条件にある。馴染みのあるパターンがいつ通用しなくなるかを言える専門家は判断を直しやすい。言えない専門家は、目の前の事例を検討するより、既にある見方を守っているのかもしれない。</p>
+<p>真の専門性は疑いがないことではない。知識によって方向づけられた疑いだ。どの問いが重要か、どの異常に注意すべきか、自信が証拠による裏づけを超えてしまうのはいつかを知っていること。専門家とは経験から学ぶのをやめた人ではなく、学びがいかに簡単に止まるかを経験から知った人である。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-13">
+<div class="piece-head">
+<p class="no">No. 13</p>
+<h2>Curiosity</h2>
+<p class="meta">273語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Curiosity is often praised as a virtue, especially in the young. To be curious is to remain open, to ask why, and to resist the comfort of finished answers. Yet curiosity is not innocent simply because it seeks knowledge. What we want to know, and what we feel entitled to know, are moral questions as well as intellectual ones.</p>
+<p>There is a curiosity that attends: it listens, waits, and allows its object to remain more than the answer it gives. And there is a curiosity that extracts: it treats other people, cultures, or private pain as material for consumption. The difference lies not in intensity but in relation. One seeks understanding; the other seeks to possess through information.</p>
+<p>Institutions reward the second kind when novelty is valued over care. A question can be celebrated as bold merely because it crosses a boundary, even when the crossing teaches little and costs the person questioned a great deal. The right to ask is then confused with the obligation of others to answer.</p>
+<p>This does not mean curiosity should be timid. Without it, inherited assumptions harden and suffering that could be relieved remains unexamined. But mature curiosity accepts limits: consent, relevance, and the possibility that some knowledge would change the knower&#x27;s responsibilities. To learn is not always to be entitled to use what one learns.</p>
+<p>The best curiosity is therefore disciplined by respect. It asks not only, what can I find out, but what will finding out require of me, and whom might it expose? Wonder becomes wisdom when it learns that not every closed door is an insult, and not every answer is a gift.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">innocent</span><span class="gloss">無垢な、害のない</span></li>
+<li><span class="term">entitled to</span><span class="gloss">〜する権利があると感じる、〜を当然だと思う</span></li>
+<li><span class="term">attend</span><span class="gloss">注意を向ける、気を配る</span></li>
+<li><span class="term">extract</span><span class="gloss">抽出する、取り出す</span></li>
+<li><span class="term">consumption</span><span class="gloss">消費</span></li>
+<li><span class="term">possess through information</span><span class="gloss">情報を通じて所有しようとする</span></li>
+<li><span class="term">obligation</span><span class="gloss">義務</span></li>
+<li><span class="term">harden</span><span class="gloss">固まる</span></li>
+<li><span class="term">relevance</span><span class="gloss">関連性、その知識を得る妥当性</span></li>
+<li><span class="term">knower</span><span class="gloss">知る者、知識を得た人</span></li>
+<li><span class="term">disciplined by</span><span class="gloss">〜によって規律づけられる</span></li>
+<li><span class="term">expose</span><span class="gloss">さらす、危険にさらす</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>好奇心はしばしば美徳として称賛される。特に若者において。好奇心を持つことは、開かれたままでいること、なぜと問うこと、そして完成した答えの安楽に抵抗することである。しかし好奇心は、それが知識を求めるという理由だけで無垢ではない。私たちが知りたいこと、そして私たちが知る権利があると感じることは、知的な問いであると同時に道徳的な問いである。</p>
+<p>注意を向ける好奇心がある。それは聞き、待ち、好奇心の対象となる人や物事を、そこから得られる答えだけに還元せず、それ以上の存在として捉え続ける。そして抽出する好奇心がある。それは他の人々、文化、または私的な痛みを、消費のための材料として扱う。違いは強さにあるのではない。関係にある。一方は理解を求める。他方は情報を通じて相手を自分のものにしようとする。</p>
+<p>制度は、新しさが配慮より高く評価されるとき、第二の種類に報いる。問いは、それが境界を越えるという理由だけで大胆だと称賛されることができる。たとえ、その境界を越えてもほとんど何も学べず、質問された側が大きな負担を負うとしても。問う権利はそのとき、他者が答える義務と混同される。</p>
+<p>これは好奇心が臆病であるべきだという意味ではない。それがなければ、受け継がれてきた思い込みは固定化し、和らげられることができた苦しみは吟味されないままである。しかし成熟した好奇心は限界を受け入れる。同意、その知識を得ることの妥当性、そしてある知識が知る者の責任を変えるであろう可能性を。学ぶことは常に、学ぶものを使う権利があることではない。</p>
+<p>最良の好奇心は、したがって、尊重によって規律づけられる。それは、私は何を見つけ出すことができるかだけでなく、見つけ出すことは私に何を要求するか、そしてそれは誰をさらすかもしれないかを問う。驚きは、閉ざされた扉のすべてが侮辱を意味するわけではなく、答えのすべてが贈り物であるわけでもないと理解したとき、知恵へと変わる。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>好奇心は美徳として称賛されがちだ。とりわけ若者についてはそうである。好奇心を持つとは、開かれたままでいること、なぜと問い続けること、決着済みの答えの安楽に抵抗することだ。しかし、知識を求めているからといって、好奇心が無垢なわけではない。何を知りたいか、何を知る権利があると感じるかは、知的な問いであると同時に道徳的な問いである。</p>
+<p>注意を向ける好奇心がある。耳を傾け、待ち、対象が、与えてくれる答え以上の存在であり続けることを許す好奇心である。一方で、抽出する好奇心がある。他の人々や文化や私的な痛みを、消費するための材料として扱う好奇心である。違いは強さではなく、対象との関係にある。一方は理解を求め、他方は情報を通じて相手を自分のものにしようとする。</p>
+<p>目新しさが配慮より高く評価される場では、組織は後者に報いる。境界を越えたというだけで、問いは大胆だと称賛されうる。その越境がほとんど何も教えず、問われた側に大きな負担をかけるときでさえ。そこでは、問う権利が、相手が答える義務と混同されている。</p>
+<p>だからといって、好奇心が臆病であるべきだというのではない。好奇心がなければ、受け継がれてきた思い込みは固定化し、和らげられたはずの苦しみは問い直されないままになる。だが成熟した好奇心は限界を受け入れる。相手の同意、その知識を得る妥当性、そして知ることで自分の責任が変わるかもしれないことである。学んだからといって、学んだことを使う権利が常に生まれるわけではない。</p>
+<p>最良の好奇心は、尊重によって律せられる。何を見つけ出せるかだけでなく、見つけ出すことで自分に何が求められるか、誰を危険にさらすかもしれないかを問う。驚きが知恵になるのは、閉じた扉のすべてが侮辱ではなく、答えのすべてが贈り物ではないと学んだときである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-14">
+<div class="piece-head">
+<p class="no">No. 14</p>
+<h2>Law, Justice, and Punishment</h2>
+<p class="meta">260語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Punishment is often justified as the price of breaking a rule, as if pain could balance harm by arithmetic. But punishment serves purposes beyond making an offender suffer: protecting the public, affirming a norm, addressing harm, and sometimes helping the offender return to ordinary life. These purposes do not always point in the same direction.</p>
+<p>A long sentence may satisfy anger while making return to society harder. A fine may be trivial for the rich and ruinous for the poor, though the number is the same. Public shaming may deter some offenses and permanently mark a person even after the legal punishment has been served. Formal equality can conceal unequal burdens.</p>
+<p>This does not mean consequences should be softened until responsibility disappears. Victims have a claim to recognition, and communities need assurance that serious wrongs will be answered. A system that explains every act by background may end by treating offenders as incapable of agency, which is another kind of contempt.</p>
+<p>Justice therefore requires distinctions that slogans cannot make: between danger and blame, between repair and revenge, between a person who must be restrained and a person who must be given a path back. Mercy, in this sense, is not the opposite of justice but one of its disciplines, a refusal to let punishment become more than its reasons can justify.</p>
+<p>Law is most humane not when it forgets harm, but when it remembers that the person before it is more than the worst thing he has done, and that society, too, is judged by what its punishments make possible.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">justified</span><span class="gloss">正当化される</span></li>
+<li><span class="term">offender</span><span class="gloss">加害者、犯罪者</span></li>
+<li><span class="term">affirm a norm</span><span class="gloss">規範を確認・肯定する</span></li>
+<li><span class="term">sentence</span><span class="gloss">刑期、判決</span></li>
+<li><span class="term">fine</span><span class="gloss">罰金</span></li>
+<li><span class="term">public shaming</span><span class="gloss">公の場で辱めること</span></li>
+<li><span class="term">trivial</span><span class="gloss">取るに足らない</span></li>
+<li><span class="term">ruinous</span><span class="gloss">破滅的な</span></li>
+<li><span class="term">deter</span><span class="gloss">抑止する</span></li>
+<li><span class="term">formal equality</span><span class="gloss">形式的な平等</span></li>
+<li><span class="term">claim to recognition</span><span class="gloss">認められることへの正当な要求</span></li>
+<li><span class="term">agency</span><span class="gloss">行為主体性、自ら判断し行動する力</span></li>
+<li><span class="term">contempt</span><span class="gloss">軽蔑</span></li>
+<li><span class="term">restrained</span><span class="gloss">拘束される、抑えられる</span></li>
+<li><span class="term">mercy</span><span class="gloss">慈悲、寛容</span></li>
+<li><span class="term">humane</span><span class="gloss">人間らしい、人道的な</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>処罰はしばしば規則を破ることの代償として正当化される。あたかも苦痛を与えれば、計算上、受けた害と釣り合うかのように。しかし処罰は、加害者を苦しめること以上の目的に役立つ。公衆を守ること、規範を確認すること、害に対処すること、そして時には加害者が通常の生活へ戻ることを助けることである。これらの目的は常に同じ方向を指すわけではない。</p>
+<p>長い刑期は怒りを満たす一方で、社会への復帰をより難しくするかもしれない。罰金は、金額が同じであっても、富者にとっては取るに足らず、貧者にとっては破滅的かもしれない。公の場で人を辱めることは、ある種の違反を抑止し、法的処罰がすでに果たされた後でさえ、人に永続的な烙印を押すかもしれない。形式的な平等は不均等な負担を隠してしまうことがある。</p>
+<p>これは、帰結が責任が消えるまで和らげられるべきだという意味ではない。被害者には、自分たちが受けた被害を正当に認めてもらう権利があり、共同体は重大な不正には応答があるという保証を必要とする。あらゆる行為をその人の生育環境や社会的背景によって説明する制度は、結局、加害者を自ら判断し行動する能力のない人間として扱うことになりかねず、それは別の種類の軽蔑である。</p>
+<p>正義はしたがって、スローガンには作れない区別を必要とする。危険と非難の間、修復と復讐の間、社会から隔離・拘束する必要がある人と、社会に復帰する道を与えるべき人との間の区別である。慈悲は、この意味で、正義の反対ではなく、それを律するものの一つであり、処罰が、その正当化の根拠によって許される範囲を超えることを拒む態度である。</p>
+<p>法が最も人間らしいのは、害を忘れるときではなく、その前にいる人が、その人が行った最悪の行為だけに尽きない存在であること、そして社会もまた、その処罰が何を可能にするかによって判断されることを覚えているときである。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>処罰は規則違反の代償として正当化されがちだ。苦痛を与えれば害と計算上釣り合う、というように。しかし処罰の目的は加害者を苦しめることだけではない。公衆を守り、規範を確認し、害に対処し、時には加害者が通常の生活に戻るのを助けることもある。これらの目的はいつも同じ方向を向くわけではない。</p>
+<p>長い刑期は怒りを鎮めても、社会への復帰を難しくするかもしれない。罰金は同じ金額でも、富裕な者には取るに足らず、貧しい者には生活を破滅させかねない。公の場で辱めることは違反を抑える一方、法的な刑罰を終えた後もその人に消えない烙印を残すかもしれない。形式的に平等でも、実際の負担は均等ではないことがある。</p>
+<p>だからといって、責任が消えるほど帰結を軽くすべきだというわけではない。被害者には、自分たちが受けた被害を正当に認めてもらう権利があり、共同体には重大な不正にきちんと応答されるという保証が必要だ。あらゆる行為をその人の生育環境や社会的背景で説明する制度は、加害者を自ら判断し行動できない存在として扱うことになりかねない。それもまた軽蔑の一種である。</p>
+<p>正義には、スローガンではできない区別が必要だ。危険と非難、修復と復讐、社会から隔離・拘束する必要がある人と、社会に復帰する道を与えるべき人とを分けることである。この意味で慈悲は正義の反対ではない。正義を律するものの一つであり、処罰が、その正当化の根拠によって許される範囲を超えることを拒む態度である。</p>
+<p>法が最も人間らしいのは、害を忘れるときではない。目の前の人は、その人がした最悪の行為だけに尽きる存在ではないこと、そして社会もまた、処罰によって何を可能にするかで裁かれることを覚えているときである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-15">
+<div class="piece-head">
+<p class="no">No. 15</p>
+<h2>Memory as Reconstruction</h2>
+<p class="meta">289語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Memory seems a storehouse: experiences are deposited, preserved, and later retrieved intact. The metaphor comforts us: forgetting seems mere failure of access, while what remains stored can be trusted. Yet people recall conversations that never occurred, remember seeing details that were suggested to them only afterward, and disagree about shared events.</p>
+<p>Recalling an event is not replaying a recording; we reconstruct it from fragments, general knowledge, and expectations. What feels like direct memory may be an inference that has lost its label. The mind fills gaps so smoothly that seams disappear; confidence may grow because the account has become coherent, not necessarily because it is accurate.</p>
+<p>Memory is not simply unreliable, however. Reconstruction is also what makes memory useful. Retaining the gist rather than every detail lets us recognize patterns, anticipate what may happen, and act without being burdened by irrelevant particulars. The same process produces both distortion and understanding. A perfectly faithful record would preserve too much and explain too little.</p>
+<p>The difficulty is that coherence is a poor guarantee of truth. A false memory can be vivid, detailed, and emotionally convincing, especially when repeatedly recalled or confirmed by others. Conversely, accurate memory may feel uncertain if it resists our preferred story about ourselves. If confidence and accuracy can come apart, the feeling of remembering cannot by itself settle whether we are right.</p>
+<p>Treating memory critically is not distrusting it altogether, but asking what evidence a recollection provides. A recollection may reveal more about how we now understand an event than about what occurred. Its evidential value weakens when suggestion, repetition, or self-interest intervenes. What we remember is neither a transparent window onto the past nor a mere invention. Its value depends on knowing how it was made.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">storehouse</span><span class="gloss">倉庫</span></li>
+<li><span class="term">deposit</span><span class="gloss">預ける、蓄える</span></li>
+<li><span class="term">retrieve</span><span class="gloss">取り出す</span></li>
+<li><span class="term">intact</span><span class="gloss">損なわれていないまま</span></li>
+<li><span class="term">reconstruct</span><span class="gloss">再構成する</span></li>
+<li><span class="term">fragment</span><span class="gloss">断片</span></li>
+<li><span class="term">inference</span><span class="gloss">推論</span></li>
+<li><span class="term">seam</span><span class="gloss">継ぎ目</span></li>
+<li><span class="term">coherent</span><span class="gloss">首尾一貫した</span></li>
+<li><span class="term">gist</span><span class="gloss">要点、大意</span></li>
+<li><span class="term">particular</span><span class="gloss">個々の事柄、個別の事例、細部</span></li>
+<li><span class="term">vivid</span><span class="gloss">鮮明な</span></li>
+<li><span class="term">recollection</span><span class="gloss">回想、思い出</span></li>
+<li><span class="term">evidential</span><span class="gloss">証拠としての</span></li>
+<li><span class="term">transparent</span><span class="gloss">透明な</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>記憶は倉庫のように思える。経験は預けられ、保存され、後に損なわれていないまま取り出される。この比喩は私たちを安心させる。忘れることは単に取り出せないことに思え、保存され続けているものは信頼できるように思える。しかし人々は、決して起こらなかった会話を思い出し、後になって初めて示唆された細部を見たことを覚えており、共有された出来事について意見が合わない。</p>
+<p>出来事を思い出すことは記録を再生することではない。私たちは断片、一般的知識、期待からそれを再構成する。直接の記憶に感じられるものは、そのラベルを失った推論かもしれない。心は隙間をあまりに滑らかに埋めるので、継ぎ目は消える。自信は、その内容が首尾一貫したものになったために増すかもしれず、必ずしも正確になったためではない。</p>
+<p>しかし記憶は単に信頼できないのではない。再構成は、記憶を有用にするものでもある。すべての細部ではなく要点を保持することは、パターンを認識し、何が起こるかもしれないかを予測し、無関係な個々の事柄に煩わされずに行動することを可能にする。同じ過程が歪みと理解の両方を生む。完全に忠実な記録は、あまりに多くを保存し、あまりに少なくしか説明しないだろう。</p>
+<p>困難は、首尾一貫していることは、真実であることの弱い保証にしかならないという点である。誤った記憶は、鮮明で、詳細で、感情的に説得力がありうる。特に繰り返し思い出されたり、他者によって確認されたりするときに。逆に、正確な記憶は、それが私たち自身についての好ましい物語と相いれないなら、不確かに感じられるかもしれない。自信と正確さが離れうるなら、思い出すという感覚は、それだけでは私たちが正しいかどうかを決めることはできない。</p>
+<p>記憶を批判的に扱うことは、それを全面的に不信することではなく、回想がどのような証拠を提供するかを問うことである。回想は、何が起こったかよりも、私たちが今出来事をどう理解しているかをより多く明らかにするかもしれない。その証拠としての価値は、示唆、反復、または自己利益が介入するときに弱まる。私たちが覚えているものは、過去への透明な窓でも、単なる発明でもない。その価値は、それがどのように作られたかを知ることに依存する。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>記憶は倉庫のようだと思われがちだ。経験を預けて保存し、後でそのまま取り出す。そう考えると安心できる。忘れるのは取り出せないだけのことで、残っているものは信頼できる、と。しかし人は、なかった会話を思い出したり、後から示唆された細部を「見た」と覚えていたり、同じ出来事について食い違ったりする。</p>
+<p>思い出すことは録画を再生することではない。断片と一般的な知識と期待から、出来事を組み立て直している。直接思い出したように感じるものも、実は推論なのに、そのことが意識されなくなっているのかもしれない。心が隙間を滑らかに埋めるため継ぎ目は見えなくなる。自信が増すのは、話が筋の通ったものになったからで、正確になったからとは限らない。</p>
+<p>とはいえ記憶は単に当てにならないのではない。組み立て直すからこそ役に立つ。細部をすべてではなく要点を残すことで、パターンに気づき、先を予測し、関係ない細部に振り回されずに動ける。歪みを生む過程と理解を生む過程は同じだ。完全に忠実な記録は、残しすぎて、説明が足りない。</p>
+<p>問題は、筋が通っていることが真実の保証にはならない点だ。誤った記憶でも鮮明で詳しく、感情的にも納得できることがある。繰り返し思い出したり他人に裏づけられたりすればなおさらだ。逆に正確な記憶でも、自分についての好ましい物語に合わなければ不確かに感じられる。自信と正確さが離れる以上、「思い出した」という感覚だけでは正しいかどうかは決まらない。</p>
+<p>記憶を批判的に扱うとは、全面的に疑うことではない。その回想が何の証拠になるのかを問うことだ。回想は、実際に起きたことよりも、今その出来事をどう理解しているかを映すことがある。示唆や反復や自己利益が入り込むと、証拠としての価値は弱まる。記憶は過去への透明な窓でも、ただの作り話でもない。その価値は、それがどのように形作られた記憶なのかを理解しているかどうかに左右される。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-16">
+<div class="piece-head">
+<p class="no">No. 16</p>
+<h2>Fluency and Understanding</h2>
+<p class="meta">270語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>A machine that answers in fluent sentences invites a particular misunderstanding. Because language is how humans display understanding, we treat fluency as evidence that someone is home inside the words. A system may generate language from learned patterns, sometimes drawing on retrieved information and training that favors useful, plausible responses, yet the surface feels like thought.</p>
+<p>This feeling is not foolish. Conversation has always been a test of mind because it requires memory, relevance, and adjustment to another person. When a machine passes parts of that test, our categories strain. We ask whether it really understands, as if understanding were a single inner event rather than a cluster of capacities unevenly distributed even among humans.</p>
+<p>The more practical question is what kind of reliance the fluency produces. A confident answer can borrow authority from style. Errors then arrive not as noise but as well-formed falsehood, harder to doubt because they resemble competence. The danger is less that machines will become persons than that persons will stop checking what sounds like a person.</p>
+<p>Yet refusal to use such systems can also be a failure of judgment. A tool need not understand in a human sense to extend memory, expose alternatives, or make a draft easier to criticize. The issue is whether the user remains able to specify the task, recognize a bad output, and bear responsibility for the result.</p>
+<p>We should therefore judge artificial fluency neither by enchantment nor by contempt. Treat the sentence as a proposal, not as testimony. A machine may help us think, but it cannot relieve us of the burden of deciding what its words are worth.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">fluent</span><span class="gloss">流暢な</span></li>
+<li><span class="term">invite</span><span class="gloss">招く、誘発する</span></li>
+<li><span class="term">misunderstanding</span><span class="gloss">誤解</span></li>
+<li><span class="term">retrieved information</span><span class="gloss">検索して取り出された情報</span></li>
+<li><span class="term">plausible</span><span class="gloss">もっともらしい</span></li>
+<li><span class="term">strain</span><span class="gloss">緊張する、無理が生じる</span></li>
+<li><span class="term">cluster of capacities</span><span class="gloss">能力の集まり</span></li>
+<li><span class="term">reliance</span><span class="gloss">依存、頼ること</span></li>
+<li><span class="term">borrow authority</span><span class="gloss">権威を借りる</span></li>
+<li><span class="term">well-formed</span><span class="gloss">整った形の</span></li>
+<li><span class="term">enchantment</span><span class="gloss">魅了、うっとりすること</span></li>
+<li><span class="term">testimony</span><span class="gloss">証言</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>流暢な文で答える機械は、特定の誤解を招く。言語は人間が理解を示す方法であるため、私たちは流暢さを、言葉の中に、それを理解している主体がいることの証拠として扱う。システムは学習されたパターンから言語を生成し、時には検索された情報と、有用でもっともらしい応答を好む訓練に依拠しうるが、それでも表面は思考のように感じられる。</p>
+<p>この感覚は愚かではない。会話は常に知性を測る試金石であった。なぜならそれは記憶、話の流れに即して応答すること、別の人への調整を要求するからである。機械がその試験の部分に合格するとき、私たちの分類に無理が生じる。私たちはそれが本当に理解するかどうかを問う。あたかも理解が、人間の間でも不均等に分布した能力の集まりではなく、単一の内的な出来事であるかのように。</p>
+<p>より実践的な問いは、流暢さがどのような種類の依存を生むかである。自信に満ちた答えは様式から権威を借りうる。誤りはそのとき雑音としてではなく、整った形をした誤った情報として到着し、有能であるように見えるため疑うことがより難しい。危険は、機械が人になることよりも、人々が人のように聞こえるものを点検することをやめることである。</p>
+<p>しかしそのようなシステムの使用を拒否することも判断の失敗でありうる。道具は、記憶を拡張し、代替案を示し、草稿を批判しやすくするために、人間の意味で理解する必要はない。問題は、使用者が課題を指定し、悪い出力を認識し、結果への責任を負うことができるままであるかどうかである。</p>
+<p>したがって私たちは人工的な流暢さを、魅了によっても軽蔑によっても判断すべきではない。文を証言としてではなく提案として扱いなさい。機械は私たちが考えることを助けうるが、それはその言葉が何の価値があるかを決定する負担から私たちを解放できない。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>流暢な文で答える機械は、ある誤解を招く。言葉は人が理解していることを示す手段なので、流暢さを見ると、言葉の背後に、それを理解している誰かがいると思ってしまう。システムは学習したパターンから言葉を生成し、ときには検索した情報や、有用でもっともらしい答えを好む訓練に頼ることもある。それでも表面は思考のように感じられる。</p>
+<p>この感覚は愚かではない。会話はいつも知性を試す場だった。記憶も、話題に合った受け答えも、相手に合わせる調整も必要だからだ。機械がそのテストの一部に合格すると、私たちの分類に無理が生じる。本当に理解しているのかと問う。理解が単一の内面の出来事であるかのように。実際には、人間の間でも不均等に分布する能力の集まりなのに。</p>
+<p>より実践的な問いは、流暢さがどんな頼り方を生むかだ。自信に満ちた答えは、文体から権威を借りることができる。誤りは雑音としてではなく、正しそうに整えられた誤情報として届き、能力があるように見えるため疑いにくい。危険は、機械が人になることより、人が人のように聞こえるものを点検しなくなることだ。</p>
+<p>しかし、そうしたシステムを使わないことも判断の失敗になりうる。道具は、人間の意味で理解していなくても、記憶を広げ、別の案を示し、草稿を批判しやすくできる。問題は、使う人が課題を指定でき、悪い出力を見分け、結果に責任を持てるかどうかである。</p>
+<p>だから人工的な流暢さは、過度に魅了されることによっても、頭ごなしに軽蔑することによっても判断すべきではない。文は証言ではなく提案として扱うことだ。機械は考える助けにはなっても、その言葉にどれほどの価値があるかを決める負担からは、私たちを解放してくれない。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-17">
+<div class="piece-head">
+<p class="no">No. 17</p>
+<h2>Forgiveness</h2>
+<p class="meta">255語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Forgiveness is often praised as a release from resentment, a way of refusing to let injury govern the future. But forgiveness can also be demanded too quickly, as if the injured person owed peace to everyone made uncomfortable by their anger.</p>
+<p>To forgive is not to declare that harm did not matter. Nor is it necessarily to reconcile, to trust again, or to restore a relationship to what it was. One may forgive and still keep distance; one may refuse forgiveness and still act justly. Confusing these acts makes forgiveness appear either magical or morally compulsory.</p>
+<p>The confusion serves those who benefit from quiet. Institutions often prefer reconciliation to accountability because reconciliation can be staged as harmony, while accountability requires naming who did what and what must change. When victims are urged to move on before truth has been established, forgiveness becomes a technique for closing a case rather than healing a wound.</p>
+<p>Yet resentment also has costs. It can preserve the injury by rehearsing it, turning memory into a court that never adjourns. To release resentment may therefore be an act of self-possession, not a gift to the offender. The timing and terms of that release, however, belong to the person who was harmed.</p>
+<p>Forgiveness, if it is to mean anything, must remain free. It cannot be extracted as proof of maturity or used to silence claims for justice. Its value lies precisely in not being owed: a decision, when it comes, to let the past be past without pretending that it was acceptable.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">resentment</span><span class="gloss">恨み、憤り</span></li>
+<li><span class="term">govern</span><span class="gloss">支配する</span></li>
+<li><span class="term">owe</span><span class="gloss">負う、借りがある</span></li>
+<li><span class="term">reconcile</span><span class="gloss">和解する</span></li>
+<li><span class="term">compulsory</span><span class="gloss">義務的な、強制される</span></li>
+<li><span class="term">accountability</span><span class="gloss">責任を問うこと、責任追及</span></li>
+<li><span class="term">staged as harmony</span><span class="gloss">調和として演出される</span></li>
+<li><span class="term">rehearse</span><span class="gloss">繰り返し思い起こす、反復する</span></li>
+<li><span class="term">adjourn</span><span class="gloss">閉会する、休廷する</span></li>
+<li><span class="term">self-possession</span><span class="gloss">自己を取り戻すこと、自制と主体性</span></li>
+<li><span class="term">extracted</span><span class="gloss">引き出される、無理に取り出される</span></li>
+<li><span class="term">be owed</span><span class="gloss">当然のものとして与えられるべきであること</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>赦しはしばしば、恨みからの解放として、傷によって未来が支配されるのを拒む方法として称賛される。しかし赦しはまた、あまりにも早く要求されることがある。あたかも傷つけられた人が、その人の怒りによって不快にされたすべての人に平穏を負っているかのように。</p>
+<p>赦すことは、害が重要でなかったと宣言することではない。それはまた、必然的に和解すること、再び信頼すること、または関係をそれがあったものへ回復させることでもない。人は赦しながらなお距離を保つことができる。人は赦しを拒否しながらなお正しく行動することができる。これらの行為を混同することは、赦しを魔法のようであるか、道徳的に義務的であるかのどちらかに見せる。</p>
+<p>その混同は、物事が静かに収まることで利益を得る人々の役に立つ。制度はしばしば責任追及よりも和解を好む。和解は調和として演出されることができる一方、責任追及は誰が何をし、何が変わらなければならないかを名指しすることを必要とするからである。真実が確立される前に被害者が前に進むよう促されるとき、赦しは傷を癒すことではなく、事件を閉じるための技法になる。</p>
+<p>しかし恨みもまた代償を持つ。それは傷を繰り返し思い起こすことによって傷を保存し、記憶を、いつまでも審理が終わらない法廷に変えることができる。恨みを解放することは、したがって、自己を取り戻す行為でありうる。加害者への贈り物ではない。その解放の時期と条件は、しかし、傷つけられた人に属する。</p>
+<p>赦しは、それが何かを意味するなら、自由なままでなければならない。それは成熟の証明として引き出されることも、正義への要求を沈黙させるために使われることもできない。その価値はまさに、それが誰かに当然のものとして要求できるものではないことにある。それが来るときに、過去が受け入れ可能であったと装うことなく、過去を過去のものとする決定にある。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>赦しは、恨みからの解放として称賛されがちだ。傷に未来を支配させない方法だ、というように。しかし赦しは、早すぎる段階で要求されることもある。まるで傷つけられた側が、その怒りで居心地を悪くした周囲の人々に、平穏を与える義務を負っているかのように。</p>
+<p>赦すとは、害が大したことではなかったと言うことではない。和解することでも、再び信頼することでも、関係を元に戻すことでも、必ずしもない。赦しながら距離を保つこともできるし、赦しを拒みながら正しく振る舞うこともできる。これらを混同すると、赦しは魔法のようにも、道徳上の義務のようにも見えてしまう。</p>
+<p>その混同は、静かになることで得をする人々に都合がよい。組織は責任追及より和解を好むことが多い。和解は調和として演出できるが、責任追及には、誰が何をし、何を変えなければならないかを名指しする必要があるからだ。真実が明らかになる前に被害者が「前に進め」と促されるとき、赦しは傷を癒すものではなく、事件を終わらせるための手段になる。</p>
+<p>とはいえ、恨みにも代償はある。傷を繰り返し思い起こすことで傷を保ち続け、記憶を、決して閉廷しない法廷に変えてしまうことがある。恨みを手放すことは、加害者への贈り物ではなく、自分を取り戻す行為でありうる。ただし、いつ、どのような条件で手放すかは、傷つけられた本人が決めることである。</p>
+<p>赦しが意味を持つためには、自由でなければならない。成熟の証明として無理に引き出したり、正義を求める声を黙らせるために使ったりはできない。その価値はまさに、当然のものとして要求できないことにある。来るときには、過去が受け入れられるものだったと装うことなく、過去を過去にすること。それが赦しである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-18">
+<div class="piece-head">
+<p class="no">No. 18</p>
+<h2>History: Traces and Testimony</h2>
+<p class="meta">287語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>History is made from traces: letters, ruins, photographs, official records, and memories told long after the event. None of these is the past itself. Each survives for reasons that may have little to do with importance. Empires preserve their paperwork; the poor leave fewer documents; victors build monuments while the defeated are asked to explain themselves in the victor&#x27;s language.</p>
+<p>To read such traces well is therefore to ask not only what they say, but why they exist. A census can reveal population and also the categories a state thought worth counting. A memoir can be unreliable about dates and truthful about fear. Silence in an archive may mean absence, destruction, or a life that institutions did not consider worth recording.</p>
+<p>This does not make all interpretations equal. Evidence constrains invention: a document can be forged, but not every reading of it is plausible; a testimony can be partial, but partiality is not the same as falsehood. Historical knowledge is strongest when different kinds of traces, produced for different reasons, point in a direction none of them was designed to prove.</p>
+<p>The temptation is to use history as a warehouse of lessons. We search for analogies that authorize present choices and call the resemblance wisdom. But analogy can conceal as much as it reveals, because similar events may arise from different structures, and different events may share a mechanism beneath unlike surfaces.</p>
+<p>History, handled carefully, does not give us the past as a possession. It gives us knowledge disciplined by uncertainty about people who cannot correct our accounts of them. Its value lies in making the present less inevitable: what was made by choices, accidents, and power might have been otherwise, and therefore might still be changed.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">trace</span><span class="gloss">痕跡</span></li>
+<li><span class="term">ruin</span><span class="gloss">遺跡、廃墟</span></li>
+<li><span class="term">preserve</span><span class="gloss">保存する</span></li>
+<li><span class="term">census</span><span class="gloss">人口調査（国勢調査）</span></li>
+<li><span class="term">memoir</span><span class="gloss">回想録</span></li>
+<li><span class="term">archive</span><span class="gloss">史料庫、記録・史料</span></li>
+<li><span class="term">constrain</span><span class="gloss">制約する</span></li>
+<li><span class="term">forge</span><span class="gloss">偽造する</span></li>
+<li><span class="term">plausible</span><span class="gloss">もっともらしい</span></li>
+<li><span class="term">testimony</span><span class="gloss">証言</span></li>
+<li><span class="term">partial</span><span class="gloss">一面的な、偏った／partiality：偏り、一面的であること</span></li>
+<li><span class="term">analogy</span><span class="gloss">類推、類似</span></li>
+<li><span class="term">inevitable</span><span class="gloss">避けられない、必然的な</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>歴史は痕跡から作られる。手紙、遺跡、写真、公式記録、そして出来事のずっと後に語られた記憶から。これらのどれも過去そのものではない。それぞれは重要性とほとんど関係がないかもしれない理由で存続する。帝国はその書類を保存し、貧しい者はより少ない文書を残し、勝者は記念碑を建てる一方、敗者は勝者の言葉を使って、自分たちの立場や行動を説明するよう求められる。</p>
+<p>そのような痕跡をよく読むことはしたがって、それらが何を言うかだけでなく、なぜ存在するかを問うことである。人口調査は人口を、そして国家が数える価値があると考えた分類をも明らかにしうる。回想録は、出来事の日付については不正確でも、そのときの恐怖については真実を伝えていることがある。史料庫の沈黙は、不在、破壊、または制度が記録する価値があると考えなかった人生を意味するかもしれない。</p>
+<p>これはすべての解釈を等しくしない。証拠は創作を制約する。文書は偽造されうるが、そのすべての読みがもっともらしいわけではなく、証言は一面的であったり、偏っていたりするかもしれない。しかし、一面的であることや偏りがあることは、虚偽であることとは違う。歴史的知識は、異なる目的で生み出された複数の種類の痕跡が、それらのどれもが証明しようとしていたわけではない事柄を示すときに最も強い。</p>
+<p>誘惑は歴史を教訓の倉庫として使うことである。私たちは現在の選択を正当化する類推を探し、その類似を知恵と呼ぶ。しかし類推は明らかにするのと同じくらい隠しうる。似た出来事が異なる構造から生じるかもしれず、異なる出来事でも、その外見の違いの奥に共通する仕組みを持っていることがあるからである。</p>
+<p>歴史は、注意深く扱われるとき、過去を所有物として私たちに与えない。それは、自分たちについての私たちの記述を訂正することのできない人々を扱う、不確実性を自覚した知識を私たちに与える。歴史の価値は、現在のあり方が決して必然ではなかったと気づかせることにある。選択、偶然、権力によって作られたものは別のあり方をしえたかもしれず、したがってまだ変えられるかもしれない。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>歴史は痕跡から作られる。手紙、遺跡、写真、公式記録、出来事のずっと後に語られた記憶。どれも過去そのものではない。それぞれが残った理由は、重要性とはほとんど関係がないこともある。帝国は書類を保存し、貧しい人々は残す文書が少なく、勝者は記念碑を建てる一方で、敗者は勝者の言葉を使って、自分たちの立場や行動を説明するよう求められる。</p>
+<p>だから痕跡をよく読むとは、それが何を言っているかだけでなく、なぜ存在するのかを問うことだ。人口調査は人口を示すと同時に、国家が数える価値があると考えた分類も示す。回想録は日付については当てにならなくても、恐怖については真実でありうる。記録の中の沈黙は、不在を意味することも、破壊を意味することも、制度が記録に値すると考えなかった人生を意味することもある。</p>
+<p>だからといって、すべての解釈が等しくなるわけではない。証拠は創作を制約する。文書は偽造されうるが、どんな読み方でももっともらしくなるわけではなく、証言は一面的であったり偏っていたりしても、一面的であることや偏りがあることは虚偽であることとは違う。歴史の知識が最も強くなるのは、異なる理由で作られた異なる種類の痕跡が、どれも証明しようとはしていなかった方向を指し示すときである。</p>
+<p>歴史を教訓の倉庫として使いたくなる誘惑がある。私たちは現在の選択を正当化する類似例を探し、その類似を知恵と呼ぶ。しかし類推は、明らかにするのと同じくらい隠すこともある。似た出来事が異なる構造から生じることもあれば、異なる出来事が似ていない表面の下で同じ仕組みを共有することもあるからだ。</p>
+<p>注意深く扱えば、歴史は過去を所有物として渡してはくれない。自分たちについての私たちの記述を訂正することのできない人々を扱う、不確実性を自覚した知識を与えてくれる。歴史の価値は、現在のあり方が決して必然ではなかったと気づかせることにある。選択と偶然と権力によって作られたものは、別の形でありえた。だから、まだ変えられるかもしれない。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-19">
+<div class="piece-head">
+<p class="no">No. 19</p>
+<h2>Time</h2>
+<p class="meta">298語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Time is spoken of as a resource, to be saved, spent, or wasted. The metaphor suggests that hours are interchangeable units, each worth the same as another. Yet an hour of waiting in pain, an hour spent absorbed in work, and an hour with a dying parent do not differ merely in how they feel. They differ in what they make possible, and in what they close off forever.</p>
+<p>Part of the difference lies in attention. Time in which we are fully present seems to expand in memory, while time passed in distraction vanishes, leaving little trace. A year of routine may feel, in retrospect, shorter than a month in which everything was new. Chronological time moves evenly; remembered time does not, because memory preserves change more readily than duration.</p>
+<p>This creates a paradox for how we plan. We allocate time as if it were money, assuming that efficiency will give us more of it. But the activities that make time feel abundant, such as unhurried conversation or work pursued for its own sake, often look inefficient by that measure. Saving time can therefore impoverish the very life it was meant to enrich.</p>
+<p>Nor is time only personal. To make someone wait is to assert, implicitly, whose time counts. Institutions reveal their values not only in what they fund, but in whose hours they treat as expendable. The distribution of waiting, interruption, and leisure is a distribution of respect.</p>
+<p>To use time well, then, is not simply to fill it. It is to decide what deserves undivided attention, what may pass, and what must not be postponed until it becomes impossible. We cannot save time in the way we save money. We can only choose, within limits we did not set, what our time will have been for.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">resource</span><span class="gloss">資源</span></li>
+<li><span class="term">interchangeable</span><span class="gloss">交換可能な</span></li>
+<li><span class="term">absorbed</span><span class="gloss">没頭した</span></li>
+<li><span class="term">retrospect</span><span class="gloss">回顧</span></li>
+<li><span class="term">chronological</span><span class="gloss">時系列の、時計で測る時間の</span></li>
+<li><span class="term">duration</span><span class="gloss">持続時間</span></li>
+<li><span class="term">allocate</span><span class="gloss">配分する</span></li>
+<li><span class="term">abundant</span><span class="gloss">豊かな</span></li>
+<li><span class="term">impoverish</span><span class="gloss">貧しくする</span></li>
+<li><span class="term">expendable</span><span class="gloss">使い捨てにできる、犠牲にしてもよい</span></li>
+<li><span class="term">undivided</span><span class="gloss">分割されていない、すべてを注いだ</span></li>
+<li><span class="term">postpone</span><span class="gloss">延期する</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>時間は資源として語られる。節約され、費やされ、または無駄にされるものとして。この比喩は、1時間1時間が交換可能な単位であり、どの1時間も、ほかの1時間と同じ価値を持つことを示唆する。しかし、痛みの中で待つ1時間、仕事に没頭して過ごす1時間、死にゆく親と過ごす1時間は、それらの違いは、単に感じ方だけにあるのではない。それぞれの1時間が何を可能にし、何を永遠に失わせるかという点でも異なる。</p>
+<p>違いの一部は注意にある。私たちがその瞬間に意識を集中させている時間は、記憶の中で長く感じられるように思え、注意散漫の中で過ぎた時間は、ほとんど痕跡を残さずに消える。日常の1年は、回顧において、すべてが新しかった1か月より短く感じられるかもしれない。時計の時間は均等に動く。記憶された時間はそうではない。記憶は持続時間よりも変化を保持しやすいからである。</p>
+<p>ここには、私たちの時間の計画の仕方に関する逆説がある。私たちは時間をお金と同じように配分し、効率が私たちにより多くの時間を与えるだろうと想定する。しかし、時間を豊かに感じさせる活動、例えば急がない会話や、それ自体のために追求される仕事は、その尺度ではしばしば非効率に見える。時間を節約することは、したがって、それが豊かにするはずだった人生そのものを貧しくしうる。</p>
+<p>時間は個人的な問題だけでもない。誰かを待たせることは、暗黙のうちに、誰の時間が重要かを主張することである。制度は、それらが何に資金を提供するかだけでなく、誰の時間なら犠牲にしてもよいものとして扱うかによっても、その価値観を明らかにする。待つこと、中断、余暇の配分は、尊重の配分である。</p>
+<p>時間をよく使うことは、したがって、それを単に満たすことではない。それは、何が全面的な注意に値するか、何が過ぎ去ってよいか、何が不可能になるまで延期されてはならないかを決めることである。私たちはお金を貯めるようには時間を貯めることはできない。私たちは、私たちが設定しなかった限界の中で、自分の時間が最終的に何のためにあったのかを、自分で選ぶことしかできない。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>時間は資源のように語られる。節約したり使ったり無駄にしたりするものとして。その比喩では、1時間はどれも交換可能で同じ価値だ。しかし痛みの中で待つ1時間と、仕事に没頭する1時間と、死にゆく親と過ごす1時間は、感じ方だけが違うのではない。その時間によって何が実現でき、何を永遠に失うことになるかが違う。</p>
+<p>違いの一部は注意にある。今にしっかり意識が向いている時間は記憶の中で広がり、気が散ったまま過ぎた時間は痕跡をほとんど残さず消える。日常の1年は、振り返ると、すべてが新しかった1か月より短く感じられることがある。時計の時間は均等に進むが、記憶の中の時間はそうではない。記憶は長さよりも変化を残しやすいからだ。</p>
+<p>ここに計画の逆説がある。私たちは時間を金のように配分し、効率化すれば増えると思う。しかし時間を豊かに感じさせる活動、例えばゆっくり交わす会話や、成果のためではなく、それ自体を楽しむ仕事は、効率という物差しでは無駄が多いように見える。時間を節約することが、豊かにするはずだった人生を貧しくすることがある。</p>
+<p>時間は個人的な問題だけでもない。誰かを待たせることは、誰の時間が大事かを暗黙に主張することだ。制度の価値は、何に金を使うかだけでなく、誰の時間を使い捨てに扱うかにも現れる。待たされること、中断されること、余暇の配分は、尊重の配分である。</p>
+<p>時間をよく使うとは、単に埋めることではない。何に全面的な注意を向けるか、何は過ぎ去らせてよいか、何は不可能になる前にやらなければならないかを決めることだ。金のように時間は貯められない。自分で決めたのではない限界の中で、限られた時間を何のために使い、最終的にどんな人生だったと言えるようにするかを選ぶことしかできない。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-20">
+<div class="piece-head">
+<p class="no">No. 20</p>
+<h2>Work: Automation and Skill</h2>
+<p class="meta">263語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>When a machine takes over a task, we ask whether jobs will disappear. The question is important, but it can hide a subtler change: what happens to skill when people no longer practice the judgments that the machine now performs? A pilot who rarely flies manually, a doctor guided by diagnostic software, a translator who edits machine output all remain responsible for outcomes they may be less able to inspect.</p>
+<p>Automation often takes over routine cases first. What remains for humans are exceptions, conflicts, and failures, precisely the situations that require experience. Yet experience is built by handling ordinary cases, including boring ones. A system that protects experts from routine may therefore weaken the pipeline that produces expertise.</p>
+<p>This does not mean every task should be preserved for the sake of practice. Some work is dangerous, degrading, or wasteful, and refusing automation can protect inefficiency rather than people. The issue is design: which parts of a process should remain human so that judgment, accountability, and learning survive?</p>
+<p>Organizations often measure automation by labor saved. That measure omits the cost of deskilling, the loss of tacit knowledge, and the fragility that appears when the system fails and no one remembers how the work was done. Efficiency in normal times can purchase helplessness in abnormal ones.</p>
+<p>The aim should not be to keep humans busy, but to keep them capable. A good division of labor lets machines carry repetition while people retain enough contact with the work to question, repair, and improve it. Technology serves us best when it does not make responsibility outlive competence.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">subtler</span><span class="gloss">より微妙な</span></li>
+<li><span class="term">diagnostic</span><span class="gloss">診断の</span></li>
+<li><span class="term">inspect</span><span class="gloss">点検する、検証する</span></li>
+<li><span class="term">routine</span><span class="gloss">定型的な</span></li>
+<li><span class="term">exception</span><span class="gloss">例外</span></li>
+<li><span class="term">pipeline</span><span class="gloss">供給経路、育成の流れ</span></li>
+<li><span class="term">degrading</span><span class="gloss">人の尊厳を損なう</span></li>
+<li><span class="term">accountability</span><span class="gloss">説明責任、責任を負うこと</span></li>
+<li><span class="term">deskilling</span><span class="gloss">技能の喪失</span></li>
+<li><span class="term">tacit knowledge</span><span class="gloss">暗黙知</span></li>
+<li><span class="term">fragility</span><span class="gloss">脆弱性</span></li>
+<li><span class="term">competence</span><span class="gloss">能力、力量</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>機械が作業を引き継ぐとき、私たちは仕事が消えるかどうかを問う。その問いは重要であるが、より微妙な変化を隠しうる。人々が機械が今行う判断をもう練習しなくなるとき、技能に何が起こるか。めったに手動で飛ばないパイロット、診断ソフトウェアに導かれる医師、機械の出力を編集する翻訳者はすべて、自分では十分に検証できなくなっているかもしれない結果に対して責任を持ち続ける。</p>
+<p>自動化はしばしば、まず定型的な事例を担うようになる。人間に残るものは例外、対立、失敗であり、まさに経験を必要とする状況である。しかし経験は、退屈なものを含む通常の事例を扱うことによって築かれる。専門家を定型業務から遠ざける仕組みは、専門家を育てる人材の流れを弱めるかもしれない。</p>
+<p>これはあらゆる仕事が練習のために保存されるべきだという意味ではない。ある仕事は危険で、人の尊厳を損ない、または無駄であり、自動化を拒否することは人々ではなく非効率を守るかもしれない。問題は設計である。判断、説明責任、学習が存続するよう、過程のどの部分を人間が担い続けるべきか。</p>
+<p>組織はしばしば自動化を削減された労働量によって測る。その尺度は技能喪失の代償、暗黙知の喪失、そしてシステムが故障し、誰もその仕事のやり方を覚えていないときに表面化する脆弱性を数に入れない。平常時の効率性を高めることが、非常時の無力さを招くこともある。</p>
+<p>目的は人間を忙しく保つことではなく、彼らを有能に保つことであるべきである。良い分業は機械に反復を担わせ、人間がその仕事に十分関わり続け、疑問を持ち、問題を修正し、改善できるようにする。技術は、人間の能力が失われた後も、その人に責任だけが残るような事態を生まないときに私たちに最もよく仕える。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>機械が作業を引き継ぐとき、私たちは仕事が消えるかどうかを問う。その問いは重要だが、より微妙な変化を隠してしまうことがある。機械が今やっている判断を人間が練習しなくなると、技能はどうなるのか。めったに手動で飛ばないパイロット、診断ソフトに導かれる医師、機械の出力を編集する翻訳者は、検証する力が弱まっているかもしれない結果に、それでも責任を持ち続ける。</p>
+<p>自動化は定型的な事例から引き継ぐことが多い。人間に残るのは例外と対立と失敗、まさに経験を必要とする状況である。しかし経験は、退屈なものも含めた通常の事例を扱うことで築かれる。専門家を定型業務から遠ざける仕組みは、専門家が育つ過程を弱めてしまうかもしれない。</p>
+<p>だからといって、練習のためにあらゆる仕事を残すべきだということではない。危険な仕事、人の尊厳を損なう仕事、無駄な仕事もある。自動化を拒むことが守るのは人々ではなく非効率かもしれない。問題は設計である。判断と説明責任と学習が残るように、過程のどの部分を人間のものとして残すべきか。</p>
+<p>組織は自動化を、削減できた労働量で測りがちだ。その尺度は、技能が失われる代償も、暗黙知の喪失も、仕組みが壊れたときに仕事のやり方を誰も覚えていないという脆弱性も数に入れない。平常時の効率化は、代償として非常時の無力さを招くこともある。</p>
+<p>目指すべきは人間を忙しくしておくことではなく、有能にしておくことだ。良い分業では、機械が反復を担い、人間は仕事に十分関わり続け、疑問を持ち、問題を修正し、改善できる。技術が最もよく私たちに仕えるのは、責任を負う人間に、それを果たす能力が伴わなくなる事態を作らないときである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-21">
+<div class="piece-head">
+<p class="no">No. 21</p>
+<h2>Tradition</h2>
+<p class="meta">261語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Tradition is often defended as wisdom accumulated over time, or attacked as dead weight inherited from the past. Both descriptions miss something. A tradition is not merely a set of old practices; it is a way of handing on questions, skills, and standards by which new experience can be judged.</p>
+<p>To inherit a tradition is therefore not simply to repeat it. Repetition without understanding can preserve the form while losing the purpose that once made the form intelligible. A ritual, a craft, or a moral rule may survive as habit long after the reasons for it have been forgotten, becoming harder to defend precisely because it is no longer examined.</p>
+<p>Yet rejecting tradition wholesale carries its own illusion: that we can begin from nothing, with reasons untouched by history. Even our criticisms borrow concepts, distinctions, and expectations from what we criticize. The choice is not between inheritance and freedom, but between an inheritance examined and one merely obeyed or merely discarded.</p>
+<p>A living tradition makes this examination possible from within. It contains not only conclusions but memories of disagreement, examples of failure, and resources for reinterpretation. Its authority, if it has any, lies not in age alone, but in its capacity to illuminate problems that its originators could not have foreseen.</p>
+<p>We honor the past, then, neither by freezing it nor by pretending to escape it. We honor it by taking responsibility for what we continue, what we revise, and what we allow to end. Tradition becomes a burden when it forbids judgment; it becomes a resource when it educates judgment.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">dead weight</span><span class="gloss">重荷、足手まとい</span></li>
+<li><span class="term">hand on</span><span class="gloss">次の世代へ伝える、受け継がせる</span></li>
+<li><span class="term">standard</span><span class="gloss">基準</span></li>
+<li><span class="term">intelligible</span><span class="gloss">意味の通る、理解可能な</span></li>
+<li><span class="term">wholesale</span><span class="gloss">全面的に、丸ごと</span></li>
+<li><span class="term">untouched by</span><span class="gloss">〜に触れられていない、〜の影響を受けていない</span></li>
+<li><span class="term">examined</span><span class="gloss">吟味された、検討された</span></li>
+<li><span class="term">living tradition</span><span class="gloss">今も受け継がれ、内側から問い直されている伝統</span></li>
+<li><span class="term">originator</span><span class="gloss">創始者、始めに作った人</span></li>
+<li><span class="term">foresee</span><span class="gloss">予見する</span></li>
+<li><span class="term">freeze</span><span class="gloss">凍結する、固定する</span></li>
+<li><span class="term">educate judgment</span><span class="gloss">判断力を養う、判断する力を身につけさせる</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>伝統はしばしば、時間の経過とともに蓄積された知恵として擁護されるか、過去から受け継がれた重荷として攻撃される。どちらの記述も何かを見逃している。伝統は単に古い慣行の集合ではない。それは、新しい経験を判断するための問いや技能や基準を伝えていく方法である。</p>
+<p>伝統を受け継ぐことは、したがって、それを単に繰り返すことではない。理解を伴わない繰り返しは、形を保存しながら、その形にかつて意味を与えていた目的を失うことがある。儀礼、技芸、または道徳的規則は、それについての理由が忘れられた後も長く習慣として生き残り、まさにそれがもはや吟味されないために、擁護することがより難しくなることがある。</p>
+<p>しかし、伝統を全面的に拒否することにも、それ特有の幻想が伴う。私たちは無から、歴史の影響を受けていない理由をもって始めることができる、という幻想である。私たちの批判でさえ、私たちが批判するものから概念、区別、期待を借りている。選択は、受け継ぐことと自由との間にあるのではない。吟味しながら受け継ぐことと、ただ従うだけ、あるいはただ捨てるだけのこととの間にある。</p>
+<p>生きている伝統は、この吟味を内部から可能にする。それは結論だけでなく、不一致の記憶、失敗の例、再解釈のための資源を含む。その権威は、もしそれに権威があるなら、古さだけにあるのではない。伝統を始めた人々が予見できなかった問題を照らし出す能力にある。</p>
+<p>私たちは過去を、したがって、それを凍結することによっても、それから逃れるふりをすることによっても敬わない。私たちは、私たちが何を続け、何を改め、何を終わらせるかについて責任を引き受けることによって、それを敬う。伝統は、それが判断を禁じるとき重荷になる。それは、それが判断力を育てるとき資源になる。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>伝統は、長い時間をかけて蓄積された知恵だと言って擁護されることもあれば、過去から引き継いだ重荷だと言って攻撃されることもある。だが、どちらの言い方も何かを見落としている。伝統とは単なる古い慣習の集まりではない。新しい経験をどう評価するか、その手がかりとなる問いや技能や基準を次の世代へ伝える仕組みである。</p>
+<p>だから、伝統を受け継ぐことは、それをそのまま繰り返すことではない。理解せずに繰り返せば、形は残っても、その形が何のためにあったのかという本来の目的は失われかねない。儀礼も、職人の技も、道徳上の規則も、理由が忘れられた後まで習慣として残ることがある。そして、まさに問い直されなくなったために、擁護しにくくなる。</p>
+<p>かといって、伝統を丸ごと拒否することにも幻想がある。何もないところから、歴史の影響を受けていない理由をもって始められる、という幻想である。私たちの批判でさえ、批判する対象から概念や区別や期待を借りている。選ぶべきなのは、受け継ぐか自由かではない。受け継ぐものを自分たちで問い直すか、それとも考えずに従うか、丸ごと捨てるかである。</p>
+<p>生きている伝統は、その吟味を内側から可能にする。そこには結論だけでなく、意見が割れた記憶や、失敗の事例や、解釈し直すための材料が含まれている。伝統に権威があるとすれば、それは古さだけによるのではない。伝統を生み出した人々には想像もできなかった問題を照らし出せることによる。</p>
+<p>過去を敬うとは、過去を固定することでも、過去から逃れたふりをすることでもない。何を続け、何を改め、何を終わらせるかに責任を持つことである。判断を禁じれば伝統は重荷になり、判断力を育てれば伝統は資源になる。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-22">
+<div class="piece-head">
+<p class="no">No. 22</p>
+<h2>Doubt</h2>
+<p class="meta">234語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Doubt is often treated as a failure of belief, a hesitation to be overcome by stronger conviction. But doubt can also be a form of attention. It marks the place where evidence, desire, and fear have not yet settled into a story we can comfortably inhabit.</p>
+<p>Not all doubt is equal. There is doubt that opens inquiry: it asks what would change our minds, what we may be protecting, and whose experience has not been heard. And there is doubt that performs sophistication, refusing every conclusion because commitment would require risk. The first is disciplined; the second is evasive.</p>
+<p>Institutions often fear the first kind and reward the second in disguise. Genuine doubt threatens procedures that depend on certainty, while fashionable skepticism can leave every arrangement untouched. To question everything in general may be a way of questioning nothing in particular.</p>
+<p>Yet certainty has its own dangers. It can turn a provisional judgment into identity, so that correction feels like betrayal. People then defend not only a claim but the self who made it. Doubt, held well, separates worth from being right and makes revision possible without humiliation.</p>
+<p>The aim is not to live without conviction. Action requires decisions before knowledge is complete. Mature doubt asks how firmly to hold a belief, what it would cost to be wrong, and who would pay that cost. It does not abolish commitment; it makes commitment answerable.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">conviction</span><span class="gloss">確信、信念</span></li>
+<li><span class="term">settle into</span><span class="gloss">〜に落ち着く、〜の形を取る</span></li>
+<li><span class="term">inhabit</span><span class="gloss">住む、身を置く</span></li>
+<li><span class="term">inquiry</span><span class="gloss">探求、問い</span></li>
+<li><span class="term">sophistication</span><span class="gloss">洗練、世慣れた知性</span></li>
+<li><span class="term">disciplined</span><span class="gloss">規律ある、訓練された</span></li>
+<li><span class="term">evasive</span><span class="gloss">回避的な</span></li>
+<li><span class="term">in disguise</span><span class="gloss">姿を変えて、装って</span></li>
+<li><span class="term">fashionable skepticism</span><span class="gloss">流行の懐疑主義</span></li>
+<li><span class="term">provisional</span><span class="gloss">暫定的な</span></li>
+<li><span class="term">commitment</span><span class="gloss">関与、引き受け、決意</span></li>
+<li><span class="term">answerable</span><span class="gloss">応答を求められうる、検証に開かれている</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>疑いはしばしば信念の失敗として、より強い確信によって克服されるべきためらいとして扱われる。しかし疑いは注意の一形式でもありうる。それは、証拠と欲望と恐れが、私たちが安心して受け入れられる一つの筋書きに、まだまとまっていない場所を示す。</p>
+<p>すべての疑いが等しいわけではない。探求を開く疑いがある。それは、何があれば私たちは考えを変えるか、私たちは何を守っているのかもしれないか、誰の経験がまだ聞かれていないかを問う。そして洗練を演じる疑いがある。自分の立場を引き受けるには危険が伴うから、あらゆる結論を拒否するのである。前者は自らを律した疑いであり、後者は責任を回避する疑いである。</p>
+<p>制度はしばしば第一の種類を恐れ、姿を変えた第二の種類に報いる。本物の疑いは確実性に依存する手続きを脅かすが、流行の懐疑主義は、既存のあらゆる仕組みを何も変えずに残してしまうことがある。一般にすべてを疑うことは、特定の何ものも疑わない方法でありうる。</p>
+<p>しかし確実性にはそれ自体の危険がある。それは暫定的な判断を、自分自身のあり方の一部に変えてしまうことがある。そのため訂正は裏切りのように感じられる。人々はそのとき、主張だけでなく、その主張をした自分自身をも守ろうとする。よく保持された疑いは、人間としての自分の価値を、正しいかどうかということから切り離し、屈辱なしに修正を可能にする。</p>
+<p>目的は確信なしに生きることではない。行動は知識が完全になる前の決定を要求する。成熟した疑いは、信念をどれほど堅く保持するか、間違うことが何を犠牲にするだろうか、誰がその費用を払うだろうかを問う。それは自分の立場を引き受けることをなくすのではない。その立場について説明し、批判に応じる責任を伴わせるのである。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>疑いは信念の失敗、より強い確信で乗り越えるべきためらいのように扱われがちだ。しかし疑いは注意の向け方でもある。証拠と欲望と恐れが、まだ自分にとって納得できる一つの説明にまとまっていない状態を示している。</p>
+<p>疑いはすべて同じではない。探求を開く疑いは、何があれば考えを変えるか、自分は何を守ろうとしているのか、誰の経験がまだ聞かれていないかを問う。洗練を演じる疑いは、引き受けるには危険が伴うからと、あらゆる結論を拒む。前者は規律があり、後者は逃げである。</p>
+<p>組織は前者を恐れ、姿を変えた後者に報いることが多い。本物の疑いは確実さに依存する手続きを脅かすが、流行の懐疑は既存の取り決めに一切触れずに済む。すべてを一般的に疑うことは、特定の何も疑わないやり方になりうる。</p>
+<p>確実さにも危険がある。暫定的な判断が自己像と結びつくと、訂正が裏切りのように感じられる。人は主張だけでなく、それを述べた自分を守ろうとする。疑いをうまく抱えれば、自分の価値と正しさを切り離し、屈辱なしに考えを改められる。</p>
+<p>目指すのは確信なしに生きることではない。行動には、知識が完全になる前の決定が必要だ。成熟した疑いは、信念をどれほど堅く持つか、間違えば何を失うか、その代償を誰が払うかを問う。引き受けることをなくすのではなく、自分が引き受けた立場について、説明や批判への応答を求められるようにするのである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-23">
+<div class="piece-head">
+<p class="no">No. 23</p>
+<h2>Education</h2>
+<p class="meta">263語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Education is often justified by its usefulness. It prepares children for work, increases earning power, and equips societies with skills they need. None of this is false, but it is incomplete. If usefulness were the whole justification, we would have to ask: useful for what, and according to whom?</p>
+<p>A narrowly useful education can train people to fit existing arrangements without giving them the means to question those arrangements. It may produce competence without judgment, and adaptability without independence. Such an outcome is efficient only if the present order is assumed to be worth preserving rather than questioning.</p>
+<p>Yet the opposite error is to treat education as valuable only when it is impractical. Knowledge that cannot be applied, tested, or connected to action easily becomes ornament. The distinction we need is not between useful and useless learning, but between learning that merely serves given purposes and learning that enlarges the purposes a person can imagine.</p>
+<p>To enlarge purposes is to change what counts as a possibility. A student who encounters history, science, or literature is not simply acquiring information; they are acquiring alternative standpoints from which their own life can be viewed. This does not guarantee that they will choose wisely, but it makes choice more than compliance with the nearest expectation.</p>
+<p>Education, then, should be judged not only by what students can do after it, but by what they can question, refuse, and begin. A society that educates only for usefulness may get workers. A society that also educates for judgment may get citizens capable of deciding what usefulness itself should mean.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">justify</span><span class="gloss">正当化する</span></li>
+<li><span class="term">earning power</span><span class="gloss">収入を得る力、稼得能力</span></li>
+<li><span class="term">arrangement</span><span class="gloss">既存の制度や社会の仕組み</span></li>
+<li><span class="term">competence</span><span class="gloss">能力</span></li>
+<li><span class="term">adaptability</span><span class="gloss">適応力</span></li>
+<li><span class="term">ornament</span><span class="gloss">飾り、実用性のない飾り</span></li>
+<li><span class="term">enlarge</span><span class="gloss">広げる</span></li>
+<li><span class="term">standpoint</span><span class="gloss">物事を見る立場、視点</span></li>
+<li><span class="term">compliance</span><span class="gloss">従うこと</span></li>
+<li><span class="term">expectation</span><span class="gloss">期待</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>教育はしばしばその有用性によって正当化される。それは子どもたちに仕事への備えをさせ、稼ぐ力を増し、社会が必要とする技能を身につけさせる。これのどれも誤りではないが、不完全である。有用性が正当化の全体であるなら、私たちは問わなければならないだろう。何のために有用であり、誰によればなのか。</p>
+<p>狭く有用な教育は、既存の仕組みに疑問を投げかける手段を与えずに、人々をその仕組みに適合するよう訓練しうる。それは、判断力を伴わない能力と、自立性を伴わない適応力を生むかもしれない。そのような結果は、現在の秩序は問い直すよりも維持する価値があると前提されている場合にのみ、効率的である。</p>
+<p>しかし反対の誤りは、教育を、それが非実用的であるときにのみ価値があるものとして扱うことである。応用したり、検証したり、行動に結びつけたりできない知識は、容易に装飾になる。私たちが必要とする区別は、有用な学習と無用な学習の間ではなく、与えられた目的に単に仕える学習と、人が想像できる目的を広げる学習の間である。</p>
+<p>目的を広げることは、何が可能性として数えられるかを変えることである。歴史、科学、または文学に出会う学生は、単に情報を獲得しているのではない。彼らは、自分自身の人生を別の角度から見るための視点を獲得している。これは彼らが賢く選ぶだろうことを保証しないが、選択を、最も身近な期待にただ従うこと以上のものにする。</p>
+<p>教育は、したがって、学生がその後に何ができるかだけでなく、彼らが何を問い、拒否し、始めることができるかによって判断されるべきである。有用性のためだけに教育する社会は、労働者を得るかもしれない。判断のためにも教育する社会は、有用性そのものが何を意味すべきかを決めることのできる市民を得るかもしれない。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>教育は有用性で正当化されがちだ。子どもたちを仕事に備えさせ、収入を得る力を高め、社会に必要な技能を与える。どれも間違いではないが、それだけでは足りない。有用性が根拠のすべてなら、問わなければならない。何のために有用で、誰の判断によるのか。</p>
+<p>狭い意味で有用な教育は、仕組みを問う力を与えずに、既存の仕組みに合わせるよう訓練することがある。判断のない能力と、独立のない適応力が生まれるかもしれない。それが効率的だと言えるのは、今の秩序は問い直すより守るべきだと前提する場合だけだ。</p>
+<p>逆の誤りは、非実用的なときだけ教育に価値があるとすることだ。使えず、確かめられず、行動にも結びつかない知識は装飾になりやすい。必要なのは、有用か無用かという区別ではない。与えられた目的に仕えるだけの学びと、人が思い描ける目的の幅そのものを広げる学びとの区別だ。</p>
+<p>目的を広げるとは、何が可能性として見えるかを変えることだ。歴史や科学や文学に出会う生徒は情報を得ているだけではない。自分の人生を別の角度から見つめる視点を得ている。賢く選ぶ保証はないが、選択が、最も身近な期待にただ従うだけのものではなくなる。</p>
+<p>だから教育は、後で何ができるかだけでなく、何を問い、何を拒み、何を始められるかで判断すべきだ。有用性だけのために教育する社会は労働者を得るかもしれない。判断のためにも教育する社会は、そもそも有用性とは何を意味するべきなのか、自ら判断できる市民を得るかもしれない。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-24">
+<div class="piece-head">
+<p class="no">No. 24</p>
+<h2>Grief</h2>
+<p class="meta">274語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Grief is often described as a process, as if loss moved through stages toward acceptance. The metaphor promises order: pain will lessen, meaning will return, and the self will resume its former shape. But grief rarely respects such timetables. It returns in ordinary places, attached to objects, dates, and habits that once seemed too small to matter.</p>
+<p>This is because loss is not only the absence of a person or possibility. It is the collapse of a future that had been quietly assumed. We grieve not merely what was, but what will now never happen: conversations unheld, apologies unmade, a shared old age that existed only as expectation. The world continues, but one of its organizing centers is gone.</p>
+<p>Others often urge the grieving to find closure, partly from kindness and partly from discomfort. Closure can become a demand that pain make itself legible and then depart. Yet some losses are not problems to be solved. They are realities to be carried, and carrying them changes the carrier.</p>
+<p>Nor is grief the opposite of gratitude. A person may be thankful for what was given and still protest that it ended. To insist on gratitude too early can turn memory into a lesson before it has been allowed to be a wound.</p>
+<p>To grieve well is not to finish grieving on schedule. It is to learn how love, anger, guilt, and relief can coexist without any one of them claiming to be the whole truth. The dead, or the lost future, do not return; but the relation to them continues to change. Grief is the name for that continuing relation under the condition of absence.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">grief</span><span class="gloss">悲嘆、深い悲しみ</span></li>
+<li><span class="term">stage</span><span class="gloss">段階</span></li>
+<li><span class="term">resume</span><span class="gloss">再開する、元に戻る</span></li>
+<li><span class="term">timetable</span><span class="gloss">時間表、予定</span></li>
+<li><span class="term">collapse</span><span class="gloss">崩壊</span></li>
+<li><span class="term">organizing center</span><span class="gloss">全体を組み立てている中心</span></li>
+<li><span class="term">closure</span><span class="gloss">区切り、終結</span></li>
+<li><span class="term">legible</span><span class="gloss">読み取れる、理解可能な形の</span></li>
+<li><span class="term">carry</span><span class="gloss">抱える、背負う</span></li>
+<li><span class="term">gratitude</span><span class="gloss">感謝</span></li>
+<li><span class="term">protest</span><span class="gloss">抗議する、受け入れがたいと訴える</span></li>
+<li><span class="term">coexist</span><span class="gloss">共存する</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>悲嘆はしばしば過程として記述される。あたかも喪失が段階を通って受容へ向かうかのように。その比喩は秩序を約束する。痛みは和らぎ、意味は戻り、自己は以前の形に戻るだろう。しかし悲嘆がそのような予定どおりに進むことはめったにない。それは日常の場所に、かつて重要であるには小さすぎると思われた物、日付、習慣に付着して戻ってくる。</p>
+<p>これは、喪失が人または可能性の不在だけではないからである。それは静かに想定されていた未来の崩壊である。私たちはあったものを単に悲しむのではなく、今や決して起こらないだろうものを悲しむ。交わされなかった会話、なされなかった謝罪、期待としてのみ存在した、共有されるはずだった老後。世界は続くが、世界を成り立たせていた中心の一つが失われている。</p>
+<p>他者はしばしば悲しむ者に区切りを見つけるよう促す。一部は優しさから、一部は居心地の悪さからである。区切りは、痛みが自分の状態を他者にも理解できる形で示し、そのうえで立ち去るよう求めることになりうる。しかしある喪失は解決されるべき問題ではない。それらは抱えられるべき現実であり、それらを抱えて生きることは、それを抱える人自身を変えていく。</p>
+<p>悲嘆は感謝の反対でもない。人は与えられたものに感謝し、それでもそれが終わったことに抗議しうる。早すぎる段階で感謝を求めることは、記憶が傷であることを許される前に、それを教訓へ変えうる。</p>
+<p>よく悲しむことは、予定通りに悲しむことを終えることではない。それは愛、怒り、罪悪感、安堵が、そのどれか一つだけが真実のすべてだと決めつけることなく、どのように共存しうるかを学ぶことである。死者、または失われた未来は戻らない。しかしそれらへの関係は変化し続ける。悲嘆とは、相手がいなくなった後も続いていく、その関係の名前である。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>悲嘆は過程のように語られがちだ。喪失が段階を進んで受容に至るかのように。その比喩は秩序を約束する。痛みは和らぎ、意味は戻り、自分は元の形に戻るだろう、と。しかし悲嘆がその予定に従うことはまれだ。日常の場所に戻ってくる。かつて小さすぎて重要でないと思えた物や日付や習慣に結びついて。</p>
+<p>喪失とは、人や可能性がいなくなることだけではない。静かに前提にしていた未来が崩れることだ。私たちが悲しむのは、あったものだけではなく、もう決して起こらないことである。交わされなかった会話、されなかった謝罪、期待としてだけ存在した共に老いる時間。世界は続くが、世界を成り立たせていた中心の一つが失われている。</p>
+<p>周りの人は、悲しむ人に区切りをつけるよう促しがちだ。優しさからでもあり、居心地の悪さからでもある。区切りは、痛みが他者にも分かりやすい形になって去るよう求める圧力になりうる。しかし、ある喪失は解決すべき問題ではない。抱えて生きる現実であり、抱えることで抱える人自身が変わる。</p>
+<p>悲嘆は感謝の反対でもない。与えられたものに感謝しながら、それが終わったことを受け入れがたいと訴えることができる。早く感謝するよう求めすぎると、記憶は傷として存在することを許される前に、教訓にされてしまう。</p>
+<p>よく悲しむとは、予定通りに悲しみ終えることではない。愛も怒りも罪悪感も安堵も、どれか一つが真実のすべてだと主張することなく共にあることを学ぶことだ。死者も失われた未来も戻らない。だが、それらとの関係は変わり続ける。悲嘆とは、不在の中で続くその関係の名前である。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-25">
+<div class="piece-head">
+<p class="no">No. 25</p>
+<h2>Measurement</h2>
+<p class="meta">265語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Measurement promises fairness. When decisions are based on numbers rather than impressions, they appear less arbitrary, less vulnerable to favoritism, and easier to defend. A score, a ranking, or an indicator seems to let reality speak for itself.</p>
+<p>But a measure is not reality; it is a selection from reality. To measure is to decide what counts, how it will be counted, and what will be left outside the frame. Once those decisions are hidden inside a number, they can acquire an authority they did not earn. The result looks precise even when the underlying judgment is contestable.</p>
+<p>This is why measured systems often change the behavior they were meant only to observe. When a school is judged by test scores, teaching may narrow toward what tests reward. When workers are judged by speed, care may become invisible. The measure does not simply record performance; it teaches people what performance is supposed to mean.</p>
+<p>None of this makes measurement useless. Without measures, we may rely on memory, status, or confident assertion. Numbers can expose inequalities that anecdotes conceal and force institutions to answer for patterns they would prefer to ignore. The problem begins when a useful indicator becomes a substitute for the purpose it was meant to serve.</p>
+<p>To use measures well is therefore to keep two questions alive: what does this number reveal, and what does it train us not to see? A measure should be treated as an instrument for inquiry, not as a verdict that ends it. Precision is valuable only when it remains answerable to the reality it claims to represent.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">arbitrary</span><span class="gloss">根拠がなく、その場の判断で決まる</span></li>
+<li><span class="term">vulnerable to</span><span class="gloss">〜の影響を受けやすい</span></li>
+<li><span class="term">favoritism</span><span class="gloss">えこひいき</span></li>
+<li><span class="term">indicator</span><span class="gloss">指標</span></li>
+<li><span class="term">selection</span><span class="gloss">現実の中から一部を選び取ること</span></li>
+<li><span class="term">frame</span><span class="gloss">対象として取り上げる範囲</span></li>
+<li><span class="term">earn</span><span class="gloss">正当な根拠をもって得る</span></li>
+<li><span class="term">contestable</span><span class="gloss">争いうる、異論の余地がある</span></li>
+<li><span class="term">anecdote</span><span class="gloss">逸話、個々の事例の話</span></li>
+<li><span class="term">substitute</span><span class="gloss">代わり、代用品</span></li>
+<li><span class="term">answerable to</span><span class="gloss">〜に照らして妥当性を説明できる、〜によって検証される</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>測定は公正さを約束する。決定が印象ではなく数値に基づくとき、それらの決定は、より場当たり的でなく、えこひいきの影響も受けにくく、正当化しやすいように見える。スコア、順位、または指標は、現実が自ら語ることを許すように見える。</p>
+<p>しかし尺度は現実ではない。それは現実の中から一部を選び取ったものである。測定することは、何が数えられるか、それをどのように数えるか、そして何を対象から外すかを決定することである。それらの決定が数値の内部に隠されると、数値は、本来それに与えられるだけの根拠がない権威を帯びることがある。結果は、根底にある判断に異論の余地があるときでさえ、精密に見える。</p>
+<p>これが、測定されるシステムがしばしば、それらが単に観察することだけを意図されていた行動を変える理由である。学校がテストのスコアによって判断されるとき、教育の内容は、テストで評価されるものに偏っていくかもしれない。労働者が速さによって判断されるとき、配慮は見えなくなるかもしれない。尺度は単に成果を記録しない。それは人々に、成果が何を意味することになっているかを教える。</p>
+<p>このことのどれも、測定を無用にはしない。尺度がなければ、私たちは記憶、地位、または自信に満ちた主張に頼るかもしれない。数値は、逸話が隠す不平等を露わにし、制度に対し、無視したがる傾向のあるパターンについて説明を求めることができる。問題は、有用な指標が、それが仕えることを意図されていた目的の代わりになるときに始まる。</p>
+<p>尺度をよく使うことは、したがって、二つの問いを生かし続けることである。この数値はなにを明らかにするか、そしてそれは私たちに何を見ないよう訓練するか。尺度は、問いを探究するための道具として扱うべきであり、探究を終わらせる判決として扱うべきではない。精密さに価値があるのは、それが表していると主張する現実に照らして、その妥当性を説明できるときだけである。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>数値で測ることは、公正さを約束する。印象ではなく数値に基づいて決めれば、場当たり的な判断が入りにくく、えこひいきの影響も受けにくく、擁護もしやすいように見える。スコアや順位や指標があれば、現実そのものが語ってくれるように思える。</p>
+<p>だが、尺度は現実そのものではない。現実の一部を選び取ったものである。測るとは、何を数えるか、どう数えるか、何を枠の外に置くかを決めることだ。その決定が数値の中に隠れると、数値は、実際以上に正しいものとして扱われるようになる。もとの判断に異論の余地があっても、結果だけは精密に見えてしまう。</p>
+<p>だから、測られる仕組みは、ただ観察するはずだった行動そのものを変えてしまうことが多い。学校がテストの点数で判断されれば、授業の内容が、テストで点につながるものばかりに偏りかねない。労働者が速さで判断されれば、丁寧な配慮は見えなくなりかねない。尺度は成果を記録するだけではない。人々に、成果とは何を意味するのかを教えてしまう。</p>
+<p>かといって、測定が無用なわけではない。尺度がなければ、記憶や地位や自信ありげな主張に頼ることになるかもしれない。数値は、個々の逸話では隠れてしまう不平等を浮かび上がらせ、組織に、見て見ぬふりをしたい不平等の傾向について説明を求めることもできる。問題が始まるのは、有用な指標が、それが仕えるはずだった目的そのものの代わりになったときである。</p>
+<p>尺度をうまく使うには、二つの問いを持ち続けなければならない。この数値は何を明らかにしているのか。そして、この数値を使うことで、私たちは何を見落とすようになっているのか。尺度は探究のための道具であって、探究を終わらせる判決ではない。精密さに価値があるのは、その数値が現実を正しく表しているか、常に現実と照らし合わせて確かめられるときだけである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-26">
+<div class="piece-head">
+<p class="no">No. 26</p>
+<h2>Freedom</h2>
+<p class="meta">299語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Freedom is often understood as the absence of interference. A person is free, on this view, when no one prevents them from doing what they want. The definition captures something important, but it leaves a question untouched: what if the wants themselves have been shaped by conditions the person would reject if they understood them?</p>
+<p>Consider someone who learned in childhood to expect little. They do not attempt what others attempt, not because doors are locked, but because the doors no longer appear as possibilities. No external obstacle needs to be present for a life to be narrowed. Habit, fear, and repeated disappointment can narrow the range of actions a person considers possible, even while leaving the appearance of choice intact.</p>
+<p>Yet it would be dangerous to conclude that any desire influenced by society is therefore unfree. All desires are formed somewhere: in families, languages, and histories we did not choose. If freedom required a self untouched by influence, no one would ever be free. The problem is not influence as such, but influence that bypasses a person&#x27;s capacity to reflect, question, and revise.</p>
+<p>Freedom, then, may be less a state of being left alone than a capacity to examine the terms on which one acts. A free person is not someone whose preferences have no origin, but someone who can ask where they came from, whether they are worth keeping, and what alternatives they exclude. Such questioning does not guarantee wisdom, but it restores authorship.</p>
+<p>This changes what making others free means. Removing barriers matters, but so does providing the education, security, and time in which reflection becomes possible. A society can leave people formally unimpeded while depriving them of the means to imagine a different life. Freedom begins where interference ends, but it does not end there.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">interference</span><span class="gloss">干渉</span></li>
+<li><span class="term">untouched</span><span class="gloss">影響を受けていない、手を加えられていない</span></li>
+<li><span class="term">bypass</span><span class="gloss">迂回する、〜を介さずに作用する</span></li>
+<li><span class="term">capacity</span><span class="gloss">能力</span></li>
+<li><span class="term">reflect</span><span class="gloss">省察する、熟考する、自分の考えを振り返る</span></li>
+<li><span class="term">revise</span><span class="gloss">修正する、見直す、改める</span></li>
+<li><span class="term">terms</span><span class="gloss">条件、前提</span></li>
+<li><span class="term">authorship</span><span class="gloss">著者であること、自ら形作ること、主体性</span></li>
+<li><span class="term">formally</span><span class="gloss">形式上</span></li>
+<li><span class="term">unimpeded</span><span class="gloss">妨げられていない</span></li>
+<li><span class="term">deprive</span><span class="gloss">奪う</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>自由はしばしば干渉の不在として理解される。この見方では、人は、誰もその人がしたいことを妨げないときに自由である。この定義は重要なものを捉えているが、ある問いを未解決のまま残している。欲求自体が、その人がそれらの条件を理解すれば拒むであろう条件によって形作られていたらどうなのか。</p>
+<p>子どもの頃に、多くを期待しないようになった人を考えてみよう。その人は他者が試みることを試みない。扉が施錠されているからではなく、扉がもはや可能性のある選択肢として見えなくなっているからである。人生の可能性が狭められるのに、外部の障害が存在する必要はない。習慣、恐れ、繰り返された失望は、選択の余地があるように見える状態を保ちながら、その人が可能だと考える行動の範囲を狭めうる。</p>
+<p>しかし、社会の影響を受けた欲求はどれも、そのことによって自由ではないと結論することは危険だろう。すべての欲求はどこかで形成される。つまり、私たち自身が選んだわけではない家族、言語、歴史の中で形成される。自由であるために、何の影響も受けていない自己が必要だとするなら、誰も決して自由にはならないだろう。問題は影響そのものではなく、人が省察し、問い直し、考えを改める能力を介さずに作用する影響である。</p>
+<p>自由は、したがって、放っておかれる状態というより、自分が行動する際の前提や条件を検討する能力かもしれない。自由な人は、その人の好みが何にも由来していない人ではなく、それらがどこから来たか、それらを保持する価値があるか、それらがどのような選択肢を排除しているかを問える人である。そのような問いは知恵を保証しないが、自分自身の人生や選択を形作る主体性を取り戻す。</p>
+<p>これは、他者を自由にすることが何を意味するかを変える。障壁を取り除くことは重要だが、省察を可能にする教育や安心・安全、そして時間を提供することも同様である。社会は、人々に異なる人生を想像する手段を奪いながら、形式上は何にも妨げられていない状態にしておくことができる。自由は干渉が終わるところで始まるが、そこで終わるのではない。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>自由は干渉がないことだと理解されがちだ。その見方では、したいことを誰にも妨げられなければ自由だ。この定義は大事な点を含んでいるが、問いが残る。欲求そのものが、理解すれば拒否するような条件に形作られていたらどうなるのか。</p>
+<p>子どもの頃に、あまり期待しないことを覚えた人を考えてみよう。他の人が試みることを試みない。扉に鍵がかかっているからではなく、扉が可能性として見えなくなっているからだ。人生が狭まるのに外の障害はいらない。習慣や恐れ、繰り返される失望は、選択の余地があるように見える状態を保ちながら、自分に可能だと思える行動の範囲を狭めていく。</p>
+<p>けれども、社会に影響された欲求はすべて自由でない、と結論するのは危険だ。欲求はみな、選んだわけではない家族や言語や歴史の中で形作られる。何の影響も受けていない自己であることが自由の条件なら、誰も自由にはなれない。問題は影響そのものではなく、自分で省察し、問い直し、考えを改める力をすり抜けて作用する影響である。</p>
+<p>自由とは、放っておかれる状態というより、自分が行動する条件を検討できる力かもしれない。自由な人とは、好みが何にも由来していない人ではなく、その好みがどこから来たか、持ち続ける価値があるか、どんな選択肢を締め出しているかを問える人だ。そう問い続けることで、必ずしも賢明になれるわけではないが、自分の選択を自分で形作る主体性を取り戻せる。</p>
+<p>これは他人を自由にすることの意味も変える。障壁を取り除くことも大事だが、省察できる教育と安全と時間を用意することも大事だ。社会は、形式上は妨げていないのに、別の人生を想像する手段を奪うことができる。自由は干渉が終わるところから始まるが、そこで終わりではない。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-27">
+<div class="piece-head">
+<p class="no">No. 27</p>
+<h2>Care</h2>
+<p class="meta">257語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Care is often imagined as warmth: a feeling of concern for another person&#x27;s good. But care is also work. It requires noticing need, interpreting it correctly, taking responsibility, and sustaining attention when the need does not quickly disappear. Feeling without these acts may comfort the one who feels it more than the person supposedly cared for.</p>
+<p>This distinction matters because societies praise care while often making it invisible. The labor of maintaining bodies, homes, relationships, and institutions is treated as natural, especially when performed by those expected to provide it. What is called love may therefore conceal an unequal distribution of time, exhaustion, and freedom.</p>
+<p>Yet to describe care only as labor misses its moral core. Care is not merely a set of tasks completed efficiently; it involves responsiveness to a particular person whose needs cannot be fully specified in advance. A checklist can ensure that medicine is given, but not that fear is recognized or dignity preserved.</p>
+<p>The tension is real. If care is reduced to feeling, its costs are hidden. If it is reduced to measurable tasks, its responsiveness is lost. Good care requires both recognition of work and resistance to turning persons into problems to be managed.</p>
+<p>A society that values care must therefore ask who gives it, who receives it, who can refuse it, and who is exhausted by being assumed always available. Care becomes just not when it is endlessly praised, but when its burdens and authority are shared. To care well is to attend to need without making the carer disappear.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">concern for another person&#x27;s good</span><span class="gloss">他者の善への配慮、相手のためを思う気持ち</span></li>
+<li><span class="term">invisible</span><span class="gloss">見えない、見えないものにされる</span></li>
+<li><span class="term">conceal</span><span class="gloss">覆い隠す</span></li>
+<li><span class="term">distribution</span><span class="gloss">分配、配分</span></li>
+<li><span class="term">responsiveness</span><span class="gloss">応答性、相手の必要に応じて応えること</span></li>
+<li><span class="term">specified in advance</span><span class="gloss">事前に規定される</span></li>
+<li><span class="term">dignity</span><span class="gloss">尊厳</span></li>
+<li><span class="term">tension</span><span class="gloss">緊張、対立する要求の間の引っ張り合い</span></li>
+<li><span class="term">resistance to</span><span class="gloss">〜への抵抗、〜に抗うこと</span></li>
+<li><span class="term">assumed always available</span><span class="gloss">常に対応可能だと見なされる</span></li>
+<li><span class="term">burdens and authority</span><span class="gloss">負担と権限</span></li>
+<li><span class="term">carer</span><span class="gloss">ケアをする人</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>ケアはしばしば温かさとして想像される。他者にとって何がよいかを気にかける気持ちとして。しかしケアはまた仕事である。それは必要に気づくこと、それを正しく解釈すること、責任を引き受けること、そして必要がすぐには消えないときに注意を持続させることを必要とする。これらの行為を伴わない感情は、ケアされているとされる人よりも、それを感じる人を慰めるかもしれない。</p>
+<p>この区別が重要であるのは、社会がケアを称賛しながら、しばしばそれを見えないものにするからである。身体、家庭、関係、制度を維持する労働は、自然なものとして扱われる。とりわけ、それを担うことを期待されている人々が行うときには。愛と呼ばれるものは、したがって、時間、疲労、自由の不平等な分配を覆い隠すかもしれない。</p>
+<p>しかしケアを労働としてだけ記述することは、その道徳的な核を見逃す。ケアは単に効率的に完了される課題の集合ではない。それは、その必要を事前にすべて決めておくことのできない、特定の人に応じて対応することを含む。チェックリストは薬が与えられることを保証できるが、相手の恐れに気づくことや、尊厳を守ることまでは保証できない。</p>
+<p>緊張は現実である。ケアが感情へ還元されれば、その代償は隠される。ケアが測定可能な課題へ還元されれば、その応答性は失われる。良いケアは、仕事を仕事として認めることと、人を、管理・処理すべき問題として扱うことへの抵抗の両方を必要とする。</p>
+<p>ケアを重んじる社会は、したがって、誰がそれを与え、誰がそれを受け取り、誰がそれを拒否でき、誰が常に対応可能だと見なされることによって疲弊しているかを問わなければならない。ケアは、それが終わりなく称賛されるときではなく、その負担と権限が分かち合われるときに公正になる。よくケアすることは、ケアをする人自身の存在を犠牲にすることなく、必要に注意を向けることである。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>ケアは温かさとして想像されがちだ。相手のためを思う気持ちとして。しかしケアは仕事でもある。必要に気づき、それを正しく読み取り、責任を引き受け、必要がすぐには消えないときにも注意を向け続けなければならない。そうした行為を伴わない気持ちは、ケアされるはずの相手よりも、感じている本人を慰めるだけかもしれない。</p>
+<p>この区別が大事なのは、社会がケアを称賛しながら、しばしばそれを見えないものにするからである。身体や家庭や関係や制度を維持する労働は、自然なこととして扱われる。とりわけ、それを担うことが期待されている人々が行うときには。愛と呼ばれるものが、時間や疲労や自由の不公平な配分を覆い隠してしまうことがある。</p>
+<p>だが、ケアを労働としてだけ語ると、その道徳的な核を見落とす。ケアは、課題を効率よく終えることの集まりではない。必要を事前にすべて決めておくことのできない、特定の相手に応じて応えることである。チェックリストで薬を渡すことは保証できても、相手の恐れに気づくことや、尊厳を守ることは保証できない。</p>
+<p>ここには本当の緊張がある。ケアを気持ちに還元すれば、その代償が見えなくなる。測れる課題に還元すれば、相手に応じて応える力が失われる。良いケアには、労働として認めることと、人を管理すべき問題に変えないことの、両方が必要である。</p>
+<p>ケアを重んじる社会は、問わなければならない。誰がケアを与え、誰が受け取り、誰が断ることができ、誰が常に対応できるものと見なされて疲弊しているのか。ケアが公正になるのは、終わりなく称賛されるときではない。その負担と権限が分かち合われるときである。よくケアするとは、ケアする人を消してしまうことなく、相手の必要に注意を向けることである。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-28">
+<div class="piece-head">
+<p class="no">No. 28</p>
+<h2>Language and Thought</h2>
+<p class="meta">299語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Language is described as a tool for expressing thoughts that already exist. On this view, thinking happens first, in silence, and words merely carry the finished product to others. Yet anyone struggling to say something precisely knows otherwise: the thought itself becomes clearer, or changes, in the attempt to formulate it.</p>
+<p>This suggests that language does not simply report understanding; it participates in producing it. A vague unease becomes a different object once it is named as resentment, fatigue, or fear. Each word selects certain features, suppresses others, and implies a cause and a remedy. To choose a description is therefore not only to represent a situation but to decide, in part, what kind of situation it is.</p>
+<p>The power is double-edged. A good distinction can reveal a problem that was previously invisible, allowing action where there was only confusion. A bad one can imprison thought, forcing new experience into old categories and making alternatives difficult to articulate. Societies, like individuals, may suffer less from a lack of information than from a vocabulary that cannot register what is happening.</p>
+<p>It does not follow that words create reality from nothing. The world resists our descriptions: physical pain does not disappear because we describe it differently, and a bridge collapses whether or not our language anticipated the failure. But resistance is encountered through concepts, and what we are able to notice, compare, and correct depends on the distinctions available to us.</p>
+<p>To think carefully, then, is in part to examine the language in which thinking occurs. The question is not only whether a statement is true, but what its terms make visible and what they conceal. We do not stand outside language to inspect it from nowhere. We revise it from within, using words to question the words we have inherited.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">formulate</span><span class="gloss">言葉にする、定式化する</span></li>
+<li><span class="term">unease</span><span class="gloss">漠然とした不安、落ち着かなさ</span></li>
+<li><span class="term">resentment</span><span class="gloss">恨み、憤り</span></li>
+<li><span class="term">suppress</span><span class="gloss">抑える</span></li>
+<li><span class="term">remedy</span><span class="gloss">対処法、改善策、解決策</span></li>
+<li><span class="term">double-edged</span><span class="gloss">諸刃の</span></li>
+<li><span class="term">distinction</span><span class="gloss">区別</span></li>
+<li><span class="term">articulate</span><span class="gloss">言葉で表現する</span></li>
+<li><span class="term">register</span><span class="gloss">（事実・変化などを）認識する、捉える</span></li>
+<li><span class="term">conceal</span><span class="gloss">隠す</span></li>
+<li><span class="term">inherit</span><span class="gloss">受け継ぐ</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>言語は、すでに存在する思考を表現するための道具として記述される。この見方では、思考はまず沈黙の中で起こり、言葉は完成した産物を他者へ運ぶだけである。しかし何かを正確に言おうと苦闘する人は誰でも、そうではないことを知っている。思考自体が、それを定式化しようとする試みの中で、より明確になるか、変化する。</p>
+<p>これは、言語が単に理解を報告するのではなく、それを生み出すことに参加することを示唆する。漠然とした不安は、それが恨み、疲労、または恐れと名づけられると、異なる対象になる。各々の言葉は特定の特徴を選び、他の特徴を抑え、原因と対処法を示唆する。記述を選ぶことは、したがって、状況を表すだけではなく、部分的に、それがどのような種類の状況であるかを決めることである。</p>
+<p>その力は諸刃である。良い区別は、以前は見えなかった問題を明らかにし、混乱しかなかったところで行動を可能にする。不適切な区別は思考を閉じ込め、新しい経験を古いカテゴリーへ押し込み、別の可能性を言葉で表現することを難しくする。社会は、個人と同様に、情報の不足よりも、起こっていることを感知できない語彙に苦しむかもしれない。</p>
+<p>だからといって、言葉が無から現実を作り出すとは言えない。世界は私たちの記述に抵抗する。身体的痛みは、私たちがそれを異なって記述するから消えるのではないし、橋は、私たちの言語が失敗を予期したかどうかに関わらず崩れる。しかし、私たちは概念を通して世界の抵抗に直面する。私たちが何に気づき、何を比較し、何を修正できるかは、私たちが利用できる区別に依存する。</p>
+<p>注意深く考えることは、したがって、部分的に、思考が行われる言語を検討することである。問題は、言明が真であるかどうかだけではなく、その用語が何を見えるようにし、何を隠すかである。私たちは言語の外に立って、それをどこからでもない場所から調べるのではない。私たちはその内側からそれを修正し、受け継いだ言葉を問うために言葉を使う。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>言語は、すでにある思考を表す道具だと言われる。その見方では、思考はまず沈黙の中で完成し、言葉は完成品を他人へ運ぶだけだ。しかし何かを正確に言おうとして苦労した人は知っている。言葉にしようとする中で、思考そのものがはっきりしたり、変わったりする。</p>
+<p>つまり言語は理解を報告するだけではなく、理解を作ることにも関わっている。漠然とした落ち着かなさも、恨みと名づけるか、疲労と名づけるか、恐れと名づけるかで別のものになる。言葉はそれぞれ特定の面を選び、他の面を抑え、原因や対処法まで示唆している。記述を選ぶことは状況を表すだけでなく、それがどんな状況なのかを一部決めることでもある。</p>
+<p>この力は諸刃だ。良い区別は見えなかった問題を浮かび上がらせ、混乱しかなかったところで行動を可能にする。悪い区別は思考を閉じ込め、新しい経験を古い分類に押し込み、別の可能性を言葉にしにくくする。社会も個人も、情報が足りないことより、起きていることを捉える言葉がないことに苦しむことがある。</p>
+<p>だからといって言葉が無から現実を作るわけではない。世界は記述に抵抗する。体の痛みは言い方を変えても消えず、橋は言語が崩壊を予期したかどうかに関わらず崩れる。しかし、私たちが世界の抵抗に直面するのも、概念を通してであり、何に気づき、比べ、直せるかは、私たちが利用できる区別に左右される。</p>
+<p>注意深く考えるとは、一部では、考えるのに使っている言語自体を検討することだ。問うべきは文が真かどうかだけではない。その言葉が何を見せ、何を隠すかだ。私たちは言語の外に立ってどこでもない場所から眺めるのではない。内側から、受け継いだ言葉を言葉で問い直しながら修正していく。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-29">
+<div class="piece-head">
+<p class="no">No. 29</p>
+<h2>Risk</h2>
+<p class="meta">259語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Risk is often imagined as a property of an action, as if some choices were simply dangerous and others safe. But risk is relational. It depends on what is at stake, who bears the cost of failure, and whether the person exposed to danger had any say in accepting it.</p>
+<p>A climber who chooses a difficult route and a worker sent onto an unsafe roof may face similar physical danger, yet the moral meaning of the risk differs. In one case, danger is part of a chosen good; in the other, it is imposed as a condition of employment. To speak only of probability is to miss the question of consent.</p>
+<p>Modern institutions are skilled at redistributing risk while presenting the redistribution as neutral management. A company may reduce its own exposure by shifting uncertainty onto contractors, customers, or future generations. The total risk may not have diminished; it may only have moved to those least able to refuse it.</p>
+<p>This does not mean that all risk should be eliminated. A life without risk would also be without discovery, commitment, or growth, since each requires acting before outcomes are guaranteed. The problem is not uncertainty itself, but uncertainty whose burdens and benefits are unfairly divided.</p>
+<p>To judge risk well, therefore, we must ask not only how likely harm is, but who chose it, who profits if things go well, and who will pay if they do not. A risk that looks acceptable in aggregate may be indefensible when viewed from the position of the person made to carry it.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">property</span><span class="gloss">属性、性質</span></li>
+<li><span class="term">relational</span><span class="gloss">関係によって成り立つ、複数の要素の関係に左右される</span></li>
+<li><span class="term">at stake</span><span class="gloss">重要な問題となっている、失う可能性がある</span></li>
+<li><span class="term">bear</span><span class="gloss">負う</span></li>
+<li><span class="term">consent</span><span class="gloss">同意</span></li>
+<li><span class="term">redistribute</span><span class="gloss">再配分する</span></li>
+<li><span class="term">exposure</span><span class="gloss">危険にさらされる度合い</span></li>
+<li><span class="term">contractor</span><span class="gloss">請負業者</span></li>
+<li><span class="term">aggregate</span><span class="gloss">全体として見た場合、総体</span></li>
+<li><span class="term">indefensible</span><span class="gloss">正当化できない、正当なものとして説明できない</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>リスクはしばしば行動の属性として想像される。あたかもある選択は単に危険であり、他は安全であるかのように。しかしリスクは関係的である。それは、何が懸かっているか、誰が失敗の費用を負うか、そして危険にさらされた人が、その危険を受け入れるかどうかについて何らかの意見を述べたり、決定に関わったりできたかどうかに依存する。</p>
+<p>難しいルートを選ぶ登山者と、安全でない屋根へ送られる労働者は、似た身体的危険に直面するかもしれないが、リスクの道徳的意味は異なる。一方の場合、危険は、自ら選んだ価値ある目的を追求することに伴うものである。他方の場合、それは雇用の条件として課される。確率についてだけ語ることは、同意の問題を見逃すことである。</p>
+<p>現代の組織は、リスクを別の人々に移し替えながら、その移し替えを中立的な管理として見せることに長けている。会社は、不確実性を請負業者、顧客、または将来の世代へ移すことによって、自らが危険にさらされる度合いを減らすかもしれない。全体のリスクは減少していないかもしれない。それは、それを拒む力が最も弱い人々へ移っただけかもしれない。</p>
+<p>これは、すべてのリスクが除去されるべきだという意味ではない。リスクのない人生には、発見も、何かに身を投じることも、成長もないだろう。各々は、結果が保証される前に行動することを必要とするからである。問題は不確実性自体ではなく、その負担と利益が不公平に配分されているような不確実性である。</p>
+<p>リスクをよく判断するためには、したがって、私たちは害がどれほど起こりやすいかだけでなく、誰がそれを選び、物事がうまくいけば誰が利益を得て、うまくいかなければ誰が支払うかを問わなければならない。全体として見れば受け入れられるように見えるリスクは、それを背負わされた人の立場から見ると擁護できないかもしれない。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>リスクは行為の属性のように想像されがちだ。ある選択は危険で、別の選択は安全だ、というように。しかしリスクは、何が起きるかだけでなく、誰がそれを引き受けるかという関係によって決まる。何が懸かっているか、失敗の代償を誰が負うか、危険にさらされる人に受け入れるかどうかを言う権利があったかで変わる。</p>
+<p>難しいルートを選ぶ登山者と、安全でない屋根に送られる労働者は、身体的には似た危険に直面するかもしれない。だがリスクの道徳的な意味は違う。一方は、自分で選んだ価値ある目的を追求するうえで伴う危険であり、他方は雇用の条件として課されている。確率だけを語ると同意の問題を見逃す。</p>
+<p>現代の組織はリスクの移し替えがうまい。それを中立的な管理のように見せながら行う。企業は不確実性を請負業者や顧客や将来世代に押しつけることで、自らが負うリスクを減らせる。社会全体のリスクは減っていないかもしれず、拒否する力が最も弱い人々へ移っただけかもしれない。</p>
+<p>だからといってリスクをすべてなくすべきではない。リスクを避け続ける人生では、新しい発見も、何かに本気で取り組むことも、成長も得られない。どれも結果が保証される前に動くことを要する。問題は不確実性そのものではなく、負担と利益の分け方が不公平な不確実性である。</p>
+<p>リスクをよく判断するには、害の起こりやすさだけでなく、誰が選んだか、うまくいけば誰が得をし、うまくいかなければ誰が払うかを問わなければならない。社会全体で見れば受け入れられるように見えるリスクも、実際にそのリスクを負わされる人の立場に立てば、到底正当化できないかもしれない。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<article class="piece" id="piece-30">
+<div class="piece-head">
+<p class="no">No. 30</p>
+<h2>Trust</h2>
+<p class="meta">295語</p>
+</div>
+<div class="tabs" role="tablist"><button type="button" data-target="本文" aria-selected="true">本文</button><button type="button" data-target="注釈" aria-selected="false">注釈</button><button type="button" data-target="直訳" aria-selected="false">直訳</button><button type="button" data-target="意訳" aria-selected="false">意訳</button></div>
+
+<div class="panel active" data-panel="本文"><p class="label">本文</p><div class="en"><p>Trust is treated as a feeling, a warmth toward those we believe will not harm us. But trust also has a structure. To trust is to accept vulnerability on the basis of an expectation: we hand over something we value, without retaining complete control over what will be done with it.</p>
+<p>This is why trust cannot be reduced to prediction. We may predict that a machine will function, or that a stranger will follow a routine, without trusting either in a deeper sense. Trust does not require the absence of monitoring, but it cannot depend on monitoring alone. If every action must be checked before it counts, vulnerability has not really been accepted.</p>
+<p>Yet trust is not blind. Reasonable trust is responsive to evidence, to a history of kept promises, and to the incentives that shape behavior. It can be graduated: we may trust a colleague with a task but not with a secret, a friend with grief but not with money. To trust well is not to surrender judgment, but to place it where it can do its work and then refrain from interfering.</p>
+<p>Betrayal is therefore more than disappointment. When a prediction fails, we revise a belief; when trust is betrayed, we revise our understanding of a relationship, and sometimes of ourselves for having entered it. The injury lies not only in the loss, but in the discovery that our vulnerability was treated as an opportunity.</p>
+<p>A society in which trust collapses does not become more rational. It becomes more expensive, as contracts, surveillance, and suspicion replace the quiet efficiencies of assumed good faith. Trust cannot be commanded, but can be cultivated by institutions that keep their word and by people who understand that being trusted is a responsibility, not merely an advantage.</p></div></div>
+<div class="panel" data-panel="注釈"><p class="label">注釈</p><ul class="notes">
+<li><span class="term">vulnerability</span><span class="gloss">脆弱性、傷つきやすさ</span></li>
+<li><span class="term">expectation</span><span class="gloss">予期、見込み</span></li>
+<li><span class="term">retain</span><span class="gloss">保持する</span></li>
+<li><span class="term">prediction</span><span class="gloss">予測</span></li>
+<li><span class="term">monitoring</span><span class="gloss">監視、確認</span></li>
+<li><span class="term">responsive</span><span class="gloss">〜に応じて反応する、〜を踏まえて変化する</span></li>
+<li><span class="term">incentive</span><span class="gloss">誘因</span></li>
+<li><span class="term">graduated</span><span class="gloss">程度に応じた、段階を設けた</span></li>
+<li><span class="term">surrender</span><span class="gloss">明け渡す</span></li>
+<li><span class="term">refrain</span><span class="gloss">控える</span></li>
+<li><span class="term">betrayal</span><span class="gloss">裏切り</span></li>
+<li><span class="term">surveillance</span><span class="gloss">監視</span></li>
+<li><span class="term">good faith</span><span class="gloss">相手が誠実に行動するという前提、信義</span></li>
+<li><span class="term">cultivate</span><span class="gloss">育てる</span></li>
+</ul></div>
+<div class="panel" data-panel="直訳"><p class="label">直訳</p><div class="jp"><p>信頼は感情として扱われる。私たちを害しないだろうと信じる人々への温かさとして。しかし信頼には構造もある。信頼することは、期待に基づいて脆弱性を受け入れることである。私たちは、大切なものを、それがどう扱われるかを完全には制御できないまま、相手に渡す。</p>
+<p>これが、信頼が予測に還元できない理由である。私たちは、機械が機能するだろうとか、見知らぬ人が日常手順に従うだろうと予測するかもしれない。しかし、どちらについても、それだけで深い意味で信頼していることにはならない。信頼するために監視をなくす必要はないが、監視だけで信頼が成り立つわけでもない。すべての行動が、それが有効と認められる前に確認されなければならないなら、脆弱性は本当には受け入れられていない。</p>
+<p>しかし信頼は盲目ではない。合理的な信頼は、証拠に、守られた約束の歴史に、そして行動を形作る誘因に応じて調整される。信頼には程度の違いがありうる。私たちは同僚を仕事では信頼しても秘密では信頼せず、友人を悲しみでは信頼しても金では信頼しないかもしれない。適切に信頼するとは、判断を放棄することではなく、判断を適切な場面で働かせたうえで、あとは余計な干渉を控えることである。</p>
+<p>裏切りは、したがって、失望以上のものである。予測が外れたとき、私たちは自分の考えを修正する。信頼が裏切られるとき、私たちは関係についての理解を、ときには、その関係に入った自分自身についての見方まで変える。傷は損失だけではなく、私たちの脆弱性が機会として扱われたことの発見にある。</p>
+<p>信頼が崩壊する社会は、より合理的にはならない。そのような社会では、契約や監視、疑念が、相手の誠実さを前提とすることで生まれていた無駄のないやり取りに取って代わり、社会を動かすコストが増大する。信頼は命令できないが、その言葉を守る制度と、信頼されることが単なる利点ではなく責任であることを理解する人々によって育てられうる。</p></div></div>
+<div class="panel" data-panel="意訳"><p class="label">意訳</p><div class="jp"><p>信頼は感情だと思われがちだ。害しないだろうと思う相手への温かさとして。しかし信頼には構造がある。信頼するとは、期待をもとに傷つきやすさを引き受けることだ。大切なものを、それがどう扱われるかを完全には制御できないまま渡すことである。</p>
+<p>だから信頼は予測に還元できない。機械が動くだろう、見知らぬ人が手順に従うだろうと予測できても、それを深い意味で信頼しているわけではない。信頼する相手を確認してはならないわけではない。しかし、何もかも確認しなければ成り立たない関係は、もはや信頼とはいえない。すべての行為が認められる前に点検されなければならないなら、傷つきやすさは本当には引き受けられていない。</p>
+<p>とはいえ信頼は盲信ではない。合理的な信頼は証拠に応じ、約束が守られてきた歴史に応じ、行動を左右する誘因にも応じる。段階もある。同僚に仕事は任せても秘密は任せない、友人に悲しみは預けても金は預けない、ということがある。適切に信頼するとは、判断を捨てることではない。相手を見極め、判断を働かせるべきところで働かせたら、あとは余計な口出しを控えることだ。</p>
+<p>だから裏切りは失望以上のものだ。予測が外れれば信念を直す。信頼が裏切られれば、関係の理解を直し、時にはその関係に入った自分自身の理解まで直す。傷は損失そのものだけでなく、自分の弱さが付け入る機会として扱われたと知ることにある。</p>
+<p>信頼が崩れた社会はより合理的になるのではない。高くつくようになる。契約と監視と疑念が、相手が誠実に行動すると信じているからこそ成り立っていた、無駄のないやり取りに取って代わるからだ。信頼は命令できない。しかし言葉を守る制度と、信頼されることは単なる利点ではなく責任だと知る人々によって育てることはできる。</p></div></div>
+<a class="back" href="#toc">↑ 目次へ戻る</a>
+</article>
+
+<footer>抽象を読む ― 難解長文30選<br>作成：宮田優歩（2026年12月16日）</footer>
+</div>
+<script>
+document.querySelectorAll('article.piece').forEach(function(art){
+  var btns=art.querySelectorAll('.tabs button');
+  var panels=art.querySelectorAll('.panel');
+  btns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      btns.forEach(function(b){b.setAttribute('aria-selected','false')});
+      btn.setAttribute('aria-selected','true');
+      panels.forEach(function(p){p.classList.toggle('active',p.dataset.panel===btn.dataset.target)});
+    });
+  });
+});
+</script>
+</body>
+</html>
