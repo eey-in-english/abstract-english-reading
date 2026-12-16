@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>抽象を読む ― 難解長文30選</title>
+<script>document.documentElement.classList.add('js');</script>
 <style>
 :root{--ink:#1a1a1a;--muted:#5a5a5a;--rule:#d8d8d8;--accent:#8a3324;--bg:#fdfdfc;--panel:#f6f5f2}
 *{box-sizing:border-box}
@@ -11,8 +12,17 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);
  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;
  font-size:17px;line-height:1.9;-webkit-text-size-adjust:100%}
-.wrap{max-width:820px;margin:0 auto;padding:0 22px 90px}
-.cover{padding:84px 0 30px;border-bottom:3px solid var(--ink)}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px 60px}
+.js .page{display:none}
+.js .page.active{display:block}
+.pagenav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:34px 0 0}
+.pagenav a,.pagenav .disabled{font-size:15px;color:var(--ink);text-decoration:none;
+ border:1px solid var(--ink);border-radius:999px;padding:7px 20px;line-height:1.6;white-space:nowrap}
+.pagenav a:hover{color:var(--accent);border-color:var(--accent)}
+.pagenav .disabled{color:var(--muted);border-color:var(--rule)}
+.pagenav.top{margin:26px 0 0;justify-content:flex-start}
+.pagenav.top a{font-size:14px;padding:4px 16px}
+.cover{padding:64px 0 30px;border-bottom:3px solid var(--ink)}
 .kicker{letter-spacing:.35em;font-size:12px;color:var(--accent);font-weight:700;margin:0 0 18px}
 h1{font-size:clamp(34px,7vw,54px);line-height:1.3;margin:0 0 14px;font-weight:800}
 .subtitle{font-size:clamp(15px,2.6vw,18px);color:var(--muted);margin:0;line-height:1.8}
@@ -21,14 +31,17 @@ h2.sec{font-size:24px;margin:0 0 16px;padding-bottom:8px;border-bottom:1px solid
 section.intro p{margin:0 0 1em}
 ol.how{margin:0 0 1em;padding-left:1.6em}
 ol.how li{margin-bottom:.35em}
-.toc{list-style:none;margin:0;padding:0;columns:2;column-gap:44px}
-.toc li{break-inside:avoid;border-bottom:1px solid var(--rule)}
-.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 2px;color:var(--ink);text-decoration:none}
+.toc{list-style:none;margin:0;padding:0;display:grid;
+ grid-template-columns:1fr 1fr;grid-template-rows:repeat(15,auto);
+ grid-auto-flow:column;column-gap:28px}
+.toc li{border-bottom:1px solid var(--rule)}
+.toc a{display:flex;gap:7px;align-items:baseline;padding:6px 2px;color:var(--ink);
+ text-decoration:none;font-size:14px;line-height:1.4}
 .toc a:hover{color:var(--accent)}
-.toc .no{font-weight:800;color:var(--accent);min-width:2em;text-align:right}
+.toc .no{font-weight:800;color:var(--accent);min-width:1.7em;text-align:right}
 .toc .t{flex:1}
-.toc .w{color:var(--muted);font-size:13px;white-space:nowrap}
-article.piece{padding:64px 0 10px;border-top:1px solid var(--rule);margin-top:56px}
+.toc .w{color:var(--muted);font-size:11px;white-space:nowrap}
+article.piece{padding:8px 0 10px}
 .piece-head .no{font-size:13px;letter-spacing:.25em;color:var(--accent);font-weight:700;margin:0}
 .piece-head h2{font-size:clamp(26px,5vw,36px);margin:4px 0 2px;line-height:1.35}
 .piece-head .meta{color:var(--muted);font-size:14px;margin:0 0 22px}
@@ -55,24 +68,30 @@ ul.notes .term{font-family:Georgia,serif;font-weight:700;min-width:11em}
 footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:var(--muted);font-size:13px}
 @media (max-width:640px){
  body{font-size:16px}
- .wrap{padding:0 16px 70px}
- .cover{padding:52px 0 24px}
- .toc{columns:1}
+ .wrap{padding:0 16px 50px}
+ .cover{padding:44px 0 24px}
+ .toc{column-gap:16px}
+ .toc a{font-size:12.5px;padding:5px 1px;gap:5px}
+ .toc .no{min-width:1.5em}
+ .toc .w{font-size:10px}
+ .pagenav a,.pagenav .disabled{padding:6px 14px;font-size:14px}
  ul.notes li{flex-direction:column;gap:0}
  ul.notes .term{min-width:0}
  .en p{font-size:18px}
 }
 @media print{
- .tabs,.back,#gloss-pop{display:none!important}
+ .tabs,.back,#gloss-pop,.pagenav{display:none!important}
  .gloss-word{border-bottom:none;color:inherit}
+ .js .page{display:block!important}
  .panel{display:block!important;margin-bottom:28px}
- article.piece{break-before:page;border-top:none;margin-top:0;padding-top:10px}
+ article.piece{break-before:page;padding-top:10px}
  body{font-size:12pt}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
+<div class="page" id="cover">
 <header class="cover">
 <p class="kicker">ABSTRACT READING</p>
 <h1>抽象を読む<br>― 難解長文30選</h1>
@@ -100,7 +119,12 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>各本200語台、1本15分が目安です。テーマは自然・身体・社会・芸術・歴史など幅広く散らしてあるので、興味のあるものから読んで構いません。</p>
 </section>
 
-<section class="intro" id="toc">
+<nav class="pagenav"><span></span><a href="#toc">目次へ →</a></nav>
+<footer>抽象を読む ― 難解長文30選<br>作成：宮田優歩（2026年12月16日）</footer>
+</div>
+
+<div class="page" id="toc">
+<section class="intro">
 <h2 class="sec">目次</h2>
 <ol class="toc">
 <li><a href="#piece-1"><span class="no">1</span><span class="t">Risk</span><span class="w">275語</span></a></li>
@@ -135,11 +159,14 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <li><a href="#piece-30"><span class="no">30</span><span class="t">Memory as Reconstruction</span><span class="w">289語</span></a></li>
 </ol>
 </section>
+<nav class="pagenav"><a href="#cover">← 表紙へ</a><a href="#piece-1">No. 1 から読む →</a></nav>
+</div>
 
 
-<article class="piece" id="piece-1">
+<article class="piece page" id="piece-1">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 1</p>
+<p class="no">No. 1 / 30</p>
 <h2>Risk</h2>
 <p class="meta">275語</p>
 </div>
@@ -175,12 +202,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>現代の組織はリスクの移し替えがうまい。それを中立的な管理のように見せながら行う。企業は不確実性を請負業者や顧客や将来世代に押しつけることで、自らが負うリスクを減らせる。全体の危険は減っていないかもしれず、拒否する力が最も弱い人々へ移っただけかもしれない。</p>
 <p>だからといってリスクをすべてなくすべきではない。リスクのない人生では、新しい発見も、何かに本気で取り組むことも、成長も得られない。どれも結果が保証される前に動くことを要する。問題は不確実性そのものではなく、負担と利益の分け方が不公平な不確実性である。</p>
 <p>リスクをよく判断するには、害の起こりやすさを見積もるだけでは足りない。誰が選び、誰が得をし、誰が損を負うのかを明らかにし、それに応じて責任を割り当てなければならない。全体で見れば受け入れられるように見えるリスクも、実際にそのリスクを負わされる人の立場に立てば、到底正当化できないかもしれない。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><span class="disabled">← 前へ</span><a href="#toc">目次へ戻る</a><a href="#piece-2">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-2">
+<article class="piece page" id="piece-2">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 2</p>
+<p class="no">No. 2 / 30</p>
 <h2>Time</h2>
 <p class="meta">298語</p>
 </div>
@@ -214,12 +242,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>何を数えるかで、何を守るかが決まってくる。私たちは時間を金のように割り振り、効率を上げれば手元に増えると考える。ところが、時間をたっぷりあると感じさせるもの――急がない会話や、それ自体のために取り組む仕事――は、その物差しでは無駄に見える。その物差しは狭すぎて、節約できるものしか数えていない。</p>
 <p>人と人の間では、この問いはもっと鋭くなる。誰の時間が数えられるのか。誰かを待たせることは、その人の時間は軽いと示すことになりうる。組織の価値観は、何にお金を出すかだけでなく、誰の時間を犠牲にしてもよいとみなすかにも表れる。誰が待たされ、誰が中断され、誰が休めるかは、誰が敬われているかの配分である。</p>
 <p>時間をよく使うとは、誰の時間を数えるかを決めることであり、それは自分の時間から始まる。何を守り、何は流れ去らせてよく、何は、手遅れになる前にやらねばならないかを決めることだ。金のように時間は貯められない。自分で決めたのではない限界の中で、自分の時間を最終的に何のために使ったと言えるのかを選ぶことしかできない。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-1">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-3">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-3">
+<article class="piece page" id="piece-3">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 3</p>
+<p class="no">No. 3 / 30</p>
 <h2>Law, Justice, and Punishment</h2>
 <p class="meta">299語</p>
 </div>
@@ -264,12 +293,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>だからといって、責任が消えてなくなるほど処分を軽くすべきだというわけではない。被害者には、受けた被害をきちんと認めてもらう権利があり、共同体には、重大な不正が放置されないという保証が必要だ。何もかも生育環境や社会的背景のせいにしてしまえば、加害者は自分で判断して行動できない存在として扱われかねない。それもまた、一種の見下しである。</p>
 <p>正義に必要なのは、スローガンでは引けない線を引くことだ。今そこにある危険と、責められるべき度合い。傷を修復することと、仕返しをすること。誰かを拘束する必要と、その人に戻る道を残す必要。その線引きの一つの物差しが比例性である。課す重さは、その場の怒りの大きさではなく、実際に生じた害と、示された危険の大きさに見合っていなければならない。ただし、この物差しだけで全部は決まらない。社会がどれだけの安全を求めてよいのか、被害者にどれだけの承認を返すべきなのかは、比例性だけでは答えが出ない。慈悲とは、この意味で、正義が自分自身にかける歯止めである。理由で説明できる範囲を超えては罰しない、という歯止めだ。</p>
 <p>法が正当かどうかは、何を不正と呼ぶかだけでなく、どう罰するかにも表れる。課される重さの一つひとつを、それを背負う本人に説明できるか。戻る道を残すことが正当化されるときに、ちゃんと残しているか。法の正当性は、そういう罰し方の中にこそ見えてくる。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-2">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-4">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-4">
+<article class="piece page" id="piece-4">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 4</p>
+<p class="no">No. 4 / 30</p>
 <h2>History: Traces and Testimony</h2>
 <p class="meta">287語</p>
 </div>
@@ -306,12 +336,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>だからといって、すべての解釈が等しくなるわけではない。証拠は創作を制約する。文書は偽造されうるが、どんな読み方でももっともらしくなるわけではなく、証言は一面的であったり偏っていたりしても、一面的であることや偏りがあることは虚偽であることとは違う。歴史の知識が最も強くなるのは、異なる理由で作られた異なる種類の痕跡が、どれも証明しようとはしていなかった方向を指し示すときである。</p>
 <p>歴史を教訓の倉庫として使いたくなる誘惑がある。私たちは現在の選択を正当化する類似例を探し、その類似を知恵と呼ぶ。しかし類推は、明らかにするのと同じくらい隠すこともある。似た出来事が異なる構造から生じることもあれば、異なる出来事が似ていない表面の下で同じ仕組みを共有することもあるからだ。</p>
 <p>注意深く扱えば、歴史は過去を所有物として渡してはくれない。私たちの記述を訂正できない人々を相手にする以上、言えることには限界がある。その限界に縛られた知識を与えてくれる。歴史の価値は、現在のあり方が決して必然ではなかったと気づかせることにある。選択と偶然と権力によって作られたものは、別の形でありえた。だから、まだ変えられるかもしれない。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-3">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-5">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-5">
+<article class="piece page" id="piece-5">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 5</p>
+<p class="no">No. 5 / 30</p>
 <h2>Care</h2>
 <p class="meta">296語</p>
 </div>
@@ -347,12 +378,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>だが、ケアを労働としてだけ語ると、その道徳的な核を見落とす。ケアは、課題を効率よく終えることの集まりではない。必要を事前にすべて決めておくことのできない、特定の相手に応じて応えることである。チェックリストで薬を渡すことは保証できても、相手の恐怖が受け止められることや、尊厳が守られることまでは保証できない。</p>
 <p>ここには本当の緊張がある。ケアを気持ちに還元すれば、その代償が見えなくなる。測れる課題に還元すれば、相手に応じて応える力が失われる。良いケアには、労働として認めることと、人を管理すべき問題に変えないことの、両方が必要である。</p>
 <p>ケアを重んじる社会は、問わなければならない。誰がケアを与え、誰が受け取り、誰が断ることができ、誰が、いつでも対応できる存在と見なされて疲弊しているのか。ケアが公正になるのは、終わりなく称賛されるときではない。その負担と権限が分かち合われるときである。よくケアするとは、ケアする人を消してしまうことなく、相手の必要に注意を向けることである。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-4">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-6">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-6">
+<article class="piece page" id="piece-6">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 6</p>
+<p class="no">No. 6 / 30</p>
 <h2>Attention</h2>
 <p class="meta">295語</p>
 </div>
@@ -390,12 +422,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>こうした目の向き方は、一つひとつ自分で選んだものではないことが多い。注意の向き方は、周りの組み立て方で決まってくる。家庭では何が褒められるか、職場では何が数字で測られるか、画面では何が報酬を受けるか。正しい答えだけを褒められて育った子どもは、間違いを恐れて避けるようになる。怒りに報酬を与えるプラットフォームは、怒りのきっかけを探す目を育てる。どちらも、教わった場所を離れた後まで残り、会話や政治、ひとりで考える時間の中にまで入り込んでくる。</p>
 <p>しかし注意は、意志の力だけでコントロールできるものではない。何に心を奪われるかを、その瞬間ごとに選べるわけではなく、絶えず自己監視する人生は別の囚われ方になる。課題は、より望ましい注意の向け方が自然に生まれやすい環境と関係と実践を整えることだ。</p>
 <p>よく注意を向けるとは、個人的な訓練であると同時に社会的な責任でもある。注意が通貨なら、それを繰り返しどこに使うかは、社会が何を価値あるものと見なすかの表明になる。社会が気づきやすくしたものは気にかけやすく、見えなくしたものは無視しやすい。心の自由はより多くの情報を持つことからではなく、心が繰り返し向かう先への主導権を少し取り戻すことから始まる。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-5">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-7">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-7">
+<article class="piece page" id="piece-7">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 7</p>
+<p class="no">No. 7 / 30</p>
 <h2>Markets and Prices</h2>
 <p class="meta">282語</p>
 </div>
@@ -431,12 +464,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>豊かな地区で水が安く、貧しい地区で高いとき、市場は水が豊かな人にはさほど重要でないと発見したわけではない。インフラや交渉上の立場や、その条件を受け入れない場合に生じる不利益の違いを記録したのだ。その数字を道徳的な判決として扱うのは、調整と正義を混同することである。</p>
 <p>だからといって価格を無視すべきだということにはならない。価格を市場で需要量と供給量が釣り合う水準より低く設定すれば、不足が見えなくなり、行列やえこひいきや闇市場が生まれるかもしれない。問いは、どの財を主に価格で配分すべきか、どれに公的な保証が必要か、取引の外にいる人々に費用が及ぶために価格の示す情報に修正が必要なのは、どのような場合かだ。</p>
 <p>価格は情報を伝えるが、その情報は無垢ではない。制約の中で人々がどう選んでいるかについて何かを教えてくれる。それをよく読むとは、何を測り、何を省き、誰がその価格を受け入れるしかなかったのか、あるいは市場に入る手段すらなかったかを問うことだ。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-6">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-8">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-8">
+<article class="piece page" id="piece-8">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 8</p>
+<p class="no">No. 8 / 30</p>
 <h2>Shame</h2>
 <p class="meta">297語</p>
 </div>
@@ -477,12 +511,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>見られている感覚に、実際の観客はいらない。一人でいても、誰に向けるでもない言い訳を練習してしまうことがある。家族や学校や共同体から取り込んだ基準に、捕まっているのだ。見る者は内側に入り込んでいるので、その視線は裁かれる本人について回る。安心させる言葉が届かないことが多いのは、そのためだ。恐れている目撃者は今ここにおらず、想像しているような姿では、もともと存在しなかったのかもしれない。</p>
 <p>この圧力は社会の中で実際に働いている。面目を失うかもしれないと思えば、残酷なことは抑えられるし、誰も見ていない場面でも約束は守られる。ところが同じ圧力が、隠す方向にも人を追いやる。失敗を隠し、助けを求めず、嘘をつき、気づいた相手に噛みつく。直すにはしばしば打ち明けることが必要だが、恥にとって打ち明けることは、自分の欠陥を証明する行為に感じられる。だから謝罪は後回しになり、その間に損害は広がっていく。</p>
 <p>だからといって責任が軽くなるわけではない。人を傷つけた行為は、はっきり名指しされなければならない。ただ、その名指しが行為で止まっていれば、人はその言葉を受け止めやすい。「あれは間違っていた。私がしたことだ」と言える人には、償いをしながら立っていられる場所が残っている。人を消さずに行為を裁くことは、責任を、引き受けることのできる人の手元に残すことだ。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-7">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-9">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-9">
+<article class="piece page" id="piece-9">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 9</p>
+<p class="no">No. 9 / 30</p>
 <h2>Imitation and Originality</h2>
 <p class="meta">290語</p>
 </div>
@@ -517,12 +552,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>訓練としての模倣もある。難しい形式をなぞることは、その中にある決断を見つけることだ。なぜここで間を取るのか、なぜこの色か、なぜ抑えるのか。写すことは、他者の思考とともに考える手がかりになり、その思考に身を委ねることにはならない。原作通りにできないことも学びになる。自分でも知らなかった癖が表れるからだ。</p>
 <p>この見方では、独創性とは受け継いだものなしに生み出すことではない。受け継いだ素材に新たな圧力を加え、別の形へと変えていくことだ。脇役の目から語り直された、よく知られた物語。現代の悲しみを背負わされた古い形式。新しさは、影響が消えたときではなく、関係が変わったときに現れる。</p>
 <p>だから作品に問うべきは、完全に新しいかどうかではない。受け取ったものをどうしたかだ。芸術が前に進むのは、模倣が解釈に変わり、その解釈が、過去の人々には予測できなかった形式に挑むときである。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-8">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-10">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-10">
+<article class="piece page" id="piece-10">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 10</p>
+<p class="no">No. 10 / 30</p>
 <h2>Pain</h2>
 <p class="meta">266語</p>
 </div>
@@ -557,12 +593,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>医学は二重の課題に直面する。痛みを証拠として扱いながら、完全な説明として扱ってはならない。画像が正常だからと患者の訴えを退けるのは、見えることと現実を混同することだ。患者の解釈をすべて受け入れるのも誤りである。恐れや期待や過去の経験が、感じ方を形作るからだ。</p>
 <p>社会の応答も、生物学的な仕組みと同じくらい重要だ。痛みを疑われる人は、世話を受けるために、自分の苦しみを信じてもらえるように示さなければならない。他方、話す前から信じられる人もいる。信じてもらえるかどうかが治療の一部になり、その不均等は症状を、認めてもらうための闘いに変えうる。</p>
 <p>痛みにうまく耳を傾けるとは、盲目的に従うことでも、効率よく黙らせることでもない。身体が何を守っているのか、何を学びすぎたのか、その人がどんな生活に戻ろうとしているのかを問うことだ。治癒は、信号が判決ではなく情報として聞かれるときに始まる。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-9">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-11">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-11">
+<article class="piece page" id="piece-11">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 11</p>
+<p class="no">No. 11 / 30</p>
 <h2>Climate Change: Future Generations and Fairness</h2>
 <p class="meta">299語</p>
 </div>
@@ -598,12 +635,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>だからこそ、気候変動をめぐる政治は、事実を語る言葉を使った公平性の議論になりがちだ。何が可能かを問うことは、誰が変わるべきか、誰が払うべきか、誰の暮らし方が正常とみなされるかを問うことでもある。技術的な解決策は重要だが、それが入っていく世界はすでに富と権力によって分かれている。</p>
 <p>適応策は、排出削減などによる緩和策に代わる中立的な選択肢ではない。社会は堤防を築き、作物を移し、建物を冷やすことができる。だが適応には限界があり、その限界に最初にぶつかるのは資源の最も少ない人々だ。排出を削減せずに適応策だけに頼ることは、根本的なリスクを増大させ続けながら、影響に対処することにほかならない。</p>
 <p>だから未来への責任は、実際にはない距離をあるものとして扱うことを拒むことから始まる。私たちの選択を受け継ぐ人々は抽象的な存在ではない。多くはすでにここにいるし、他の人々は私たちが今決めている構造の中で生きることになる。行動するとは彼らのために現在を犠牲にすることではなく、現在がすでに彼らと共有されていると認めることだ。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-10">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-12">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-12">
+<article class="piece page" id="piece-12">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 12</p>
+<p class="no">No. 12 / 30</p>
 <h2>Forgiveness</h2>
 <p class="meta">255語</p>
 </div>
@@ -638,12 +676,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>その混同は、静かになることで得をする人々に都合がよい。組織は責任追及より和解を好むことが多い。和解は調和として演出できるが、責任追及には、誰が何をし、何を変えなければならないかを名指しする必要があるからだ。真実が明らかになる前に被害者が「前に進め」と促されるとき、赦しは傷を癒すものではなく、事件を終わらせるための手段になる。</p>
 <p>とはいえ、恨みにも代償はある。傷を繰り返し思い起こすことで傷を保ち続け、記憶を、決して閉廷しない法廷に変えてしまうことがある。恨みを手放すことは、加害者への贈り物ではなく、自分を取り戻す行為でありうる。ただし、いつ、どのような条件で手放すかは、傷つけられた本人が決めることである。</p>
 <p>赦しが意味を持つためには、自由でなければならない。成熟の証明として無理に引き出したり、正義を求める声を黙らせるために使ったりはできない。その価値はまさに、当然のものとして要求できないことにある。来るときには、過去が受け入れられるものだったと装うことなく、過去を過去にするという決定。それが赦しである。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-11">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-13">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-13">
+<article class="piece page" id="piece-13">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 13</p>
+<p class="no">No. 13 / 30</p>
 <h2>Work: Automation and Skill</h2>
 <p class="meta">263語</p>
 </div>
@@ -678,12 +717,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>だからといって、練習のためにあらゆる仕事を残すべきだということではない。危険な仕事、人の尊厳を損なう仕事、無駄な仕事もある。自動化を拒むことが守るのは人々ではなく非効率かもしれない。問題は設計である。判断と説明責任と学習が残るように、過程のどの部分を人間のものとして残すべきか。</p>
 <p>組織は自動化を、削減できた労働量で測りがちだ。その尺度は、技能が失われる代償も、暗黙知の喪失も、仕組みが壊れたときに仕事のやり方を誰も覚えていないという脆弱性も数に入れない。平常時の効率化は、代償として非常時の無力さを招くこともある。</p>
 <p>目指すべきは人間を忙しくしておくことではなく、有能にしておくことだ。良い分業では、機械が反復を担い、人間は仕事に十分関わり続け、疑問を持ち、問題を修正し、改善できる。技術が最もよく私たちに仕えるのは、責任を負う人間に、それを果たす能力が伴わなくなる事態を作らないときである。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-12">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-14">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-14">
+<article class="piece page" id="piece-14">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 14</p>
+<p class="no">No. 14 / 30</p>
 <h2>Silence</h2>
 <p class="meta">294語</p>
 </div>
@@ -719,12 +759,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>力の差がある場では、なおさらそうである。力を持つ側の沈黙は、たいてい空ではない。どの問いが答えを受け、どの被害が、問題として取り上げられないままになるかを決めてしまう力を持つ。力の弱い側の沈黙は、同意の証拠ではなく、生き延びるための戦略かもしれない。両方を同じ中立とみなすのは、形と働きを取り違えることである。</p>
 <p>だが、話すことが常に解決になるわけではない。無理に告白させること、無理に謝らせること、自分を説明せよと迫ることは、支配の形になりうる。人は、真実から逃げるためではなく、自分の経験の一部が、世間にさらされ、消費されるための言葉に無理やり押し込められるのを防ぐために、沈黙を必要とするかもしれない。</p>
 <p>だから倫理的な問いは、話すべきか黙るべきかではない。話す負担を誰が負うのか、沈黙によって誰が守られるのか、その沈黙は自分で選んだものなのか、それとも誰かに強いられたものなのか、である。沈黙は避難所にも、武器にも、傷にもなる。提案が終わった部屋では、ペンがまだ回っている。その静けさを見ても、三つのうちどれなのかは、まだ分からない。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-13">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-15">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-15">
+<article class="piece page" id="piece-15">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 15</p>
+<p class="no">No. 15 / 30</p>
 <h2>Measurement</h2>
 <p class="meta">295語</p>
 </div>
@@ -762,12 +803,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>だから測定は、ただ観察するはずだった行動そのものを変えてしまうことが多い。学校がテストの点数で判断されれば、授業の内容が、テストで点につながるものばかりに偏りかねない。労働者が速さで判断されれば、丁寧な配慮は見えなくなりかねない。尺度は成果を記録するだけではない。人々に、成果とは何を意味するのかを教えてしまう。</p>
 <p>かといって、測定が無用なわけではない。尺度がなければ、記憶や地位や自信ありげな主張に頼ることになるかもしれない。数値は、個々の逸話では隠れてしまう不平等を浮かび上がらせ、組織に、見て見ぬふりをしたい不平等の傾向について説明を求めることもできる。問題が始まるのは、指標が、それが仕えるはずだった目的そのものに取って代わったときである。</p>
 <p>尺度をうまく使うには、数値を信じる前に問わなければならない。この数値は、実際には何を測っているのか。そして、この数値を使うことで、私たちは何を見落とすようになっているのか。尺度は探究のための道具であって、探究を終わらせる判決ではない。精密さに価値があるのは、その数値が現実を正しく表しているか、常に現実と照らし合わせて確かめられるときだけである。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-14">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-16">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-16">
+<article class="piece page" id="piece-16">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 16</p>
+<p class="no">No. 16 / 30</p>
 <h2>Grief</h2>
 <p class="meta">295語</p>
 </div>
@@ -802,12 +844,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>喪失は、人や可能性がいなくなることだけではないからだ。当然のように思い描いていた未来が崩れることである。私たちが悲しむのは、あったものだけではない。今や決して起こらないもの、交わされなかった会話、なされなかった謝罪、期待の中でだけ存在した、共に老いていく日々である。世界は続いていくが、世界を組み立てていた中心の一つが消えている。</p>
 <p>周りの人はしばしば、悲しむ人に区切りをつけるよう促す。優しさからでもあり、居心地の悪さからでもある。区切りをつけることは、痛みを理解できる形にし、やがて消え去らせるよう求めることになりかねない。感謝を早く求めすぎれば、記憶は、傷であることを許される前に教訓に変えられてしまう。しかし、ある喪失は解くべき問題ではない。抱えて生きるべき現実であり、抱えることは抱える人を変えていく。</p>
 <p>よく悲しむとは、予定どおりに悲しみ終えることではない。愛と怒りと罪悪感と安堵が、どれか一つが真実のすべてだと主張することなく、共にありうることを学ぶことである。死者も、失われた未来も、戻ってはこない。だが、それらとの関係は変わり続ける。悲嘆とは、不在の中で続いていく、その関係の名である。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-15">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-17">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-17">
+<article class="piece page" id="piece-17">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 17</p>
+<p class="no">No. 17 / 30</p>
 <h2>Forest</h2>
 <p class="meta">283語</p>
 </div>
@@ -842,12 +885,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>進化を語る言葉は、この二重性を隠しがちだ。ある形質を適応と呼ぶのは、特定の条件のもとで自然選択によって形作られたという意味であり、意図されたとか、最適だとか、道徳的な教訓だという意味ではない。行動が広がるのは、繁殖を助けるからかもしれないし、別の形質と結びついているからかもしれないし、その環境では、まだ不利になるような自然選択が働いていないからかもしれない。生き残ったことは証拠だが、何の証拠なのかは、想定ではなく議論によって示されなければならない。</p>
 <p>人はそうした自然の記述を、自分たちの行動への許可証に変えたがる。自然が弱肉強食なら残酷さは正直さの顔をし、自然が調和しているなら協力は生物学の権威を主張できる。どちらも、もともとの確信に都合のよい部分だけを自然から選び、その選択を発見と呼んでいる。</p>
 <p>森が何かを教えるとすれば、より難しい教訓だ。個体は大事であり、個体として存在できるのは関係のおかげでもある、ということである。生きている仕組みを理解するには、誰が勝つかだけでなく、何が循環し、何が朽ちていくのか、何が全体を勝者だけの砂漠にしないよう静かに支えているかを問わなければならない。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-16">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-18">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-18">
+<article class="piece page" id="piece-18">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 18</p>
+<p class="no">No. 18 / 30</p>
 <h2>Language and Thought</h2>
 <p class="meta">281語</p>
 </div>
@@ -882,12 +926,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>この力は諸刃だ。良い区別は見えなかった問題を浮かび上がらせ、混乱しかなかったところで行動を可能にする。悪い区別は思考を閉じ込め、新しい経験を古い分類に押し込み、別の可能性を言葉にしにくくする。社会も個人も、情報が足りないことより、起きていることを捉える言葉がないことに苦しむことがある。</p>
 <p>だからといって言葉が無から現実を作るわけではない。世界は記述に抵抗する。体の痛みは言い方を変えても消えず、橋は言語が崩壊を予期したかどうかに関わらず崩れる。しかし、私たちが世界の抵抗に直面するのも概念を通してであり、何に気づき、比べ、直せるかは、私たちが利用できる区別に左右される。</p>
 <p>注意深く考えるとは、一部では、考えるのに使っている言語自体を検討することだ。問うべきは文が真かどうかだけではない。その言葉が何を見せ、何を隠すかだ。私たちは言語の外に立ってどこでもない場所から眺めるのではない。内側から、受け継いだ言葉を言葉で問い直しながら修正していく。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-17">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-19">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-19">
+<article class="piece page" id="piece-19">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 19</p>
+<p class="no">No. 19 / 30</p>
 <h2>Expertise and Blindness</h2>
 <p class="meta">299語</p>
 </div>
@@ -921,12 +966,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>初心者は逆の危険にさらされる。パターンがなければすべてが同じくらい重要に見え、判断は不安か当て推量になる。無知が開かれた目を与えるわけではない。盲目の種類が替わるだけだ。だから問題は専門性に頼るかどうかではなく、それが確信に固まるのをどう防ぐかである。</p>
 <p>一つの方法は、専門家の判断を現在への断定ではなく、現在についての仮説として扱うことだ。その価値は予測と、その予測に反する証拠となる条件にある。馴染みのあるパターンがいつ通用しなくなるかを言える専門家は判断を直しやすい。言えない専門家は、目の前の事例を検討するより、既にある見方を守っているのかもしれない。</p>
 <p>真の専門性は疑いがないことではない。知識によって方向づけられた疑いだ。どの問いが重要か、どの異常に注意すべきか、自信が証拠による裏づけを超えてしまうのはいつかを知っていること。専門家とは経験から学ぶのをやめた人ではなく、学びがいかに簡単に止まるかを経験から知った人である。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-18">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-20">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-20">
+<article class="piece page" id="piece-20">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 20</p>
+<p class="no">No. 20 / 30</p>
 <h2>Education</h2>
 <p class="meta">290語</p>
 </div>
@@ -963,12 +1009,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>実用的な目的をすべて退けるのも、それより良いわけではない。知識は、それ自体が目的になり、照らし出すはずの問いや選択から切り離されると、価値を失いかねない。必要なのは、有用か無用かという区別ではない。与えられた目的に仕える学びと、人が思い描ける目的の幅そのものを広げる学びとの区別だ。</p>
 <p>目的を広げるとは、何が可能なこととして見えるのか、その範囲を変えることだ。歴史や科学や文学に出会う生徒は情報を得ているだけではない。自分の人生を見つめる視点も得ている。賢く選ぶ保証はないが、選択が、最も身近な期待にただ従うだけのものではなくなる。</p>
 <p>冒頭の問いが戻ってくる。しかし今や、雇用者も政府も親も、それに一人では答えられない。教育は、後で何ができるかだけでなく、何を問い、何を拒み、何を始められるかでも判断すべきだ。有用性だけのために教育する社会は労働者を得るかもしれない。そもそも有用性とは何を意味すべきなのか。そして、それを決めるのは誰か。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-19">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-21">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-21">
+<article class="piece page" id="piece-21">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 21</p>
+<p class="no">No. 21 / 30</p>
 <h2>Play: Rules and Freedom</h2>
 <p class="meta">279語</p>
 </div>
@@ -1003,12 +1050,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>だから遊びはくつろぎに還元できない。危険も、失敗も、交渉も、時には屈辱も含む。子供は勝ち方だけでなく、規則に異議を唱えること、口論を解決すること、負けた後も続けることを学ぶ。遊びが真剣なのは、帰結が枠の中に収まっていても、そこで起きたことが「なかったこと」にはならないからだ。</p>
 <p>大人は規則とのこの関係を失いがちだ。規則を、回避すべき負担か、判断しなくて済ませてくれる命令かのどちらかとして扱う。遊びが示すのは第三の態度である。規則は選ぶことも、試すことも、改めることもでき、それでも続く間は拘束力を持つ。自由とは形式がないことではなく、形式に還元されずにその中に住む力である。</p>
 <p>だから遊びを守るとは、単に余暇の時間を確保することではない。結果が完全には管理されず、無用であることが許され、一つひとつの行為が自分の価値を測る尺度になることなく、自ら考え行動する力を試せる場所を残すことだ。遊べない社会は効率的ではありえても、始める方法を忘れてしまっているだろう。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-20">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-22">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-22">
+<article class="piece page" id="piece-22">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 22</p>
+<p class="no">No. 22 / 30</p>
 <h2>Trust</h2>
 <p class="meta">291語</p>
 </div>
@@ -1045,12 +1093,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>とはいえ、無防備になることは判断を捨てることではない。合理的な信頼は証拠に応じ、約束が守られてきたかどうかにも応じ、相手の行動を左右する条件にも応じる。段階もある。同僚に仕事は任せても秘密は任せない、友人には悲しみを打ち明けても金は預けない、ということがある。適切に信頼するとは、任せる前に見極め、任せた後は相手の一挙一動を支配しようとしないことだ。</p>
 <p>この見方では、裏切りは失望以上のものだ。予測が外れれば考えを直す。信頼が裏切られれば、関係の理解を直し、時には自分自身の理解まで直す。傷は失ったものだけではない。自分が委ねた裁量が、付け入る隙として利用されたと知ることにある。</p>
 <p>信頼が崩れた社会はより合理的になるのではない。高くつくようになる。契約と監視と疑念が、相手は誠実に行動すると信じているからこそ成り立っていた、無駄のないやり取りに取って代わるからだ。信頼は命令できない。しかし約束を守る制度と、信頼されることは単なる利点ではなく責任だと知る人々によって育てることはできる。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-21">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-23">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-23">
+<article class="piece page" id="piece-23">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 23</p>
+<p class="no">No. 23 / 30</p>
 <h2>The Limits of Seeing</h2>
 <p class="meta">298語</p>
 </div>
@@ -1087,12 +1136,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>では、知覚が期待に形作られているなら、ある解釈が別の解釈よりも強い正当性を持つと言える根拠は何か。世界そのものに直接触れられない以上、どの解釈も同じくらい成り立つように思えるかもしれない。この考えを退けても問題は残る。偏りが知覚を左右するなら、何を基準に一方をより適切だと言えるのか。</p>
 <p>しかし、知覚が構成されることは、知覚が何の制約も受けないことではない。解釈は証拠に照らして検証される。次に起こることを予測できなかったり、他人の観察と合わなかったり、別の解釈なら無理なく説明できる事実を説明できなかったりする。客観性は、自分の視点を離れることからも、みんなが同意することからも生まれない。集団は盲点を共有するからだ。解釈が客観的だと言えるのは、批判的な検討に耐えてきた証拠に基づいている範囲においてである。</p>
 <p>こうした限界を認めることは、確信を捨てることではない。確信のあり方を変えることだ。修正を受け付けない確信は、反証が何も通用しないために強く見える。しかしその強さは、自分が記述しようとする世界の実情に応じて考えを改める力を失うことで得られている。もう一つの確信は、厳しい吟味に耐えた証拠に基づき、修正を迫る証拠にも開かれながら、固く持ち続けることができる。私たちは自分の見え方の外には出られない。だが、解釈を、まだ出会っていない証拠によって検証される仮説として扱うなら、その中に閉じ込められずに済む。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-22">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-24">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-24">
+<article class="piece page" id="piece-24">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 24</p>
+<p class="no">No. 24 / 30</p>
 <h2>City and Public Space</h2>
 <p class="meta">275語</p>
 </div>
@@ -1127,12 +1177,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>しかし開放性には代償がある。誰もを迎える街路は、対立も騒音も、両立しない使い方も引き受けなければならない。公園は遊び場であり、近道であり、家を持たない人が眠る場所であり、近隣住民が無秩序を恐れる場所でもありうる。これらの主張をどう重みづけるかを決めずに公共性を求めることは、政治を心地よい言葉の中に隠すことだ。</p>
 <p>もう一つの選択肢である、私的な区域ごとに分断された都市は、出会いを減らすことで対立を解く。内側の人間には効率的だが、外側の共有の世界を貧しくする。あらゆる必要が購入か許可で満たされるようになると、市民は自分では選ばなかった人々と折り合いをつける経験を失う。</p>
 <p>良い都市は摩擦をなくしたりしない。摩擦に、屈辱にならずに済む形を与える。その尺度は消費者をどれほど滑らかに流すかではなく、互いに似ていない人々が、自分の存在を正当化しなくてもそこに居続けられるかどうかである。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-23">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-25">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-25">
+<article class="piece page" id="piece-25">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 25</p>
+<p class="no">No. 25 / 30</p>
 <h2>Identity</h2>
 <p class="meta">266語</p>
 </div>
@@ -1167,12 +1218,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>役割は話を複雑にする。人は教師であり、子どもであり、友人であり、ライバルでもありうる。それは一つの本質の上に仮面をかぶっているからではない。相手や関係に応じて、自分の異なる側面が表れているからである。役割ごとの食い違いは、必ずしも偽善ではない。複数の世界で形作られた自己が、普通に持つ複数性であることもある。</p>
 <p>だが、複数性にも限界がある。引き受けた責任をすべて「あれは役割だった」と切り捨てられるなら、責任は消えてしまう。過去の自分がした約束を、今の自分も引き受け続ける一貫性と、昨日の自己理解は間違っていたと認めるだけの開かれ方が、どちらも必要である。アイデンティティとは、その二つの要求の間の緊張である。</p>
 <p>自分を知るとは、変わらない核を見つけることではない。自分を変えることを過去の責任から逃げる口実にせず、自分についての物語を更新できるようになることである。成熟したアイデンティティは、こう言える。これがこれまでの私であり、これが証拠の示すところであり、そして、これからどんな自分になっていくかについても、自分で責任を引き受ける、と。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-24">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-26">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-26">
+<article class="piece page" id="piece-26">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 26</p>
+<p class="no">No. 26 / 30</p>
 <h2>Curiosity</h2>
 <p class="meta">288語</p>
 </div>
@@ -1208,12 +1260,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>新しさが配慮より重んじられるとき、制度は後者に報いる。一線を越えたというだけで、問いは大胆だと称賛されかねない。越えてもほとんど何も学べず、問われた側に大きな代償を払わせる場合でさえ。そうなると、問う権利と、相手が答えなければならない義務とが取り違えられる。</p>
 <p>だからといって、好奇心が臆病でよいわけではない。好奇心がなければ、受け継いだ前提は固まり、和らげられたはずの苦しみも、見直されないままになる。だが成熟した好奇心は限界を受け入れる。相手の同意、その知識を得ることの妥当性、そして知ることで自分の責任が変わるかもしれないという可能性である。学んだからといって、それを使ってよいとは限らない。</p>
 <p>最良の好奇心は、尊重によって律せられる。何を見つけ出せるかだけでなく、見つけ出すことが自分に何を求めるのか、誰を危険にさらすかもしれないのかを問う。驚きが知恵になるのは、閉じた扉がすべて侮辱なのではなく、答えがすべて贈り物なのではないと学んだときである。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-25">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-27">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-27">
+<article class="piece page" id="piece-27">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 27</p>
+<p class="no">No. 27 / 30</p>
 <h2>Tradition</h2>
 <p class="meta">289語</p>
 </div>
@@ -1248,12 +1301,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>かといって、伝統を丸ごと捨てることにも錯覚がある。何もない場所から、歴史の影響を受けていない理由だけで始められるという錯覚だ。批判する私たちでさえ、批判する相手から考え方や区別の仕方や期待を借りている。選ぶべきは「継承か自由か」ではない。吟味したうえで継ぐか、ただ従うか、ただ捨てるか、である。</p>
 <p>生きた伝統は、その吟味を内側からできるようにしてくれる。そこには結論だけでなく、意見が割れた記憶、失敗した例、解釈し直すための材料が残っている。権威があるとすれば、古いというだけの理由ではなく、作った人たちが想像もできなかった問題を照らし出せるからだ。</p>
 <p>過去を敬うとは、凍らせて保存することでも、逃げ切ったふりをすることでもない。何を続け、何を直し、何を終わらせるかを、自分の責任で決めることだ。伝統は、判断を禁じれば重荷になり、判断する力を育てれば資源になる。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-26">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-28">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-28">
+<article class="piece page" id="piece-28">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 28</p>
+<p class="no">No. 28 / 30</p>
 <h2>Fluency and Understanding</h2>
 <p class="meta">270語</p>
 </div>
@@ -1288,12 +1342,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>より実践的な問いは、流暢さがどんな頼り方を生むかだ。自信に満ちた答えは、文体から権威を借りることができる。誤りは雑音としてではなく、正しそうに整えられた誤情報として届き、能力があるように見えるため疑いにくい。危険は、機械が人になることより、人が人のように聞こえるものを点検しなくなることだ。</p>
 <p>しかし、そうしたシステムを使わないことも判断の失敗になりうる。道具は、人間の意味で理解していなくても、記憶を広げ、別の案を示し、草稿を批判しやすくできる。問題は、使う人が課題を指定でき、悪い出力を見分け、結果に責任を持てるかどうかである。</p>
 <p>だから人工的な流暢さは、魅了されることによっても、軽蔑することによっても判断すべきではない。文は証言ではなく提案として扱うことだ。機械は考える助けにはなっても、その言葉にどれほどの価値があるかを決める負担からは、私たちを解放してくれない。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-27">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-29">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-29">
+<article class="piece page" id="piece-29">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 29</p>
+<p class="no">No. 29 / 30</p>
 <h2>Freedom</h2>
 <p class="meta">299語</p>
 </div>
@@ -1327,12 +1382,13 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>けれども、社会に影響された欲求はすべて自由でない、と結論するのは危険だ。欲求はみな、選んだわけではない家族や言語や歴史の中で形作られる。何の影響も受けていない自己であることが自由の条件なら、誰も自由にはなれない。問題は影響そのものではなく、自分で省察し、問い直し、考えを改める力をすり抜けて作用する影響である。</p>
 <p>自由とは、放っておかれる状態というより、自分が行動する条件を検討できる力かもしれない。自由な人とは、好みが何にも由来していない人ではなく、その好みがどこから来たか、持ち続ける価値があるか、どんな選択肢を締め出しているかを問える人だ。そう問い続けることで、必ずしも賢明になれるわけではないが、自分の選択を自分で形作る主体性を取り戻せる。</p>
 <p>これは他人を自由にすることの意味も変える。障壁を取り除くことも大事だが、省察できる教育と安全と時間を用意することも大事だ。社会は、形式上は妨げていないのに、別の人生を想像する手段を奪うことができる。自由は干渉が終わるところから始まるが、そこで終わりではない。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-28">← 前へ</a><a href="#toc">目次へ戻る</a><a href="#piece-30">次へ →</a></nav>
 </article>
 
-<article class="piece" id="piece-30">
+<article class="piece page" id="piece-30">
+<nav class="pagenav top"><a href="#toc">← 目次へ戻る</a></nav>
 <div class="piece-head">
-<p class="no">No. 30</p>
+<p class="no">No. 30 / 30</p>
 <h2>Memory as Reconstruction</h2>
 <p class="meta">289語</p>
 </div>
@@ -1368,10 +1424,8 @@ footer{margin-top:80px;padding-top:20px;border-top:1px solid var(--rule);color:v
 <p>とはいえ、組み立て直すことは単に誤りの源ではない。組み立て直すからこそ記憶は役に立つ。細部をすべてではなく要点を残すことで、パターンに気づき、先を予測し、関係ない細部に振り回されずに動ける。歪みを生む過程と理解を生む過程は同じだ。完全に忠実な記録は、細部を残しすぎる一方で、説明するものが少なすぎる。</p>
 <p>問題は、筋が通っていることが真実の保証にはならない点だ。誤った記憶でも鮮明で詳しく、感情的にも納得できることがある。繰り返し思い出したり他人に裏づけられたりすればなおさらだ。逆に正確な記憶でも、自分についての好ましい物語に合わなければ不確かに感じられる。「思い出した」という感覚だけでは、正しいかどうかは決まらない。</p>
 <p>記憶を批判的に扱うとは、全面的に疑うことではない。その回想が何の証拠になるのかを問うことだ。回想は、実際に起きたことよりも、今その出来事をどう理解しているかを映すことがあり、暗示や反復、自己利益が入り込むと、証拠としての価値は弱まる。記憶は過去への透明な窓でも、ただの作り話でもない。その価値は、それがどのように形作られた記憶なのかを理解しているかどうかに左右される。</p></div></div>
-<a class="back" href="#toc">↑ 目次へ戻る</a>
+<nav class="pagenav"><a href="#piece-29">← 前へ</a><a href="#toc">目次へ戻る</a><span class="disabled">次へ →</span></nav>
 </article>
-
-<footer>抽象を読む ― 難解長文30選<br>作成：宮田優歩（2026年12月16日）</footer>
 </div>
 <script>
 document.querySelectorAll('article.piece').forEach(function(art){
@@ -1420,6 +1474,22 @@ document.addEventListener('click',closePop);
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')closePop();});
 window.addEventListener('scroll',closePop,{passive:true});
 window.addEventListener('resize',closePop);
+
+// ページ切替（表紙 / 目次 / 各本）。ハッシュで直接開け、戻るボタンも効く
+var pages=document.querySelectorAll('.page');
+function route(){
+  var id=location.hash.replace('#','')||'cover';
+  var target=document.getElementById(id);
+  if(!target||!target.classList.contains('page')){id='cover';target=document.getElementById(id);}
+  pages.forEach(function(p){p.classList.toggle('active',p===target);});
+  closePop();
+  window.scrollTo({top:0,left:0,behavior:'instant'});
+  var h=target.querySelector('h1,h2');
+  document.title=(id==='cover'||!h)?'抽象を読む ― 難解長文30選'
+    :h.textContent+' | 抽象を読む ― 難解長文30選';
+}
+window.addEventListener('hashchange',route);
+route();
 </script>
 </body>
 </html>
